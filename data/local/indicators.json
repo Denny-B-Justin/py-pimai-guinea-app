@@ -1,0 +1,3834 @@
+[
+{
+"level": "prefecture",
+"unit_code": "GN001001",
+"indicator": "population_2024",
+"value": 283016,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024 (UNFPA / INS, 2014 census projection)"
+},
+{
+"level": "prefecture",
+"unit_code": "GN001001",
+"indicator": "population_female_2024",
+"value": 143075,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN001001",
+"indicator": "population_male_2024",
+"value": 139941,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN001001",
+"indicator": "area_km2",
+"value": 5284.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea"
+},
+{
+"level": "prefecture",
+"unit_code": "GN001002",
+"indicator": "population_2024",
+"value": 599147,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024 (UNFPA / INS, 2014 census projection)"
+},
+{
+"level": "prefecture",
+"unit_code": "GN001002",
+"indicator": "population_female_2024",
+"value": 301434,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN001002",
+"indicator": "population_male_2024",
+"value": 297713,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN001002",
+"indicator": "area_km2",
+"value": 10920.7,
+"year": 2016,
+"source": "HDX COD-AB Guinea"
+},
+{
+"level": "prefecture",
+"unit_code": "GN001003",
+"indicator": "population_2024",
+"value": 257794,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024 (UNFPA / INS, 2014 census projection)"
+},
+{
+"level": "prefecture",
+"unit_code": "GN001003",
+"indicator": "population_female_2024",
+"value": 135374,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN001003",
+"indicator": "population_male_2024",
+"value": 122420,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN001003",
+"indicator": "area_km2",
+"value": 11151.6,
+"year": 2016,
+"source": "HDX COD-AB Guinea"
+},
+{
+"level": "prefecture",
+"unit_code": "GN001004",
+"indicator": "population_2024",
+"value": 172993,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024 (UNFPA / INS, 2014 census projection)"
+},
+{
+"level": "prefecture",
+"unit_code": "GN001004",
+"indicator": "population_female_2024",
+"value": 88314,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN001004",
+"indicator": "population_male_2024",
+"value": 84679,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN001004",
+"indicator": "area_km2",
+"value": 5285.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea"
+},
+{
+"level": "prefecture",
+"unit_code": "GN001005",
+"indicator": "population_2024",
+"value": 128745,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024 (UNFPA / INS, 2014 census projection)"
+},
+{
+"level": "prefecture",
+"unit_code": "GN001005",
+"indicator": "population_female_2024",
+"value": 66915,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN001005",
+"indicator": "population_male_2024",
+"value": 61830,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN001005",
+"indicator": "area_km2",
+"value": 1578.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea"
+},
+{
+"level": "prefecture",
+"unit_code": "GN002001",
+"indicator": "population_2024",
+"value": 2211435,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024 (UNFPA / INS, 2014 census projection)"
+},
+{
+"level": "prefecture",
+"unit_code": "GN002001",
+"indicator": "population_female_2024",
+"value": 1093289,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN002001",
+"indicator": "population_male_2024",
+"value": 1118146,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN002001",
+"indicator": "area_km2",
+"value": 436.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea"
+},
+{
+"level": "prefecture",
+"unit_code": "GN003001",
+"indicator": "population_2024",
+"value": 241215,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024 (UNFPA / INS, 2014 census projection)"
+},
+{
+"level": "prefecture",
+"unit_code": "GN003001",
+"indicator": "population_female_2024",
+"value": 126559,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN003001",
+"indicator": "population_male_2024",
+"value": 114656,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN003001",
+"indicator": "area_km2",
+"value": 5177.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea"
+},
+{
+"level": "prefecture",
+"unit_code": "GN003002",
+"indicator": "population_2024",
+"value": 261583,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024 (UNFPA / INS, 2014 census projection)"
+},
+{
+"level": "prefecture",
+"unit_code": "GN003002",
+"indicator": "population_female_2024",
+"value": 134943,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN003002",
+"indicator": "population_male_2024",
+"value": 126640,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN003002",
+"indicator": "area_km2",
+"value": 11456.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea"
+},
+{
+"level": "prefecture",
+"unit_code": "GN003003",
+"indicator": "population_2024",
+"value": 373130,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024 (UNFPA / INS, 2014 census projection)"
+},
+{
+"level": "prefecture",
+"unit_code": "GN003003",
+"indicator": "population_female_2024",
+"value": 192348,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN003003",
+"indicator": "population_male_2024",
+"value": 180782,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN003003",
+"indicator": "area_km2",
+"value": 12873.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea"
+},
+{
+"level": "prefecture",
+"unit_code": "GN003004",
+"indicator": "population_2024",
+"value": 377269,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024 (UNFPA / INS, 2014 census projection)"
+},
+{
+"level": "prefecture",
+"unit_code": "GN003004",
+"indicator": "population_female_2024",
+"value": 194793,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN003004",
+"indicator": "population_male_2024",
+"value": 182476,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN003004",
+"indicator": "area_km2",
+"value": 6187.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea"
+},
+{
+"level": "prefecture",
+"unit_code": "GN004001",
+"indicator": "population_2024",
+"value": 628187,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024 (UNFPA / INS, 2014 census projection)"
+},
+{
+"level": "prefecture",
+"unit_code": "GN004001",
+"indicator": "population_female_2024",
+"value": 316757,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN004001",
+"indicator": "population_male_2024",
+"value": 311430,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN004001",
+"indicator": "area_km2",
+"value": 17314.6,
+"year": 2016,
+"source": "HDX COD-AB Guinea"
+},
+{
+"level": "prefecture",
+"unit_code": "GN004002",
+"indicator": "population_2024",
+"value": 276472,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024 (UNFPA / INS, 2014 census projection)"
+},
+{
+"level": "prefecture",
+"unit_code": "GN004002",
+"indicator": "population_female_2024",
+"value": 139356,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN004002",
+"indicator": "population_male_2024",
+"value": 137116,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN004002",
+"indicator": "area_km2",
+"value": 9371.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea"
+},
+{
+"level": "prefecture",
+"unit_code": "GN004003",
+"indicator": "population_2024",
+"value": 357514,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024 (UNFPA / INS, 2014 census projection)"
+},
+{
+"level": "prefecture",
+"unit_code": "GN004003",
+"indicator": "population_female_2024",
+"value": 182505,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN004003",
+"indicator": "population_male_2024",
+"value": 175009,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN004003",
+"indicator": "area_km2",
+"value": 15769.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea"
+},
+{
+"level": "prefecture",
+"unit_code": "GN004004",
+"indicator": "population_2024",
+"value": 447584,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024 (UNFPA / INS, 2014 census projection)"
+},
+{
+"level": "prefecture",
+"unit_code": "GN004004",
+"indicator": "population_female_2024",
+"value": 222217,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN004004",
+"indicator": "population_male_2024",
+"value": 225367,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN004004",
+"indicator": "area_km2",
+"value": 11631.2,
+"year": 2016,
+"source": "HDX COD-AB Guinea"
+},
+{
+"level": "prefecture",
+"unit_code": "GN004005",
+"indicator": "population_2024",
+"value": 902741,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024 (UNFPA / INS, 2014 census projection)"
+},
+{
+"level": "prefecture",
+"unit_code": "GN004005",
+"indicator": "population_female_2024",
+"value": 445899,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN004005",
+"indicator": "population_male_2024",
+"value": 456842,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN004005",
+"indicator": "area_km2",
+"value": 17648.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea"
+},
+{
+"level": "prefecture",
+"unit_code": "GN005001",
+"indicator": "population_2024",
+"value": 350900,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024 (UNFPA / INS, 2014 census projection)"
+},
+{
+"level": "prefecture",
+"unit_code": "GN005001",
+"indicator": "population_female_2024",
+"value": 180638,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN005001",
+"indicator": "population_male_2024",
+"value": 170262,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN005001",
+"indicator": "area_km2",
+"value": 1141.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea"
+},
+{
+"level": "prefecture",
+"unit_code": "GN005002",
+"indicator": "population_2024",
+"value": 439517,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024 (UNFPA / INS, 2014 census projection)"
+},
+{
+"level": "prefecture",
+"unit_code": "GN005002",
+"indicator": "population_female_2024",
+"value": 221888,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN005002",
+"indicator": "population_male_2024",
+"value": 217629,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN005002",
+"indicator": "area_km2",
+"value": 3972.7,
+"year": 2016,
+"source": "HDX COD-AB Guinea"
+},
+{
+"level": "prefecture",
+"unit_code": "GN005003",
+"indicator": "population_2024",
+"value": 323260,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024 (UNFPA / INS, 2014 census projection)"
+},
+{
+"level": "prefecture",
+"unit_code": "GN005003",
+"indicator": "population_female_2024",
+"value": 167103,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN005003",
+"indicator": "population_male_2024",
+"value": 156157,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN005003",
+"indicator": "area_km2",
+"value": 4212.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea"
+},
+{
+"level": "prefecture",
+"unit_code": "GN005004",
+"indicator": "population_2024",
+"value": 584668,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024 (UNFPA / INS, 2014 census projection)"
+},
+{
+"level": "prefecture",
+"unit_code": "GN005004",
+"indicator": "population_female_2024",
+"value": 299485,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN005004",
+"indicator": "population_male_2024",
+"value": 285183,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN005004",
+"indicator": "area_km2",
+"value": 8779.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea"
+},
+{
+"level": "prefecture",
+"unit_code": "GN005005",
+"indicator": "population_2024",
+"value": 378531,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024 (UNFPA / INS, 2014 census projection)"
+},
+{
+"level": "prefecture",
+"unit_code": "GN005005",
+"indicator": "population_female_2024",
+"value": 204172,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN005005",
+"indicator": "population_male_2024",
+"value": 174359,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN005005",
+"indicator": "area_km2",
+"value": 7527.6,
+"year": 2016,
+"source": "HDX COD-AB Guinea"
+},
+{
+"level": "prefecture",
+"unit_code": "GN006001",
+"indicator": "population_2024",
+"value": 132821,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024 (UNFPA / INS, 2014 census projection)"
+},
+{
+"level": "prefecture",
+"unit_code": "GN006001",
+"indicator": "population_female_2024",
+"value": 72184,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN006001",
+"indicator": "population_male_2024",
+"value": 60637,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN006001",
+"indicator": "area_km2",
+"value": 3542.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea"
+},
+{
+"level": "prefecture",
+"unit_code": "GN006002",
+"indicator": "population_2024",
+"value": 423018,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024 (UNFPA / INS, 2014 census projection)"
+},
+{
+"level": "prefecture",
+"unit_code": "GN006002",
+"indicator": "population_female_2024",
+"value": 231746,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN006002",
+"indicator": "population_male_2024",
+"value": 191272,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN006002",
+"indicator": "area_km2",
+"value": 2107.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea"
+},
+{
+"level": "prefecture",
+"unit_code": "GN006003",
+"indicator": "population_2024",
+"value": 216746,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024 (UNFPA / INS, 2014 census projection)"
+},
+{
+"level": "prefecture",
+"unit_code": "GN006003",
+"indicator": "population_female_2024",
+"value": 124326,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN006003",
+"indicator": "population_male_2024",
+"value": 92420,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN006003",
+"indicator": "area_km2",
+"value": 2717.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea"
+},
+{
+"level": "prefecture",
+"unit_code": "GN006004",
+"indicator": "population_2024",
+"value": 382942,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024 (UNFPA / INS, 2014 census projection)"
+},
+{
+"level": "prefecture",
+"unit_code": "GN006004",
+"indicator": "population_female_2024",
+"value": 202308,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN006004",
+"indicator": "population_male_2024",
+"value": 180634,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN006004",
+"indicator": "area_km2",
+"value": 8351.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea"
+},
+{
+"level": "prefecture",
+"unit_code": "GN006005",
+"indicator": "population_2024",
+"value": 165447,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024 (UNFPA / INS, 2014 census projection)"
+},
+{
+"level": "prefecture",
+"unit_code": "GN006005",
+"indicator": "population_female_2024",
+"value": 90540,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN006005",
+"indicator": "population_male_2024",
+"value": 74907,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN006005",
+"indicator": "area_km2",
+"value": 5989.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea"
+},
+{
+"level": "prefecture",
+"unit_code": "GN007001",
+"indicator": "population_2024",
+"value": 177849,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024 (UNFPA / INS, 2014 census projection)"
+},
+{
+"level": "prefecture",
+"unit_code": "GN007001",
+"indicator": "population_female_2024",
+"value": 97556,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN007001",
+"indicator": "population_male_2024",
+"value": 80293,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN007001",
+"indicator": "area_km2",
+"value": 3096.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea"
+},
+{
+"level": "prefecture",
+"unit_code": "GN007002",
+"indicator": "population_2024",
+"value": 424510,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024 (UNFPA / INS, 2014 census projection)"
+},
+{
+"level": "prefecture",
+"unit_code": "GN007002",
+"indicator": "population_female_2024",
+"value": 225781,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN007002",
+"indicator": "population_male_2024",
+"value": 198729,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN007002",
+"indicator": "area_km2",
+"value": 10189.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea"
+},
+{
+"level": "prefecture",
+"unit_code": "GN007003",
+"indicator": "population_2024",
+"value": 369983,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024 (UNFPA / INS, 2014 census projection)"
+},
+{
+"level": "prefecture",
+"unit_code": "GN007003",
+"indicator": "population_female_2024",
+"value": 204217,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN007003",
+"indicator": "population_male_2024",
+"value": 165766,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN007003",
+"indicator": "area_km2",
+"value": 4495.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea"
+},
+{
+"level": "prefecture",
+"unit_code": "GN008001",
+"indicator": "population_2024",
+"value": 434382,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024 (UNFPA / INS, 2014 census projection)"
+},
+{
+"level": "prefecture",
+"unit_code": "GN008001",
+"indicator": "population_female_2024",
+"value": 219753,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN008001",
+"indicator": "population_male_2024",
+"value": 214629,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN008001",
+"indicator": "area_km2",
+"value": 12530.7,
+"year": 2016,
+"source": "HDX COD-AB Guinea"
+},
+{
+"level": "prefecture",
+"unit_code": "GN008002",
+"indicator": "population_2024",
+"value": 386788,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024 (UNFPA / INS, 2014 census projection)"
+},
+{
+"level": "prefecture",
+"unit_code": "GN008002",
+"indicator": "population_female_2024",
+"value": 201124,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN008002",
+"indicator": "population_male_2024",
+"value": 185664,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN008002",
+"indicator": "area_km2",
+"value": 4215.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea"
+},
+{
+"level": "prefecture",
+"unit_code": "GN008003",
+"indicator": "population_2024",
+"value": 228490,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024 (UNFPA / INS, 2014 census projection)"
+},
+{
+"level": "prefecture",
+"unit_code": "GN008003",
+"indicator": "population_female_2024",
+"value": 118849,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN008003",
+"indicator": "population_male_2024",
+"value": 109641,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN008003",
+"indicator": "area_km2",
+"value": 4541.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea"
+},
+{
+"level": "prefecture",
+"unit_code": "GN008004",
+"indicator": "population_2024",
+"value": 370833,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024 (UNFPA / INS, 2014 census projection)"
+},
+{
+"level": "prefecture",
+"unit_code": "GN008004",
+"indicator": "population_female_2024",
+"value": 192213,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN008004",
+"indicator": "population_male_2024",
+"value": 178620,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN008004",
+"indicator": "area_km2",
+"value": 8008.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea"
+},
+{
+"level": "prefecture",
+"unit_code": "GN008005",
+"indicator": "population_2024",
+"value": 528042,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024 (UNFPA / INS, 2014 census projection)"
+},
+{
+"level": "prefecture",
+"unit_code": "GN008005",
+"indicator": "population_female_2024",
+"value": 268063,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN008005",
+"indicator": "population_male_2024",
+"value": 259979,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN008005",
+"indicator": "area_km2",
+"value": 4068.2,
+"year": 2016,
+"source": "HDX COD-AB Guinea"
+},
+{
+"level": "prefecture",
+"unit_code": "GN008006",
+"indicator": "population_2024",
+"value": 152236,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024 (UNFPA / INS, 2014 census projection)"
+},
+{
+"level": "prefecture",
+"unit_code": "GN008006",
+"indicator": "population_female_2024",
+"value": 78128,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN008006",
+"indicator": "population_male_2024",
+"value": 74108,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "prefecture",
+"unit_code": "GN008006",
+"indicator": "area_km2",
+"value": 3211.6,
+"year": 2016,
+"source": "HDX COD-AB Guinea"
+},
+{
+"level": "region",
+"unit_code": "GN001",
+"indicator": "population_2024",
+"value": 1441695,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "region",
+"unit_code": "GN002",
+"indicator": "population_2024",
+"value": 2211435,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "region",
+"unit_code": "GN003",
+"indicator": "population_2024",
+"value": 1253197,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "region",
+"unit_code": "GN004",
+"indicator": "population_2024",
+"value": 2612498,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "region",
+"unit_code": "GN005",
+"indicator": "population_2024",
+"value": 2076876,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "region",
+"unit_code": "GN006",
+"indicator": "population_2024",
+"value": 1320974,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "region",
+"unit_code": "GN007",
+"indicator": "population_2024",
+"value": 972342,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "region",
+"unit_code": "GN008",
+"indicator": "population_2024",
+"value": 2100771,
+"year": 2024,
+"source": "HDX COD-PS Guinea 2024"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-BOF-01",
+"indicator": "area_km2",
+"value": 679.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-BOF-02",
+"indicator": "area_km2",
+"value": 1706.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-BOF-03",
+"indicator": "area_km2",
+"value": 282.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-BOF-04",
+"indicator": "area_km2",
+"value": 582.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-BOF-05",
+"indicator": "area_km2",
+"value": 852.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-BOF-06",
+"indicator": "area_km2",
+"value": 319.7,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-BOF-07",
+"indicator": "area_km2",
+"value": 341.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-BOF-08",
+"indicator": "area_km2",
+"value": 520.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-BOK-01",
+"indicator": "area_km2",
+"value": 332.7,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-BOK-02",
+"indicator": "area_km2",
+"value": 235.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-BOK-03",
+"indicator": "area_km2",
+"value": 2580.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-BOK-04",
+"indicator": "area_km2",
+"value": 549.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-BOK-05",
+"indicator": "area_km2",
+"value": 1518.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-BOK-06",
+"indicator": "area_km2",
+"value": 383.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-BOK-07",
+"indicator": "area_km2",
+"value": 575.7,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-BOK-08",
+"indicator": "area_km2",
+"value": 1260.2,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-BOK-09",
+"indicator": "area_km2",
+"value": 1489.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-BOK-10",
+"indicator": "area_km2",
+"value": 1993.6,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-FRI-01",
+"indicator": "area_km2",
+"value": 449.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-FRI-02",
+"indicator": "area_km2",
+"value": 396.7,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-FRI-03",
+"indicator": "area_km2",
+"value": 445.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-FRI-04",
+"indicator": "area_km2",
+"value": 287.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-GAO-01",
+"indicator": "area_km2",
+"value": 1481.2,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-GAO-02",
+"indicator": "area_km2",
+"value": 138.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-GAO-03",
+"indicator": "area_km2",
+"value": 1585.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-GAO-04",
+"indicator": "area_km2",
+"value": 3624.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-GAO-05",
+"indicator": "area_km2",
+"value": 1866.6,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-GAO-06",
+"indicator": "area_km2",
+"value": 401.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-GAO-07",
+"indicator": "area_km2",
+"value": 566.2,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-GAO-08",
+"indicator": "area_km2",
+"value": 1488.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-KOU-01",
+"indicator": "area_km2",
+"value": 1217.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-KOU-02",
+"indicator": "area_km2",
+"value": 1046.2,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-KOU-03",
+"indicator": "area_km2",
+"value": 79.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-KOU-04",
+"indicator": "area_km2",
+"value": 945.7,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-KOU-05",
+"indicator": "area_km2",
+"value": 557.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-KOU-06",
+"indicator": "area_km2",
+"value": 602.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-BOK-KOU-07",
+"indicator": "area_km2",
+"value": 837.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-FAR-DAB-01",
+"indicator": "area_km2",
+"value": 570.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-FAR-DAB-02",
+"indicator": "area_km2",
+"value": 762.6,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-FAR-DAB-03",
+"indicator": "area_km2",
+"value": 615.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-FAR-DAB-04",
+"indicator": "area_km2",
+"value": 224.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-FAR-DAB-05",
+"indicator": "area_km2",
+"value": 591.6,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-FAR-DAB-06",
+"indicator": "area_km2",
+"value": 413.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-FAR-DAB-07",
+"indicator": "area_km2",
+"value": 738.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-FAR-DAB-08",
+"indicator": "area_km2",
+"value": 471.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-FAR-DAB-09",
+"indicator": "area_km2",
+"value": 789.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-FAR-DIN-01",
+"indicator": "area_km2",
+"value": 3182.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-FAR-DIN-02",
+"indicator": "area_km2",
+"value": 276.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-FAR-DIN-03",
+"indicator": "area_km2",
+"value": 1437.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-FAR-DIN-04",
+"indicator": "area_km2",
+"value": 1910.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-FAR-DIN-05",
+"indicator": "area_km2",
+"value": 2636.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-FAR-DIN-06",
+"indicator": "area_km2",
+"value": 895.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-FAR-DIN-07",
+"indicator": "area_km2",
+"value": 468.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-FAR-DIN-08",
+"indicator": "area_km2",
+"value": 650.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-FAR-FAR-03",
+"indicator": "area_km2",
+"value": 1945.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-FAR-FAR-05",
+"indicator": "area_km2",
+"value": 1838.2,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-FAR-FAR-07",
+"indicator": "area_km2",
+"value": 398.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-FAR-FAR-08",
+"indicator": "area_km2",
+"value": 1136.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-FAR-FAR-09",
+"indicator": "area_km2",
+"value": 625.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-FAR-FAR-10",
+"indicator": "area_km2",
+"value": 662.7,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-FAR-FAR-11",
+"indicator": "area_km2",
+"value": 1045.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-FAR-FAR-12",
+"indicator": "area_km2",
+"value": 2949.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-FAR-FAR-13",
+"indicator": "area_km2",
+"value": 1000.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-FAR-FAR-14",
+"indicator": "area_km2",
+"value": 676.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-FAR-FAR-16",
+"indicator": "area_km2",
+"value": 596.6,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KAN-01",
+"indicator": "area_km2",
+"value": 918.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KAN-02",
+"indicator": "area_km2",
+"value": 1295.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KAN-03",
+"indicator": "area_km2",
+"value": 3490.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KAN-07",
+"indicator": "area_km2",
+"value": 857.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KAN-08",
+"indicator": "area_km2",
+"value": 154.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KAN-09",
+"indicator": "area_km2",
+"value": 845.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KAN-10",
+"indicator": "area_km2",
+"value": 834.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KAN-11",
+"indicator": "area_km2",
+"value": 1537.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KAN-12",
+"indicator": "area_km2",
+"value": 1162.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KAN-13",
+"indicator": "area_km2",
+"value": 1725.2,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KAN-14",
+"indicator": "area_km2",
+"value": 1231.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KAN-15",
+"indicator": "area_km2",
+"value": 2138.7,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KAN-16",
+"indicator": "area_km2",
+"value": 1122.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KIS-01",
+"indicator": "area_km2",
+"value": 703.6,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KIS-02",
+"indicator": "area_km2",
+"value": 343.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KIS-03",
+"indicator": "area_km2",
+"value": 376.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KIS-04",
+"indicator": "area_km2",
+"value": 404.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KIS-05",
+"indicator": "area_km2",
+"value": 419.6,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KIS-06",
+"indicator": "area_km2",
+"value": 362.7,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KIS-07",
+"indicator": "area_km2",
+"value": 274.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KIS-08",
+"indicator": "area_km2",
+"value": 200.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KIS-09",
+"indicator": "area_km2",
+"value": 481.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KIS-10",
+"indicator": "area_km2",
+"value": 863.6,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KIS-11",
+"indicator": "area_km2",
+"value": 1138.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KIS-12",
+"indicator": "area_km2",
+"value": 246.6,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KIS-13",
+"indicator": "area_km2",
+"value": 370.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KOU-01",
+"indicator": "area_km2",
+"value": 129.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KOU-02",
+"indicator": "area_km2",
+"value": 244.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KOU-03",
+"indicator": "area_km2",
+"value": 2087.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KOU-04",
+"indicator": "area_km2",
+"value": 255.7,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KOU-05",
+"indicator": "area_km2",
+"value": 1153.6,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KOU-06",
+"indicator": "area_km2",
+"value": 2854.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KOU-07",
+"indicator": "area_km2",
+"value": 715.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KOU-10",
+"indicator": "area_km2",
+"value": 940.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KOU-11",
+"indicator": "area_km2",
+"value": 3155.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KOU-12",
+"indicator": "area_km2",
+"value": 444.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KOU-14",
+"indicator": "area_km2",
+"value": 681.2,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KOU-15",
+"indicator": "area_km2",
+"value": 3106.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KER-01",
+"indicator": "area_km2",
+"value": 1082.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KER-02",
+"indicator": "area_km2",
+"value": 389.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KER-03",
+"indicator": "area_km2",
+"value": 864.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KER-04",
+"indicator": "area_km2",
+"value": 1457.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KER-05",
+"indicator": "area_km2",
+"value": 937.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KER-06",
+"indicator": "area_km2",
+"value": 1535.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KER-07",
+"indicator": "area_km2",
+"value": 1425.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-KER-08",
+"indicator": "area_km2",
+"value": 1680.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-MAN-01",
+"indicator": "area_km2",
+"value": 568.6,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-MAN-02",
+"indicator": "area_km2",
+"value": 1371.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-MAN-03",
+"indicator": "area_km2",
+"value": 1271.7,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-MAN-04",
+"indicator": "area_km2",
+"value": 1011.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-MAN-05",
+"indicator": "area_km2",
+"value": 403.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-MAN-07",
+"indicator": "area_km2",
+"value": 390.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-MAN-08",
+"indicator": "area_km2",
+"value": 839.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-MAN-09",
+"indicator": "area_km2",
+"value": 569.2,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-MAN-10",
+"indicator": "area_km2",
+"value": 854.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-MAN-11",
+"indicator": "area_km2",
+"value": 855.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-MAN-12",
+"indicator": "area_km2",
+"value": 2910.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-MAN-13",
+"indicator": "area_km2",
+"value": 586.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-SIG-01",
+"indicator": "area_km2",
+"value": 328.2,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-SIG-03",
+"indicator": "area_km2",
+"value": 1610.6,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-SIG-05",
+"indicator": "area_km2",
+"value": 843.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-SIG-06",
+"indicator": "area_km2",
+"value": 491.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-SIG-07",
+"indicator": "area_km2",
+"value": 1717.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-SIG-10",
+"indicator": "area_km2",
+"value": 1527.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-SIG-11",
+"indicator": "area_km2",
+"value": 1665.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-SIG-12",
+"indicator": "area_km2",
+"value": 3052.6,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-SIG-13",
+"indicator": "area_km2",
+"value": 740.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-SIG-14",
+"indicator": "area_km2",
+"value": 2676.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-SIG-16",
+"indicator": "area_km2",
+"value": 922.7,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KAN-SIG-17",
+"indicator": "area_km2",
+"value": 2071.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-COY-01",
+"indicator": "area_km2",
+"value": 23.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-COY-02",
+"indicator": "area_km2",
+"value": 484.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-COY-03",
+"indicator": "area_km2",
+"value": 59.7,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-COY-04",
+"indicator": "area_km2",
+"value": 573.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-DUB-01",
+"indicator": "area_km2",
+"value": 296.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-DUB-02",
+"indicator": "area_km2",
+"value": 153.7,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-DUB-03",
+"indicator": "area_km2",
+"value": 427.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-DUB-04",
+"indicator": "area_km2",
+"value": 1166.6,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-DUB-05",
+"indicator": "area_km2",
+"value": 399.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-DUB-06",
+"indicator": "area_km2",
+"value": 666.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-DUB-07",
+"indicator": "area_km2",
+"value": 862.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-FOR-01",
+"indicator": "area_km2",
+"value": 566.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-FOR-02",
+"indicator": "area_km2",
+"value": 310.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-FOR-03",
+"indicator": "area_km2",
+"value": 694.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-FOR-04",
+"indicator": "area_km2",
+"value": 10.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-FOR-05",
+"indicator": "area_km2",
+"value": 129.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-FOR-06",
+"indicator": "area_km2",
+"value": 178.6,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-FOR-07",
+"indicator": "area_km2",
+"value": 556.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-FOR-08",
+"indicator": "area_km2",
+"value": 524.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-FOR-10",
+"indicator": "area_km2",
+"value": 621.6,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-FOR-11",
+"indicator": "area_km2",
+"value": 621.6,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-KIN-01",
+"indicator": "area_km2",
+"value": 1126.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-KIN-02",
+"indicator": "area_km2",
+"value": 182.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-KIN-03",
+"indicator": "area_km2",
+"value": 418.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-KIN-04",
+"indicator": "area_km2",
+"value": 900.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-KIN-05",
+"indicator": "area_km2",
+"value": 873.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-KIN-07",
+"indicator": "area_km2",
+"value": 1352.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-KIN-08",
+"indicator": "area_km2",
+"value": 803.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-KIN-09",
+"indicator": "area_km2",
+"value": 465.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-KIN-10",
+"indicator": "area_km2",
+"value": 865.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-KIN-11",
+"indicator": "area_km2",
+"value": 1791.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-TEL-01",
+"indicator": "area_km2",
+"value": 260.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-TEL-02",
+"indicator": "area_km2",
+"value": 815.7,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-TEL-03",
+"indicator": "area_km2",
+"value": 176.7,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-TEL-05",
+"indicator": "area_km2",
+"value": 742.6,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-TEL-06",
+"indicator": "area_km2",
+"value": 495.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-TEL-07",
+"indicator": "area_km2",
+"value": 874.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-TEL-08",
+"indicator": "area_km2",
+"value": 1216.6,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-TEL-09",
+"indicator": "area_km2",
+"value": 402.6,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-TEL-10",
+"indicator": "area_km2",
+"value": 119.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-TEL-11",
+"indicator": "area_km2",
+"value": 374.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-TEL-12",
+"indicator": "area_km2",
+"value": 582.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-TEL-13",
+"indicator": "area_km2",
+"value": 524.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-TEL-14",
+"indicator": "area_km2",
+"value": 309.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-KIN-TEL-15",
+"indicator": "area_km2",
+"value": 633.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-KOU-01",
+"indicator": "area_km2",
+"value": 660.2,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-KOU-02",
+"indicator": "area_km2",
+"value": 1172.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-KOU-03",
+"indicator": "area_km2",
+"value": 373.7,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-KOU-04",
+"indicator": "area_km2",
+"value": 398.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-KOU-05",
+"indicator": "area_km2",
+"value": 352.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-KOU-06",
+"indicator": "area_km2",
+"value": 585.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-LAB-01",
+"indicator": "area_km2",
+"value": 317.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-LAB-02",
+"indicator": "area_km2",
+"value": 95.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-LAB-03",
+"indicator": "area_km2",
+"value": 196.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-LAB-04",
+"indicator": "area_km2",
+"value": 93.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-LAB-05",
+"indicator": "area_km2",
+"value": 71.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-LAB-06",
+"indicator": "area_km2",
+"value": 192.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-LAB-07",
+"indicator": "area_km2",
+"value": 114.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-LAB-08",
+"indicator": "area_km2",
+"value": 179.6,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-LAB-09",
+"indicator": "area_km2",
+"value": 75.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-LAB-10",
+"indicator": "area_km2",
+"value": 208.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-LAB-11",
+"indicator": "area_km2",
+"value": 185.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-LAB-12",
+"indicator": "area_km2",
+"value": 227.6,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-LAB-14",
+"indicator": "area_km2",
+"value": 148.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-LEL-01",
+"indicator": "area_km2",
+"value": 251.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-LEL-02",
+"indicator": "area_km2",
+"value": 148.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-LEL-03",
+"indicator": "area_km2",
+"value": 394.7,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-LEL-04",
+"indicator": "area_km2",
+"value": 141.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-LEL-05",
+"indicator": "area_km2",
+"value": 201.6,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-LEL-06",
+"indicator": "area_km2",
+"value": 69.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-LEL-07",
+"indicator": "area_km2",
+"value": 508.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-LEL-08",
+"indicator": "area_km2",
+"value": 65.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-LEL-09",
+"indicator": "area_km2",
+"value": 269.7,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-LEL-10",
+"indicator": "area_km2",
+"value": 278.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-LEL-11",
+"indicator": "area_km2",
+"value": 387.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-MAL-02",
+"indicator": "area_km2",
+"value": 2710.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-MAL-03",
+"indicator": "area_km2",
+"value": 410.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-MAL-04",
+"indicator": "area_km2",
+"value": 294.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-MAL-05",
+"indicator": "area_km2",
+"value": 214.6,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-MAL-06",
+"indicator": "area_km2",
+"value": 237.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-MAL-07",
+"indicator": "area_km2",
+"value": 374.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-MAL-08",
+"indicator": "area_km2",
+"value": 1144.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-MAL-09",
+"indicator": "area_km2",
+"value": 688.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-MAL-10",
+"indicator": "area_km2",
+"value": 490.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-MAL-11",
+"indicator": "area_km2",
+"value": 390.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-MAL-12",
+"indicator": "area_km2",
+"value": 197.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-MAL-13",
+"indicator": "area_km2",
+"value": 773.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-MAL-14",
+"indicator": "area_km2",
+"value": 422.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-TOU-01",
+"indicator": "area_km2",
+"value": 205.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-TOU-02",
+"indicator": "area_km2",
+"value": 1094.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-TOU-03",
+"indicator": "area_km2",
+"value": 450.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-TOU-04",
+"indicator": "area_km2",
+"value": 217.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-TOU-05",
+"indicator": "area_km2",
+"value": 1414.7,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-TOU-06",
+"indicator": "area_km2",
+"value": 389.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-TOU-07",
+"indicator": "area_km2",
+"value": 331.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-TOU-08",
+"indicator": "area_km2",
+"value": 885.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-TOU-09",
+"indicator": "area_km2",
+"value": 298.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-LAB-TOU-10",
+"indicator": "area_km2",
+"value": 702.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-MAM-DAL-01",
+"indicator": "area_km2",
+"value": 362.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-MAM-DAL-02",
+"indicator": "area_km2",
+"value": 203.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-MAM-DAL-03",
+"indicator": "area_km2",
+"value": 287.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-MAM-DAL-04",
+"indicator": "area_km2",
+"value": 100.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-MAM-DAL-05",
+"indicator": "area_km2",
+"value": 379.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-MAM-DAL-06",
+"indicator": "area_km2",
+"value": 207.7,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-MAM-DAL-07",
+"indicator": "area_km2",
+"value": 486.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-MAM-DAL-09",
+"indicator": "area_km2",
+"value": 522.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-MAM-DAL-10",
+"indicator": "area_km2",
+"value": 335.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-MAM-DAL-11",
+"indicator": "area_km2",
+"value": 211.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-MAM-MAM-01",
+"indicator": "area_km2",
+"value": 537.2,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-MAM-MAM-02",
+"indicator": "area_km2",
+"value": 401.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-MAM-MAM-03",
+"indicator": "area_km2",
+"value": 281.2,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-MAM-MAM-04",
+"indicator": "area_km2",
+"value": 1277.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-MAM-MAM-05",
+"indicator": "area_km2",
+"value": 476.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-MAM-MAM-06",
+"indicator": "area_km2",
+"value": 175.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-MAM-MAM-07",
+"indicator": "area_km2",
+"value": 428.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-MAM-MAM-08",
+"indicator": "area_km2",
+"value": 1673.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-MAM-MAM-09",
+"indicator": "area_km2",
+"value": 382.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-MAM-MAM-10",
+"indicator": "area_km2",
+"value": 814.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-MAM-MAM-11",
+"indicator": "area_km2",
+"value": 1978.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-MAM-MAM-12",
+"indicator": "area_km2",
+"value": 1322.7,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-MAM-MAM-13",
+"indicator": "area_km2",
+"value": 274.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-MAM-MAM-14",
+"indicator": "area_km2",
+"value": 166.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-MAM-PIT-01",
+"indicator": "area_km2",
+"value": 262.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-MAM-PIT-02",
+"indicator": "area_km2",
+"value": 177.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-MAM-PIT-03",
+"indicator": "area_km2",
+"value": 359.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-MAM-PIT-04",
+"indicator": "area_km2",
+"value": 479.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-MAM-PIT-05",
+"indicator": "area_km2",
+"value": 418.6,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-MAM-PIT-06",
+"indicator": "area_km2",
+"value": 412.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-MAM-PIT-07",
+"indicator": "area_km2",
+"value": 320.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-MAM-PIT-08",
+"indicator": "area_km2",
+"value": 40.2,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-MAM-PIT-09",
+"indicator": "area_km2",
+"value": 1319.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-MAM-PIT-10",
+"indicator": "area_km2",
+"value": 113.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-MAM-PIT-11",
+"indicator": "area_km2",
+"value": 251.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-MAM-PIT-12",
+"indicator": "area_km2",
+"value": 340.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-BEY-01",
+"indicator": "area_km2",
+"value": 424.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-BEY-02",
+"indicator": "area_km2",
+"value": 1034.2,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-BEY-03",
+"indicator": "area_km2",
+"value": 1104.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-BEY-04",
+"indicator": "area_km2",
+"value": 604.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-BEY-06",
+"indicator": "area_km2",
+"value": 333.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-BEY-07",
+"indicator": "area_km2",
+"value": 392.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-BEY-08",
+"indicator": "area_km2",
+"value": 2183.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-BEY-09",
+"indicator": "area_km2",
+"value": 1654.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-BEY-10",
+"indicator": "area_km2",
+"value": 989.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-BEY-11",
+"indicator": "area_km2",
+"value": 678.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-BEY-12",
+"indicator": "area_km2",
+"value": 811.2,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-BEY-13",
+"indicator": "area_km2",
+"value": 916.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-BEY-14",
+"indicator": "area_km2",
+"value": 854.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-BEY-15",
+"indicator": "area_km2",
+"value": 550.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-GUE-01",
+"indicator": "area_km2",
+"value": 522.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-GUE-02",
+"indicator": "area_km2",
+"value": 373.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-GUE-03",
+"indicator": "area_km2",
+"value": 125.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-GUE-05",
+"indicator": "area_km2",
+"value": 709.6,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-GUE-06",
+"indicator": "area_km2",
+"value": 766.2,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-GUE-08",
+"indicator": "area_km2",
+"value": 451.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-GUE-09",
+"indicator": "area_km2",
+"value": 118.7,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-GUE-10",
+"indicator": "area_km2",
+"value": 208.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-GUE-11",
+"indicator": "area_km2",
+"value": 420.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-GUE-12",
+"indicator": "area_km2",
+"value": 519.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-LOL-01",
+"indicator": "area_km2",
+"value": 211.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-LOL-02",
+"indicator": "area_km2",
+"value": 1065.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-LOL-03",
+"indicator": "area_km2",
+"value": 486.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-LOL-04",
+"indicator": "area_km2",
+"value": 916.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-LOL-05",
+"indicator": "area_km2",
+"value": 210.7,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-LOL-06",
+"indicator": "area_km2",
+"value": 422.7,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-LOL-07",
+"indicator": "area_km2",
+"value": 357.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-LOL-08",
+"indicator": "area_km2",
+"value": 534.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-LOL-09",
+"indicator": "area_km2",
+"value": 336.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-MAC-01",
+"indicator": "area_km2",
+"value": 404.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-MAC-02",
+"indicator": "area_km2",
+"value": 801.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-MAC-03",
+"indicator": "area_km2",
+"value": 280.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-MAC-04",
+"indicator": "area_km2",
+"value": 289.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-MAC-05",
+"indicator": "area_km2",
+"value": 427.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-MAC-06",
+"indicator": "area_km2",
+"value": 1273.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-MAC-07",
+"indicator": "area_km2",
+"value": 444.2,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-MAC-08",
+"indicator": "area_km2",
+"value": 109.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-MAC-09",
+"indicator": "area_km2",
+"value": 652.6,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-MAC-10",
+"indicator": "area_km2",
+"value": 730.5,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-MAC-11",
+"indicator": "area_km2",
+"value": 237.2,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-MAC-12",
+"indicator": "area_km2",
+"value": 595.7,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-MAC-13",
+"indicator": "area_km2",
+"value": 688.2,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-MAC-14",
+"indicator": "area_km2",
+"value": 742.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-MAC-15",
+"indicator": "area_km2",
+"value": 333.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-NZE-01",
+"indicator": "area_km2",
+"value": 496.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-NZE-02",
+"indicator": "area_km2",
+"value": 133.3,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-NZE-03",
+"indicator": "area_km2",
+"value": 322.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-NZE-04",
+"indicator": "area_km2",
+"value": 756.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-NZE-05",
+"indicator": "area_km2",
+"value": 235.0,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-NZE-06",
+"indicator": "area_km2",
+"value": 91.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-NZE-07",
+"indicator": "area_km2",
+"value": 134.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-NZE-08",
+"indicator": "area_km2",
+"value": 648.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-NZE-09",
+"indicator": "area_km2",
+"value": 357.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-NZE-10",
+"indicator": "area_km2",
+"value": 490.6,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-NZE-11",
+"indicator": "area_km2",
+"value": 402.6,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-YOM-01",
+"indicator": "area_km2",
+"value": 183.9,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-YOM-02",
+"indicator": "area_km2",
+"value": 243.4,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-YOM-03",
+"indicator": "area_km2",
+"value": 257.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-YOM-04",
+"indicator": "area_km2",
+"value": 491.2,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-YOM-05",
+"indicator": "area_km2",
+"value": 745.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-YOM-06",
+"indicator": "area_km2",
+"value": 974.8,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+},
+{
+"level": "commune",
+"unit_code": "GN-NZE-YOM-07",
+"indicator": "area_km2",
+"value": 316.1,
+"year": 2016,
+"source": "HDX COD-AB Guinea (sub-prefecture polygon)"
+}
+]

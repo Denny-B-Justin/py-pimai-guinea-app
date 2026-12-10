@@ -1,0 +1,82 @@
+[
+{
+"pcode": "GN001",
+"name": "Boke",
+"natural_region": null,
+"area_km2": 34221.8,
+"population_2024": 1441695,
+"population_f_2024": 735112,
+"population_m_2024": 706583,
+"code_2025": "03"
+},
+{
+"pcode": "GN002",
+"name": "Conakry",
+"natural_region": "Conakry",
+"area_km2": 436.1,
+"population_2024": 2211435,
+"population_f_2024": 1093289,
+"population_m_2024": 1118146,
+"code_2025": "01"
+},
+{
+"pcode": "GN003",
+"name": "Faranah",
+"natural_region": "Haute-Guinée",
+"area_km2": 35694.3,
+"population_2024": 1253197,
+"population_f_2024": 648643,
+"population_m_2024": 604554,
+"code_2025": "06"
+},
+{
+"pcode": "GN004",
+"name": "Kankan",
+"natural_region": "Haute-Guinée",
+"area_km2": 71735.4,
+"population_2024": 2612498,
+"population_f_2024": 1306734,
+"population_m_2024": 1305764,
+"code_2025": "07"
+},
+{
+"pcode": "GN005",
+"name": "Kindia",
+"natural_region": "Basse-Guinée",
+"area_km2": 25632.9,
+"population_2024": 2076876,
+"population_f_2024": 1073286,
+"population_m_2024": 1003590,
+"code_2025": "02"
+},
+{
+"pcode": "GN006",
+"name": "Labe",
+"natural_region": null,
+"area_km2": 22708.0,
+"population_2024": 1320974,
+"population_f_2024": 721104,
+"population_m_2024": 599870,
+"code_2025": "05"
+},
+{
+"pcode": "GN007",
+"name": "Mamou",
+"natural_region": "Moyenne-Guinée",
+"area_km2": 17781.3,
+"population_2024": 972342,
+"population_f_2024": 527554,
+"population_m_2024": 444788,
+"code_2025": "04"
+},
+{
+"pcode": "GN008",
+"name": "Nzerekore",
+"natural_region": null,
+"area_km2": 36575.7,
+"population_2024": 2100771,
+"population_f_2024": 1078130,
+"population_m_2024": 1022641,
+"code_2025": "08"
+}
+]

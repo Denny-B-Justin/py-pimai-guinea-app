@@ -1,0 +1,556 @@
+{
+ "meta": {
+  "title": "Couverture climatique de la Guinée | PIM-PAM",
+  "template": "%s | Couverture climatique de la Guinée",
+  "description": "Couverture des diagnostics participatifs des risques climatiques, des investissements locaux et des indicateurs de population dans les préfectures et communes de Guinée (pilote PAGL2 IA-climat)."
+ },
+ "nav": {
+  "map": "Carte",
+  "communes": "Communes",
+  "prefectures": "Préfectures",
+  "assessments": "Diagnostics",
+  "data": "Données et méthode",
+  "releases": "Notes de version"
+ },
+ "header": {
+  "appName": "Couverture climatique de la Guinée",
+  "appSub": "PAGL2 · pilote IA-climat",
+  "language": "Langue"
+ },
+ "footer": {
+  "about": "Une initiative de la Banque mondiale qui promeut des outils numériques pour une meilleure gestion des investissements et des actifs publics. Cette application appuie le pilote PAGL2 IA-climat avec l'ANAFIC, Guinée.",
+  "sources": "Sources des données",
+  "srcAssessments": "Diagnostics participatifs des risques climatiques (neuf outils) : ANAFIC / PAGL2, 2025",
+  "srcInvestments": "Microprojets FNDL 2019–2023 et listes du budget participatif PAI 2024 : ANAFIC",
+  "srcBoundaries": "Limites : OCHA COD-AB Guinée (PAM, OCHA ROWCA, ITOS),",
+  "srcPopulation": "Population 2024 : projections UNFPA / INS,",
+  "links": "Liens",
+  "download": "Télécharger les limites des communes (GeoJSON)",
+  "copyright": "© 2026 PIM-PAM / PIIAG — Initiative de la Banque mondiale. Les codes des communes sont provisoires."
+ },
+ "status": {
+  "report": "Rapport climat des neuf outils",
+  "pdl_only": "Seulement le rapport DSEL/PDL complet",
+  "none": "Aucun diagnostic livré"
+ },
+ "statusShort": {
+  "report": "Rapport",
+  "pdl_only": "DSEL/PDL seul",
+  "none": "Aucun"
+ },
+ "docTypes": {
+  "climate_report": "Rapport climat des neuf outils",
+  "pdl_dsel": "DSEL / PDL complet",
+  "attendance_list": "Liste de présence",
+  "empty": "Fichier vide"
+ },
+ "tools": {
+  "1": "Cartographie des aléas et des ressources",
+  "2": "Tableau chronologique",
+  "3": "Calendrier saisonnier et climatique",
+  "4": "La journée type",
+  "5": "Décision au sein du foyer",
+  "6": "Chaîne d'impact",
+  "7": "Matrice de vulnérabilité",
+  "8": "Diagramme de Venn",
+  "9": "Options d'adaptation"
+ },
+ "hazards": {
+  "Sécheresse": "Sécheresse",
+  "Inondation": "Inondation",
+  "Feux de brousse": "Feux de brousse",
+  "Vents violents": "Vents violents",
+  "Pluies diluviennes": "Pluies diluviennes",
+  "Chaleur extrême": "Chaleur extrême",
+  "Érosion": "Érosion",
+  "Glissements de terrain": "Glissements de terrain",
+  "Tornades": "Tornades",
+  "Orages / foudre": "Orages / foudre",
+  "Ensablement": "Ensablement",
+  "Épidémies": "Épidémies"
+ },
+ "home": {
+  "title": "Couverture de la résilience climatique des communes de Guinée",
+  "lead": "Où les diagnostics participatifs des risques climatiques ont été livrés, où les investissements climatiques locaux sont programmés, et comment cela se compare à la population, préfecture par préfecture et commune par commune.",
+  "browse": "Parcourir les communes",
+  "data": "Données et méthode",
+  "tiles": {
+   "communes": "Communes",
+   "prefectures": "{n} préfectures",
+   "withReport": "Avec un rapport climat",
+   "pctCommunes": "{n} % des communes",
+   "allNine": "Neuf outils détectés",
+   "pdlOnly": "{n} avec seulement un DSEL/PDL",
+   "none": "Sans diagnostic",
+   "noPolygon": "{n} sans polygone",
+   "fndl": "Projets FNDL 2019–23",
+   "bp": "{n} projets PAI 2024",
+   "population": "Population 2024",
+   "populationSub": "33 préfectures, hors Conakry"
+  }
+ },
+ "map": {
+  "levels": {
+   "communes": "Communes",
+   "prefectures": "Préfectures"
+  },
+  "metrics": {
+   "assessments": "Diagnostics",
+   "tools": "Outils présents",
+   "fndl": "Projets FNDL",
+   "bp2024": "Projets PAI 2024",
+   "population": "Population 2024",
+   "evidence": "Indice de documentation",
+   "events": "Événements d'aléa datés"
+  },
+  "metricHelp": {
+   "assessments": "Diagnostic participatif des risques climatiques livré (neuf outils)",
+   "tools": "Nombre d'outils standard (sur neuf) détectés dans le rapport",
+   "fndl": "Microprojets financés par le FNDL, PAI 2019, 2021 et 2023",
+   "bp2024": "Microprojets climato-résilients retenus au budget participatif 2024",
+   "population": "Population projetée 2024 (UNFPA / INS), disponible au niveau des préfectures",
+   "evidence": "Degré de documentation des éléments de preuve dans le rapport de la commune, de 0 à 100 (lecture du texte) ; médiane des communes au niveau des préfectures",
+   "events": "Événements d'aléa rattachés à une année dans le tableau chronologique du rapport"
+  },
+  "pctWithReport": "(% des communes avec un rapport)",
+  "notInGazetteer": "hors du répertoire (Conakry)",
+  "loading": "Chargement des limites…",
+  "docIndex": "Indice de documentation",
+  "datedEvents": "Événements d'aléa datés",
+  "tools": "outils",
+  "fndlProjects": "Projets FNDL",
+  "bpProjects": "PAI 2024",
+  "prefPop": "Population de la préfecture 2024",
+  "population": "Population 2024",
+  "region": "région",
+  "communesWithReport": "{a} communes sur {b} avec un rapport",
+  "notInProject": "Hors du répertoire du projet",
+  "selectTitle": "Sélectionner une unité",
+  "selectHelp": "Survolez pour un résumé, cliquez sur une commune ou une préfecture pour les détails. Changez le niveau et l'indicateur au-dessus de la carte.",
+  "noPolygonTitle": "Communes sans polygone",
+  "noPolygonText": "{n} communes ont été créées après le découpage de 2016 et n'ont pas encore de limite. Elles figurent dans la",
+  "communeList": "liste des communes",
+  "commune": "Commune",
+  "prefecture": "Préfecture",
+  "assessment": "Diagnostic",
+  "toolsDetected": "Outils détectés",
+  "provider": "Prestataire",
+  "fndlDetail": "{n} (2019 : {a}, 2021 : {b}, 2023 : {c})",
+  "area": "Superficie",
+  "openCommune": "Ouvrir la page de la commune",
+  "openPrefecture": "Ouvrir la page de la préfecture",
+  "communesInGazetteer": "Communes au répertoire",
+  "withNineTool": "Avec un rapport des neuf outils",
+  "onlyDsel": "Seulement DSEL/PDL complet",
+  "noAssessment": "Sans diagnostic",
+  "withoutPolygon": "Sans polygone (créées après 2016)",
+  "attribution": "Limites © OCHA COD-AB Guinée (CC BY-IGO)"
+ },
+ "communes": {
+  "title": "Communes",
+  "lead": "Une ligne par commune du répertoire provisoire, avec l'état de son diagnostic participatif climatique, les investissements programmés et la population de sa préfecture.",
+  "search": "Rechercher une commune, un code ou une préfecture",
+  "allRegions": "Toutes les régions",
+  "allPrefectures": "Toutes les préfectures",
+  "anyStatus": "Tout état de diagnostic",
+  "polygonAny": "Polygone : tous",
+  "polygonYes": "Avec polygone",
+  "polygonNo": "Sans polygone (après 2016)",
+  "count": "{a} communes sur {b}",
+  "cols": {
+   "code": "Code interne",
+   "code2025": "Code 2025",
+   "commune": "Commune",
+   "type": "Type",
+   "prefecture": "Préfecture",
+   "assessment": "Diagnostic",
+   "fieldAssessment": "Diagnostic terrain",
+   "investmentData": "Données d'investissement",
+   "tools": "Outils",
+   "provider": "Prestataire",
+   "fndl": "FNDL",
+   "bp": "PAI 2024",
+   "pop": "Pop. préf. 2024",
+   "polygon": "Polygone",
+   "docIndex": "Indice doc."
+  },
+  "fieldAny": "Diagnostic terrain : tous",
+  "fieldYes": "Diagnostic terrain : disponible",
+  "fieldNo": "Diagnostic terrain : non disponible",
+  "investAny": "Données d'investissement : toutes",
+  "investYes": "Données d'investissement : disponibles",
+  "investNo": "Données d'investissement : aucune",
+  "yes": "Oui",
+  "no": "Non",
+  "download": "Télécharger Excel",
+  "downloadTitle": "Télécharger les {n} lignes affichées dans un classeur Excel",
+  "downloading": "Préparation…",
+  "matdCode": "Code MATD 2025",
+  "internalCode": "code interne",
+  "dupWarning": "Ce code 2025 est attribué à deux communes dans la liste MATD",
+  "correctedWarning": "Code corrigé : pour cette commune, la liste MATD révisée du 1er novembre 2026 répète le code de la commune urbaine de la préfecture ; le code affiché suit le décret et reste à confirmer par le MATD",
+  "correctedShort": "corrigé, à confirmer par le MATD",
+  "prevCode": "ancien code (liste d'oct. 2026)",
+  "none": "aucun",
+  "loading": "Chargement…",
+  "excel": {
+   "sheet": "Communes",
+   "notesSheet": "Notes",
+   "title": "Couverture de la résilience climatique des communes de Guinée",
+   "generated": "Généré le {date} depuis l'application Couverture climatique de la Guinée ({n} communes après filtres).",
+   "fieldDef": "Diagnostic terrain disponible : Oui lorsqu'un document de diagnostic participatif des risques climatiques existe pour la commune (rapport climat des neuf outils, ou rapport DSEL/PDL complet qui contient les outils).",
+   "investDef": "Données d'investissement disponibles : Oui lorsqu'au moins un microprojet est listé pour la commune dans la liste FNDL (PAI 2019, 2021, 2023) ou dans la liste du budget participatif PAI 2024.",
+   "codeDef": "Code 2025 : code officiel MATD de la commune au format de la liste révisée le 1er novembre 2026 (préfecture, numéro d'ordre, région, par exemple BFA07-03). L'ancien code est celui de la première liste (octobre 2026, par exemple BFA-0307) ; les numéros d'ordre ont été réattribués, l'un ne se déduit donc pas de l'autre par une règle. Code corrigé : Oui lorsque la liste révisée répète le code d'une autre commune et que le code du décret est retenu (Allassoyah FRC02-02, Fafaya KBA02-05).",
+   "evidenceDef": "Indice de documentation : mesure, de 0 à 100 et fondée sur le texte, du degré auquel le rapport participatif de la commune documente ses éléments de preuve (événements datés, noms de lieux, notes de la matrice, texte et récit propres à la commune, institutions et options notées). Il décrit la trace écrite, non le processus communautaire. Les événements d'aléa datés sont ceux rattachés à une année dans le tableau chronologique du rapport.",
+   "sources": "Sources : ANAFIC / PAGL2 (diagnostics, listes FNDL et PAI 2024) ; OCHA COD-AB Guinée (limites, CC BY-IGO) ; UNFPA / INS via HDX COD-PS (population 2024, CC BY-IGO). Le code interne des communes est provisoire.",
+   "cols": {
+    "prefecture_code_2025": "Code préfecture 2025",
+    "region_code_2025": "Code région 2025",
+    "name_2025": "Nom officiel 2025",
+    "code_2025_prev": "Ancien code (liste d'oct. 2026)",
+    "code_2025_corrected": "Code corrigé",
+    "natural_region": "Région naturelle",
+    "admin_region": "Région administrative",
+    "prefecture_pcode": "P-code préfecture",
+    "adm3_pcode": "P-code sous-préfecture",
+    "status": "État du diagnostic",
+    "n_fndl_2019": "FNDL 2019",
+    "n_fndl_2021": "FNDL 2021",
+    "n_fndl_2023": "FNDL 2023",
+    "n_fndl": "FNDL total",
+    "area": "Superficie km² (polygone)",
+    "documentation_index": "Indice de documentation (0–100)",
+    "n_events": "Événements d'aléa datés",
+    "n_questions": "Questions de second tour"
+   }
+  }
+ },
+ "commune": {
+  "breadcrumb": "Communes",
+  "cu": "Commune urbaine",
+  "cr": "Commune rurale",
+  "prefecture": "préfecture de",
+  "region": "région de",
+  "code": "code",
+  "pcode": "P-code",
+  "sectionAssessment": "Diagnostic participatif climatique",
+  "noFile": "Aucun fichier pour cette commune dans le jeu consolidé de novembre 2025.",
+  "cols": {
+   "file": "Fichier",
+   "type": "Type",
+   "format": "Format",
+   "pages": "Pages",
+   "words": "Mots",
+   "provider": "Prestataire",
+   "tools": "Outils"
+  },
+  "counted": "retenu",
+  "actions": "Documents",
+  "view": "Voir",
+  "download": "Télécharger",
+  "original": "original",
+  "notOnline": "Non disponible en ligne",
+  "toolsTitle": "Neuf outils détectés dans le rapport retenu",
+  "toolsNote": "Détection par recherche des titres dans le texte extrait ; les rapports des préfectures de Labé suivent souvent un canevas à sept outils et ceux de Haute-Guinée contiennent l'essentiel en photographies. Non encore détecté pour les fichiers .odt/.doc.",
+  "hazardsTitle": "Aléas mentionnés (occurrences dans le texte du rapport)",
+  "note": "Note",
+  "folder": "Dossier",
+  "indicators": "Indicateurs",
+  "prefPop": "Population de la préfecture 2024",
+  "women": "dont femmes",
+  "communeArea": "Superficie de la commune (polygone HDX)",
+  "noPolygon": "pas de polygone",
+  "prefArea": "Superficie de la préfecture",
+  "centre": "Centre (lat, lon)",
+  "popNote": "La population au niveau communal n'est pas encore disponible : les projections 2024 ne sont publiées qu'au niveau des préfectures. Source : HDX COD-PS (UNFPA / INS).",
+  "investments": "Investissements",
+  "fndlCount": "Microprojets FNDL 2019–2023",
+  "bpCount": "Projets climato-résilients PAI 2024",
+  "prefPage": "Page de la préfecture : {name}",
+  "bpTitle": "Budget participatif PAI 2024 : microprojets climato-résilients",
+  "bpNone": "Aucun pour cette commune.",
+  "bpCols": {
+   "project": "Microprojet",
+   "domain": "Domaine",
+   "location": "Localisation",
+   "safeguards": "Observation des sauvegardes (grille climato-résiliente)"
+  },
+  "fndlTitle": "Microprojets FNDL (PAI 2019, 2021, 2023)",
+  "fndlCols": {
+   "pai": "PAI",
+   "project": "Microprojet",
+   "domain": "Domaine",
+   "type": "Type",
+   "works": "Travaux",
+   "location": "Localisation",
+   "beneficiaries": "Bénéficiaires"
+  },
+  "evidence": {
+   "title": "Éléments de preuve consignés dans le rapport",
+   "lead": "Lecture du texte du rapport retenu : ce qu'il date, localise et chiffre. Elle mesure la trace écrite, non la qualité des échanges avec la communauté.",
+   "index": "Indice de documentation",
+   "bands": {
+    "thin": "peu documenté",
+    "partial": "partiellement documenté",
+    "well": "bien documenté"
+   },
+   "components": {
+    "events": "Événements datés",
+    "places": "Noms de lieux et coordonnées",
+    "discrimination": "Dispersion des notes de la matrice",
+    "local_content": "Texte propre à la commune",
+    "interpretation": "Récit propre à la commune",
+    "actors_options": "Institutions et options notées"
+   },
+   "facts": {
+    "datedEvents": "Événements d'aléa datés",
+    "undated": "Aléas cités sans date",
+    "quantities": "Quantités avec unité",
+    "participants": "Participants décomptés",
+    "coordinates": "Coordonnées GPS",
+    "uniqueText": "Texte absent de tout autre rapport"
+   },
+   "none": "aucun",
+   "sharedFlag": "Plus de 60 % du texte de ce rapport figure aussi dans le rapport d'une autre commune. Vérifier ce qui est propre à cette commune avant de l'utiliser.",
+   "photoBased": "Ce rapport est en grande partie composé de photographies, que ces mesures textuelles ne lisent pas. L'indice le sous-estime.",
+   "eventsTitle": "Événements d'aléa datés dans le tableau chronologique",
+   "eventsNone": "Aucun événement d'aléa daté n'a été trouvé dans le texte.",
+   "recurrent": "récurrent",
+   "questionsTitle": "Questions de second tour",
+   "questionsLead": "Questions simples générées à partir des lacunes de ce rapport, à poser à la commune.",
+   "why": "Posée parce que"
+  }
+ },
+ "prefectures": {
+  "title": "Préfectures",
+  "lead": "Couverture des 33 préfectures du projet PAGL2 (hors Conakry). Les communes attendues sont les effectifs inscrits sur les dossiers de la base documentaire.",
+  "cols": {
+   "prefecture": "Préfecture",
+   "code2025": "Code 2025",
+   "region": "Région",
+   "natural": "Région naturelle",
+   "expected": "Attendues",
+   "inGazetteer": "Au répertoire",
+   "withReport": "Avec rapport",
+   "coverage": "Couverture",
+   "dselOnly": "DSEL seul",
+   "none": "Aucun",
+   "noPolygon": "Sans polygone",
+   "fndl": "FNDL",
+   "bp": "PAI 2024",
+   "population": "Population 2024"
+  },
+  "breadcrumb": "Préfectures",
+  "region": "région",
+  "tiles": {
+   "communes": "Communes",
+   "expected": "attendues : {n}",
+   "withReport": "Avec rapport",
+   "dselOnly": "DSEL seul",
+   "none": "Sans diagnostic",
+   "fndl": "Projets FNDL",
+   "bp": "PAI 2024",
+   "population": "Population 2024",
+   "women": "{n} femmes"
+  }
+ },
+ "assessments": {
+  "title": "Diagnostics participatifs climatiques",
+  "lead": "Le corpus des rapports des neuf outils livrés par les ONG dans le cadre du PAGL2 et consolidés par l'ANAFIC en novembre 2025 : {files} fichiers de rapport couvrant {communes} communes, plus {pdl} documents DSEL/PDL complets et {att} listes de présence.",
+  "byRegion": "Corpus par région naturelle (un rapport par commune)",
+  "cols": {
+   "region": "Région naturelle",
+   "reports": "Rapports",
+   "words": "Mots (médiane)",
+   "pages": "Pages (médiane)",
+   "tools": "Outils (médiane)",
+   "pdf": "Part PDF"
+  },
+  "toolShare": "Part des rapports où chaque outil est détecté",
+  "providers": "Prestataires détectés",
+  "providersNote": "RENASCEDD-CECODE (Basse-Guinée), GAAPE (Haute-Guinée), GT2050 (Moyenne-Guinée) et les superviseurs préfectoraux de N'Zérékoré ont chacun utilisé leur propre canevas, ce qui explique les écarts de longueur et d'outils détectés.",
+  "notDetected": "non détecté",
+  "listWithReport": "Lister les communes avec un rapport",
+  "fileCols": {
+   "commune": "Commune",
+   "prefecture": "Préfecture",
+   "file": "Fichier",
+   "format": "Format",
+   "pages": "Pages",
+   "words": "Mots",
+   "tools": "Outils",
+   "provider": "Prestataire"
+  },
+  "secondVersion": "(seconde version)",
+  "evidence": {
+   "title": "Degré de documentation des éléments de preuve",
+   "lead": "Lecture du texte des {n} rapports retenus. L'indice de documentation (0 à 100) fait la moyenne de six signaux : événements datés, noms de lieux et coordonnées, dispersion des notes de la matrice, texte propre à la commune, récit propre à la commune, institutions et options notées.",
+   "tiles": {
+    "events": "Événements d'aléa datés",
+    "eventsSub": "dans {n} communes",
+    "index": "Indice de documentation médian",
+    "indexSub": "{a} sous 25 · {b} à 50 ou plus",
+    "noQuantity": "Rapports sans quantité",
+    "noQuantitySub": "aucun nombre avec unité",
+    "participants": "Rapports décomptant les participants",
+    "participantsSub": "{n} contiennent une citation"
+   },
+   "byHazard": "Événements datés par aléa",
+   "byTemplate": "Par modèle de rapport",
+   "templates": {
+    "text_tables": "Tableaux en texte seul",
+    "photos": "Photographies, tableaux courts",
+    "standard_tables": "Tableaux standard",
+    "narrative": "Tableaux avec récit",
+    "other": "Autres et non identifiés"
+   },
+   "tcols": {
+    "template": "Modèle",
+    "reports": "Rapports",
+    "index": "Indice médian",
+    "events": "Événements datés (médiane)",
+    "unique": "Texte propre à la commune (médiane)"
+   },
+   "note": "Les rapports composés surtout de photographies obtiennent un indice faible car les mesures textuelles ne lisent pas les images. L'indice sert à cibler le suivi, non à classer les communes."
+  }
+ },
+ "data": {
+  "title": "Données et méthode",
+  "intro": "Cette application lit une base de données structurée construite à partir de la base documentaire du pilote PAGL2 IA-climat (octobre–novembre 2025). Source de données actuelle :",
+  "units": "Unités et codes",
+  "unitsText": "Le répertoire compte 363 communes dans les 33 préfectures du projet. Chaque commune porte un code provisoire (par exemple GN-BOK-BOF-07) formé de la région administrative, de la préfecture et d'un numéro d'ordre ; il sera remplacé par l'identifiant SIGAA de la commune quand l'ANAFIC le fournira. 335 communes correspondent à un polygone de sous-préfecture de la couche OCHA COD-AB (P-codes tels que GN00100107) ; les 28 communes créées après le découpage de 2016 n'ont pas encore de polygone. Chaque commune porte aussi le code officiel MATD 2025 au format de la liste révisée le 1er novembre 2026 (par exemple BFA07-03 : préfecture, numéro d'ordre, région) ; le code de la première liste (BFA-0307) est conservé comme ancien code.",
+  "assessments": "Diagnostics participatifs climatiques",
+  "assessmentsText1": "Les neuf outils du guide harmonisé de planification locale (MATD, 2022) : cartographie des aléas et des ressources, tableau chronologique, calendrier saisonnier, journée type, décision au sein du foyer, chaîne d'impact, matrice de vulnérabilité, diagramme de Venn et options d'adaptation. Le jeu de référence est le dossier",
+  "assessmentsText2": " : 338 fichiers de rapport pour 331 communes, 21 documents DSEL/PDL complets et 16 listes de présence. Le texte de chaque fichier a été extrait ; la présence de chaque outil a été détectée par recherche des titres, les aléas par comptage de mots-clés, et le nombre de pages provient du PDF, des métadonnées Word ou d'un rendu LibreOffice. Quand une commune a deux versions, la plus longue est retenue.",
+  "investments": "Investissements",
+  "investmentsText": "Microprojets FNDL des PAI 2019, 2021 et 2023 (1 985 lignes, liste ANAFIC de mai 2025) et les 465 microprojets climato-résilients retenus au budget participatif 2024, avec les observations du service des sauvegardes. Les lignes ont été rattachées aux communes par le nom au sein de la préfecture ; 63 orthographes ambiguës ont été tranchées à la main à partir des textes des rapports. Les listes n'indiquent ni coût, ni état d'exécution, ni coordonnées.",
+  "indicators": "Indicateurs",
+  "indicatorsText": "La population 2024 est la projection UNFPA / INS issue du recensement de 2014, publiée sur HDX au niveau des régions et des préfectures (COD-PS). Les superficies proviennent des polygones HDX. La population communale sera ajoutée dès qu'une série par sous-préfecture sera obtenue de l'INS ou par agrégation WorldPop.",
+  "database": "Base de données",
+  "databaseText1": "Databricks Unity Catalog (schéma prd_mega.sgpbpi163, lu au moyen d'un principal de service) : tables",
+  "databaseText2": "et les vues",
+  "databaseText3": "et",
+  "databaseText4": ". Les définitions des tables, les vues et les scripts de chargement pour Unity Catalog sont dans le dossier de l'application sous",
+  "databaseText5": ". La table",
+  "databaseText6": "est réservée au contenu structuré de chaque outil une fois extrait.",
+  "downloads": "Téléchargements et API",
+  "dlCommunes": "Polygones de sous-préfecture OCHA COD-AB avec le code du répertoire, le nom de la commune, l'indicateur de rapport et le nombre de projets (CC BY-IGO)",
+  "dlPrefectures": "Polygones des préfectures OCHA COD-AB (CC BY-IGO)",
+  "dlApi": "Table de couverture JSON des communes et des préfectures",
+  "evidenceTitle": "Mesures de preuve et questions de second tour",
+  "evidenceText1": "Chaque rapport retenu a été lu comme texte pour mesurer le degré auquel il documente ses éléments de preuve : événements d'aléa rattachés à une année dans le tableau chronologique, noms de lieux et coordonnées, quantités avec unité, dispersion des notes de la matrice de vulnérabilité, décompte des participants, citations, et part du texte absente de tout autre rapport. Six de ces signaux sont moyennés en un indice de documentation de 0 à 100. Les événements datés sont enregistrés à raison d'un par commune, année et aléa.",
+  "evidenceText2": "Pour chaque commune, jusqu'à cinq questions simples sont générées à partir des lacunes de son propre rapport, en vue d'un second tour court. Les mesures décrivent la trace écrite, non la qualité du processus communautaire, et les rapports composés surtout de photographies sont sous-estimés. Elles servent à cibler le suivi, non à classer les communes. Tables :",
+  "dlEvidence": "mesures de preuve par rapport, événements d'aléa datés et questions de second tour (Excel)",
+  "dlEvidenceApi": "JSON avec les mesures de preuve, les événements datés et les questions de second tour",
+  "dictionary": {
+   "title": "Registre des communes : dictionnaire des données",
+   "lead": "Les {n} champs du registre des communes avec la source de chacun : {ocha} proviennent du référentiel OCHA COD-AB, {piu} ont été ajoutés à partir des données complémentaires transmises par l'Unité de gestion du projet (UGP, PIU en anglais) et {derived} sont dérivés lors de la constitution du répertoire. Les valeurs d'exemple sont celles de Tamita (Boffa).",
+   "cols": {
+    "variable": "Variable",
+    "type": "Type",
+    "description": "Description et méthode",
+    "source": "Source"
+   },
+   "sources": {
+    "ocha": "Référentiel OCHA",
+    "piu": "Données UGP",
+    "derived": "Dérivé",
+    "codps": "HDX COD-PS"
+   },
+   "legend": {
+    "ocha": "Référentiel OCHA COD-AB : limites administratives de la Guinée (PAM, OCHA ROWCA, validé par ITOS), révisé en octobre 2024, CC BY-IGO. Polygones, P-codes, superficies et centres.",
+    "piu": "Données de l'Unité de gestion du projet (UGP) : données complémentaires transmises par l'ANAFIC / PAGL2 : les dossiers de diagnostic en neuf outils de novembre 2025, la liste des microprojets FNDL, la liste du budget participatif PAI 2024 et la codification MATD 2025.",
+    "derived": "Dérivé : calculé lors de la constitution du répertoire (octobre 2026) à partir des données de l'UGP : code provisoire, méthode et qualité d'appariement, indicateurs de code en double et de code corrigé, remarques.",
+    "codps": "HDX COD-PS : statistiques de population 2024 (projection UNFPA du recensement INS de 2014), niveau préfecture."
+   },
+   "types": {
+    "text": "texte",
+    "key": "texte, clé primaire",
+    "cucr": "CU / CR",
+    "boolean": "booléen",
+    "numeric": "numérique",
+    "integer": "entier",
+    "mixed": "entier / texte"
+   },
+   "viewTitle": "Calculé par commune",
+   "viewLead1": "Champs ajoutés par la vue",
+   "viewLead2": "et renvoyés par",
+   "example": "ex.",
+   "download": "Télécharger le dictionnaire des données (Excel)"
+  },
+  "dlDictionary": "dictionnaire des données du registre des communes : type, définition, méthode, source et valeur d'exemple de chaque champ",
+  "sources": "Sources et licences",
+  "src1": "ANAFIC / PAGL2 (Banque mondiale IDA 7274-GN) : diagnostics participatifs climatiques, listes FNDL et PAI 2024.",
+  "src2": "OCHA COD-AB Guinée (PAM, OCHA ROWCA, validé par ITOS), révisé en octobre 2024,",
+  "src3": "HDX COD-PS Guinée 2024 (UNFPA, INS),",
+  "ccLicence": ", CC BY-IGO."
+ },
+ "releases": {
+  "title": "Notes de version",
+  "heading": "Nouveautés",
+  "intro": "Mises à jour de l'application de couverture climatique de la Guinée, de la plus récente à la plus ancienne. L'ensemble des outils PIM-PAM est documenté sur",
+  "current": "actuelle",
+  "version": "Version",
+  "types": {
+   "release": "Lancement",
+   "feature": "Fonctionnalité",
+   "improvement": "Amélioration"
+  }
+ },
+ "eventHazards": {
+  "flood": "Inondations",
+  "drought": "Sécheresse",
+  "wind": "Vents violents",
+  "fire": "Feux de brousse",
+  "landslide": "Glissements de terrain",
+  "heat": "Chaleur extrême",
+  "storm": "Orages et foudre",
+  "heavy_rain": "Fortes pluies",
+  "epidemic": "Épidémies",
+  "pests": "Ravageurs",
+  "erosion": "Érosion"
+ },
+ "probes": {
+  "P1": {
+   "name": "Quand et où",
+   "trigger": "un aléa est cité sans jamais être daté"
+  },
+  "P2": {
+   "name": "Combien",
+   "trigger": "le rapport ne contient aucune quantité avec unité"
+  },
+  "P3": {
+   "name": "Où exactement",
+   "trigger": "le lieu est indiqué par « tous les districts », ou aucun lieu n'est nommé"
+  },
+  "P4": {
+   "name": "Qui est le plus touché",
+   "trigger": "la matrice de vulnérabilité est absente du texte, ou ses notes sont presque identiques"
+  },
+  "P5": {
+   "name": "Qui a participé",
+   "trigger": "les participants ne sont pas décomptés par sexe ou âge"
+  },
+  "P6": {
+   "name": "Par quoi commencer",
+   "trigger": "les options ne sont pas classées, ou leur origine n'est pas renseignée"
+  },
+  "P7": {
+   "name": "Ce qui est propre à la commune",
+   "trigger": "plus de 60 % du texte est partagé avec le rapport d'une autre commune"
+  },
+  "P8": {
+   "name": "Compléter l'outil",
+   "trigger": "des consignes ou lignes d'exemple du modèle restent à la place du contenu"
+  },
+  "P9": {
+   "name": "Ce qui marche déjà",
+   "trigger": "le rapport contient peu de récit propre à la commune sur les réponses apportées"
+  }
+ },
+ "notFound": {
+  "title": "Page introuvable",
+  "text": "Cette commune, préfecture ou page n'existe pas.",
+  "back": "Retour à la carte"
+ }
+}

@@ -1,0 +1,10722 @@
+[
+{
+"assessment_id": 1,
+"hazard": "Sécheresse",
+"mentions": 14
+},
+{
+"assessment_id": 1,
+"hazard": "Inondation",
+"mentions": 16
+},
+{
+"assessment_id": 1,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 1,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 1,
+"hazard": "Glissements de terrain",
+"mentions": 1
+},
+{
+"assessment_id": 1,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 1,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 2,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 2,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 2,
+"hazard": "Vents violents",
+"mentions": 2
+},
+{
+"assessment_id": 2,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 2,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 3,
+"hazard": "Sécheresse",
+"mentions": 11
+},
+{
+"assessment_id": 3,
+"hazard": "Inondation",
+"mentions": 13
+},
+{
+"assessment_id": 3,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 3,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 3,
+"hazard": "Glissements de terrain",
+"mentions": 1
+},
+{
+"assessment_id": 3,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 4,
+"hazard": "Sécheresse",
+"mentions": 7
+},
+{
+"assessment_id": 4,
+"hazard": "Inondation",
+"mentions": 3
+},
+{
+"assessment_id": 4,
+"hazard": "Vents violents",
+"mentions": 2
+},
+{
+"assessment_id": 4,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 4,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 5,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 5,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 5,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 5,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 5,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 5,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 6,
+"hazard": "Sécheresse",
+"mentions": 11
+},
+{
+"assessment_id": 6,
+"hazard": "Inondation",
+"mentions": 13
+},
+{
+"assessment_id": 6,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 6,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 6,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 7,
+"hazard": "Sécheresse",
+"mentions": 10
+},
+{
+"assessment_id": 7,
+"hazard": "Inondation",
+"mentions": 11
+},
+{
+"assessment_id": 7,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 7,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 7,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 8,
+"hazard": "Sécheresse",
+"mentions": 15
+},
+{
+"assessment_id": 8,
+"hazard": "Inondation",
+"mentions": 17
+},
+{
+"assessment_id": 8,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 8,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 8,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 8,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 8,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 9,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 9,
+"hazard": "Inondation",
+"mentions": 11
+},
+{
+"assessment_id": 9,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 9,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 10,
+"hazard": "Sécheresse",
+"mentions": 14
+},
+{
+"assessment_id": 10,
+"hazard": "Inondation",
+"mentions": 17
+},
+{
+"assessment_id": 10,
+"hazard": "Vents violents",
+"mentions": 13
+},
+{
+"assessment_id": 10,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 10,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 10,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 10,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 11,
+"hazard": "Sécheresse",
+"mentions": 15
+},
+{
+"assessment_id": 11,
+"hazard": "Inondation",
+"mentions": 18
+},
+{
+"assessment_id": 11,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 11,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 11,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 11,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 11,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 12,
+"hazard": "Sécheresse",
+"mentions": 5
+},
+{
+"assessment_id": 12,
+"hazard": "Inondation",
+"mentions": 4
+},
+{
+"assessment_id": 12,
+"hazard": "Feux de brousse",
+"mentions": 3
+},
+{
+"assessment_id": 12,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 12,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 13,
+"hazard": "Sécheresse",
+"mentions": 4
+},
+{
+"assessment_id": 13,
+"hazard": "Inondation",
+"mentions": 4
+},
+{
+"assessment_id": 13,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 13,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 13,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 14,
+"hazard": "Sécheresse",
+"mentions": 5
+},
+{
+"assessment_id": 14,
+"hazard": "Inondation",
+"mentions": 4
+},
+{
+"assessment_id": 14,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 14,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 14,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 15,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 15,
+"hazard": "Feux de brousse",
+"mentions": 3
+},
+{
+"assessment_id": 15,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 15,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 17,
+"hazard": "Sécheresse",
+"mentions": 1
+},
+{
+"assessment_id": 17,
+"hazard": "Vents violents",
+"mentions": 8
+},
+{
+"assessment_id": 18,
+"hazard": "Sécheresse",
+"mentions": 7
+},
+{
+"assessment_id": 18,
+"hazard": "Vents violents",
+"mentions": 7
+},
+{
+"assessment_id": 19,
+"hazard": "Sécheresse",
+"mentions": 8
+},
+{
+"assessment_id": 19,
+"hazard": "Inondation",
+"mentions": 9
+},
+{
+"assessment_id": 19,
+"hazard": "Vents violents",
+"mentions": 8
+},
+{
+"assessment_id": 19,
+"hazard": "Chaleur extrême",
+"mentions": 3
+},
+{
+"assessment_id": 19,
+"hazard": "Glissements de terrain",
+"mentions": 4
+},
+{
+"assessment_id": 19,
+"hazard": "Tornades",
+"mentions": 2
+},
+{
+"assessment_id": 19,
+"hazard": "Orages / foudre",
+"mentions": 4
+},
+{
+"assessment_id": 20,
+"hazard": "Sécheresse",
+"mentions": 5
+},
+{
+"assessment_id": 20,
+"hazard": "Inondation",
+"mentions": 4
+},
+{
+"assessment_id": 20,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 20,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 20,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 21,
+"hazard": "Sécheresse",
+"mentions": 5
+},
+{
+"assessment_id": 21,
+"hazard": "Inondation",
+"mentions": 5
+},
+{
+"assessment_id": 21,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 21,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 22,
+"hazard": "Sécheresse",
+"mentions": 4
+},
+{
+"assessment_id": 22,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 22,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 23,
+"hazard": "Sécheresse",
+"mentions": 7
+},
+{
+"assessment_id": 23,
+"hazard": "Inondation",
+"mentions": 3
+},
+{
+"assessment_id": 23,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 23,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 24,
+"hazard": "Sécheresse",
+"mentions": 5
+},
+{
+"assessment_id": 24,
+"hazard": "Inondation",
+"mentions": 5
+},
+{
+"assessment_id": 24,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 24,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 24,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 25,
+"hazard": "Inondation",
+"mentions": 4
+},
+{
+"assessment_id": 25,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 25,
+"hazard": "Érosion",
+"mentions": 1
+},
+{
+"assessment_id": 25,
+"hazard": "Tornades",
+"mentions": 1
+},
+{
+"assessment_id": 26,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 26,
+"hazard": "Feux de brousse",
+"mentions": 6
+},
+{
+"assessment_id": 26,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 26,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 26,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 27,
+"hazard": "Sécheresse",
+"mentions": 5
+},
+{
+"assessment_id": 27,
+"hazard": "Inondation",
+"mentions": 4
+},
+{
+"assessment_id": 27,
+"hazard": "Feux de brousse",
+"mentions": 2
+},
+{
+"assessment_id": 27,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 27,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 28,
+"hazard": "Sécheresse",
+"mentions": 5
+},
+{
+"assessment_id": 28,
+"hazard": "Inondation",
+"mentions": 5
+},
+{
+"assessment_id": 28,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 29,
+"hazard": "Sécheresse",
+"mentions": 5
+},
+{
+"assessment_id": 29,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 29,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 29,
+"hazard": "Chaleur extrême",
+"mentions": 2
+},
+{
+"assessment_id": 29,
+"hazard": "Érosion",
+"mentions": 1
+},
+{
+"assessment_id": 29,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 30,
+"hazard": "Sécheresse",
+"mentions": 5
+},
+{
+"assessment_id": 30,
+"hazard": "Inondation",
+"mentions": 5
+},
+{
+"assessment_id": 30,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 30,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 31,
+"hazard": "Sécheresse",
+"mentions": 8
+},
+{
+"assessment_id": 31,
+"hazard": "Inondation",
+"mentions": 5
+},
+{
+"assessment_id": 31,
+"hazard": "Feux de brousse",
+"mentions": 2
+},
+{
+"assessment_id": 31,
+"hazard": "Vents violents",
+"mentions": 7
+},
+{
+"assessment_id": 31,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 32,
+"hazard": "Sécheresse",
+"mentions": 5
+},
+{
+"assessment_id": 32,
+"hazard": "Inondation",
+"mentions": 5
+},
+{
+"assessment_id": 32,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 32,
+"hazard": "Vents violents",
+"mentions": 7
+},
+{
+"assessment_id": 32,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 32,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 33,
+"hazard": "Sécheresse",
+"mentions": 7
+},
+{
+"assessment_id": 33,
+"hazard": "Inondation",
+"mentions": 5
+},
+{
+"assessment_id": 33,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 33,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 33,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 34,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 34,
+"hazard": "Inondation",
+"mentions": 5
+},
+{
+"assessment_id": 34,
+"hazard": "Vents violents",
+"mentions": 7
+},
+{
+"assessment_id": 34,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 34,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 35,
+"hazard": "Inondation",
+"mentions": 8
+},
+{
+"assessment_id": 35,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 35,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 35,
+"hazard": "Chaleur extrême",
+"mentions": 10
+},
+{
+"assessment_id": 35,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 35,
+"hazard": "Orages / foudre",
+"mentions": 5
+},
+{
+"assessment_id": 35,
+"hazard": "Épidémies",
+"mentions": 3
+},
+{
+"assessment_id": 36,
+"hazard": "Inondation",
+"mentions": 12
+},
+{
+"assessment_id": 36,
+"hazard": "Vents violents",
+"mentions": 8
+},
+{
+"assessment_id": 36,
+"hazard": "Chaleur extrême",
+"mentions": 10
+},
+{
+"assessment_id": 36,
+"hazard": "Orages / foudre",
+"mentions": 6
+},
+{
+"assessment_id": 36,
+"hazard": "Épidémies",
+"mentions": 3
+},
+{
+"assessment_id": 37,
+"hazard": "Inondation",
+"mentions": 9
+},
+{
+"assessment_id": 37,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 37,
+"hazard": "Chaleur extrême",
+"mentions": 3
+},
+{
+"assessment_id": 37,
+"hazard": "Glissements de terrain",
+"mentions": 1
+},
+{
+"assessment_id": 37,
+"hazard": "Orages / foudre",
+"mentions": 7
+},
+{
+"assessment_id": 37,
+"hazard": "Ensablement",
+"mentions": 1
+},
+{
+"assessment_id": 37,
+"hazard": "Épidémies",
+"mentions": 3
+},
+{
+"assessment_id": 38,
+"hazard": "Sécheresse",
+"mentions": 3
+},
+{
+"assessment_id": 38,
+"hazard": "Inondation",
+"mentions": 6
+},
+{
+"assessment_id": 38,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 38,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 38,
+"hazard": "Chaleur extrême",
+"mentions": 4
+},
+{
+"assessment_id": 38,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 39,
+"hazard": "Sécheresse",
+"mentions": 2
+},
+{
+"assessment_id": 39,
+"hazard": "Inondation",
+"mentions": 8
+},
+{
+"assessment_id": 39,
+"hazard": "Feux de brousse",
+"mentions": 6
+},
+{
+"assessment_id": 39,
+"hazard": "Vents violents",
+"mentions": 8
+},
+{
+"assessment_id": 40,
+"hazard": "Sécheresse",
+"mentions": 1
+},
+{
+"assessment_id": 40,
+"hazard": "Inondation",
+"mentions": 10
+},
+{
+"assessment_id": 40,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 40,
+"hazard": "Vents violents",
+"mentions": 8
+},
+{
+"assessment_id": 40,
+"hazard": "Chaleur extrême",
+"mentions": 8
+},
+{
+"assessment_id": 40,
+"hazard": "Glissements de terrain",
+"mentions": 1
+},
+{
+"assessment_id": 41,
+"hazard": "Sécheresse",
+"mentions": 1
+},
+{
+"assessment_id": 41,
+"hazard": "Inondation",
+"mentions": 13
+},
+{
+"assessment_id": 41,
+"hazard": "Feux de brousse",
+"mentions": 5
+},
+{
+"assessment_id": 41,
+"hazard": "Vents violents",
+"mentions": 8
+},
+{
+"assessment_id": 41,
+"hazard": "Chaleur extrême",
+"mentions": 11
+},
+{
+"assessment_id": 42,
+"hazard": "Sécheresse",
+"mentions": 4
+},
+{
+"assessment_id": 42,
+"hazard": "Inondation",
+"mentions": 4
+},
+{
+"assessment_id": 42,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 42,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 42,
+"hazard": "Chaleur extrême",
+"mentions": 3
+},
+{
+"assessment_id": 43,
+"hazard": "Sécheresse",
+"mentions": 1
+},
+{
+"assessment_id": 43,
+"hazard": "Inondation",
+"mentions": 9
+},
+{
+"assessment_id": 43,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 43,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 43,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 43,
+"hazard": "Érosion",
+"mentions": 1
+},
+{
+"assessment_id": 44,
+"hazard": "Sécheresse",
+"mentions": 1
+},
+{
+"assessment_id": 44,
+"hazard": "Inondation",
+"mentions": 8
+},
+{
+"assessment_id": 44,
+"hazard": "Feux de brousse",
+"mentions": 2
+},
+{
+"assessment_id": 44,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 45,
+"hazard": "Sécheresse",
+"mentions": 2
+},
+{
+"assessment_id": 45,
+"hazard": "Inondation",
+"mentions": 10
+},
+{
+"assessment_id": 45,
+"hazard": "Feux de brousse",
+"mentions": 7
+},
+{
+"assessment_id": 45,
+"hazard": "Vents violents",
+"mentions": 9
+},
+{
+"assessment_id": 45,
+"hazard": "Chaleur extrême",
+"mentions": 10
+},
+{
+"assessment_id": 46,
+"hazard": "Sécheresse",
+"mentions": 1
+},
+{
+"assessment_id": 46,
+"hazard": "Inondation",
+"mentions": 10
+},
+{
+"assessment_id": 46,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 46,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 46,
+"hazard": "Chaleur extrême",
+"mentions": 4
+},
+{
+"assessment_id": 46,
+"hazard": "Érosion",
+"mentions": 1
+},
+{
+"assessment_id": 47,
+"hazard": "Sécheresse",
+"mentions": 2
+},
+{
+"assessment_id": 47,
+"hazard": "Inondation",
+"mentions": 8
+},
+{
+"assessment_id": 47,
+"hazard": "Feux de brousse",
+"mentions": 3
+},
+{
+"assessment_id": 47,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 47,
+"hazard": "Chaleur extrême",
+"mentions": 3
+},
+{
+"assessment_id": 47,
+"hazard": "Érosion",
+"mentions": 1
+},
+{
+"assessment_id": 48,
+"hazard": "Sécheresse",
+"mentions": 1
+},
+{
+"assessment_id": 48,
+"hazard": "Inondation",
+"mentions": 10
+},
+{
+"assessment_id": 48,
+"hazard": "Feux de brousse",
+"mentions": 3
+},
+{
+"assessment_id": 48,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 48,
+"hazard": "Chaleur extrême",
+"mentions": 2
+},
+{
+"assessment_id": 48,
+"hazard": "Glissements de terrain",
+"mentions": 1
+},
+{
+"assessment_id": 49,
+"hazard": "Sécheresse",
+"mentions": 3
+},
+{
+"assessment_id": 49,
+"hazard": "Inondation",
+"mentions": 12
+},
+{
+"assessment_id": 49,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 49,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 49,
+"hazard": "Érosion",
+"mentions": 4
+},
+{
+"assessment_id": 49,
+"hazard": "Tornades",
+"mentions": 5
+},
+{
+"assessment_id": 49,
+"hazard": "Orages / foudre",
+"mentions": 9
+},
+{
+"assessment_id": 50,
+"hazard": "Sécheresse",
+"mentions": 1
+},
+{
+"assessment_id": 50,
+"hazard": "Inondation",
+"mentions": 8
+},
+{
+"assessment_id": 50,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 50,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 50,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 50,
+"hazard": "Orages / foudre",
+"mentions": 14
+},
+{
+"assessment_id": 51,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 51,
+"hazard": "Vents violents",
+"mentions": 7
+},
+{
+"assessment_id": 51,
+"hazard": "Érosion",
+"mentions": 3
+},
+{
+"assessment_id": 52,
+"hazard": "Sécheresse",
+"mentions": 10
+},
+{
+"assessment_id": 52,
+"hazard": "Inondation",
+"mentions": 13
+},
+{
+"assessment_id": 52,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 52,
+"hazard": "Vents violents",
+"mentions": 8
+},
+{
+"assessment_id": 52,
+"hazard": "Pluies diluviennes",
+"mentions": 4
+},
+{
+"assessment_id": 52,
+"hazard": "Érosion",
+"mentions": 6
+},
+{
+"assessment_id": 52,
+"hazard": "Glissements de terrain",
+"mentions": 1
+},
+{
+"assessment_id": 52,
+"hazard": "Orages / foudre",
+"mentions": 2
+},
+{
+"assessment_id": 53,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 53,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 53,
+"hazard": "Feux de brousse",
+"mentions": 3
+},
+{
+"assessment_id": 53,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 53,
+"hazard": "Orages / foudre",
+"mentions": 8
+},
+{
+"assessment_id": 55,
+"hazard": "Sécheresse",
+"mentions": 1
+},
+{
+"assessment_id": 55,
+"hazard": "Inondation",
+"mentions": 14
+},
+{
+"assessment_id": 55,
+"hazard": "Feux de brousse",
+"mentions": 3
+},
+{
+"assessment_id": 55,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 55,
+"hazard": "Pluies diluviennes",
+"mentions": 3
+},
+{
+"assessment_id": 55,
+"hazard": "Érosion",
+"mentions": 3
+},
+{
+"assessment_id": 56,
+"hazard": "Sécheresse",
+"mentions": 8
+},
+{
+"assessment_id": 56,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 56,
+"hazard": "Feux de brousse",
+"mentions": 3
+},
+{
+"assessment_id": 56,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 56,
+"hazard": "Érosion",
+"mentions": 1
+},
+{
+"assessment_id": 56,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 57,
+"hazard": "Inondation",
+"mentions": 8
+},
+{
+"assessment_id": 57,
+"hazard": "Feux de brousse",
+"mentions": 6
+},
+{
+"assessment_id": 58,
+"hazard": "Sécheresse",
+"mentions": 4
+},
+{
+"assessment_id": 58,
+"hazard": "Inondation",
+"mentions": 5
+},
+{
+"assessment_id": 58,
+"hazard": "Feux de brousse",
+"mentions": 3
+},
+{
+"assessment_id": 58,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 58,
+"hazard": "Pluies diluviennes",
+"mentions": 3
+},
+{
+"assessment_id": 59,
+"hazard": "Sécheresse",
+"mentions": 1
+},
+{
+"assessment_id": 59,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 59,
+"hazard": "Feux de brousse",
+"mentions": 3
+},
+{
+"assessment_id": 59,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 59,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 59,
+"hazard": "Érosion",
+"mentions": 2
+},
+{
+"assessment_id": 59,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 59,
+"hazard": "Ensablement",
+"mentions": 1
+},
+{
+"assessment_id": 60,
+"hazard": "Sécheresse",
+"mentions": 9
+},
+{
+"assessment_id": 60,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 60,
+"hazard": "Feux de brousse",
+"mentions": 5
+},
+{
+"assessment_id": 60,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 62,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 62,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 62,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 63,
+"hazard": "Sécheresse",
+"mentions": 7
+},
+{
+"assessment_id": 63,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 63,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 63,
+"hazard": "Vents violents",
+"mentions": 2
+},
+{
+"assessment_id": 63,
+"hazard": "Érosion",
+"mentions": 1
+},
+{
+"assessment_id": 63,
+"hazard": "Orages / foudre",
+"mentions": 2
+},
+{
+"assessment_id": 63,
+"hazard": "Ensablement",
+"mentions": 1
+},
+{
+"assessment_id": 64,
+"hazard": "Sécheresse",
+"mentions": 8
+},
+{
+"assessment_id": 64,
+"hazard": "Inondation",
+"mentions": 4
+},
+{
+"assessment_id": 64,
+"hazard": "Feux de brousse",
+"mentions": 5
+},
+{
+"assessment_id": 64,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 65,
+"hazard": "Sécheresse",
+"mentions": 9
+},
+{
+"assessment_id": 65,
+"hazard": "Inondation",
+"mentions": 5
+},
+{
+"assessment_id": 65,
+"hazard": "Feux de brousse",
+"mentions": 3
+},
+{
+"assessment_id": 65,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 66,
+"hazard": "Sécheresse",
+"mentions": 9
+},
+{
+"assessment_id": 66,
+"hazard": "Inondation",
+"mentions": 5
+},
+{
+"assessment_id": 66,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 66,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 66,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 67,
+"hazard": "Sécheresse",
+"mentions": 8
+},
+{
+"assessment_id": 67,
+"hazard": "Inondation",
+"mentions": 6
+},
+{
+"assessment_id": 67,
+"hazard": "Feux de brousse",
+"mentions": 3
+},
+{
+"assessment_id": 67,
+"hazard": "Vents violents",
+"mentions": 2
+},
+{
+"assessment_id": 67,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 68,
+"hazard": "Sécheresse",
+"mentions": 8
+},
+{
+"assessment_id": 68,
+"hazard": "Inondation",
+"mentions": 6
+},
+{
+"assessment_id": 68,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 68,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 69,
+"hazard": "Sécheresse",
+"mentions": 14
+},
+{
+"assessment_id": 69,
+"hazard": "Inondation",
+"mentions": 15
+},
+{
+"assessment_id": 69,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 69,
+"hazard": "Vents violents",
+"mentions": 13
+},
+{
+"assessment_id": 69,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 69,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 69,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 69,
+"hazard": "Orages / foudre",
+"mentions": 4
+},
+{
+"assessment_id": 70,
+"hazard": "Sécheresse",
+"mentions": 15
+},
+{
+"assessment_id": 70,
+"hazard": "Inondation",
+"mentions": 17
+},
+{
+"assessment_id": 70,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 70,
+"hazard": "Vents violents",
+"mentions": 15
+},
+{
+"assessment_id": 70,
+"hazard": "Pluies diluviennes",
+"mentions": 2
+},
+{
+"assessment_id": 70,
+"hazard": "Chaleur extrême",
+"mentions": 2
+},
+{
+"assessment_id": 70,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 70,
+"hazard": "Orages / foudre",
+"mentions": 2
+},
+{
+"assessment_id": 71,
+"hazard": "Sécheresse",
+"mentions": 16
+},
+{
+"assessment_id": 71,
+"hazard": "Inondation",
+"mentions": 17
+},
+{
+"assessment_id": 71,
+"hazard": "Feux de brousse",
+"mentions": 3
+},
+{
+"assessment_id": 71,
+"hazard": "Vents violents",
+"mentions": 12
+},
+{
+"assessment_id": 71,
+"hazard": "Pluies diluviennes",
+"mentions": 2
+},
+{
+"assessment_id": 71,
+"hazard": "Chaleur extrême",
+"mentions": 2
+},
+{
+"assessment_id": 71,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 71,
+"hazard": "Tornades",
+"mentions": 1
+},
+{
+"assessment_id": 71,
+"hazard": "Orages / foudre",
+"mentions": 2
+},
+{
+"assessment_id": 72,
+"hazard": "Sécheresse",
+"mentions": 14
+},
+{
+"assessment_id": 72,
+"hazard": "Inondation",
+"mentions": 15
+},
+{
+"assessment_id": 72,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 72,
+"hazard": "Vents violents",
+"mentions": 12
+},
+{
+"assessment_id": 72,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 72,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 72,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 72,
+"hazard": "Orages / foudre",
+"mentions": 4
+},
+{
+"assessment_id": 73,
+"hazard": "Sécheresse",
+"mentions": 20
+},
+{
+"assessment_id": 73,
+"hazard": "Inondation",
+"mentions": 19
+},
+{
+"assessment_id": 73,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 73,
+"hazard": "Vents violents",
+"mentions": 16
+},
+{
+"assessment_id": 73,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 73,
+"hazard": "Tornades",
+"mentions": 1
+},
+{
+"assessment_id": 74,
+"hazard": "Sécheresse",
+"mentions": 3
+},
+{
+"assessment_id": 74,
+"hazard": "Inondation",
+"mentions": 20
+},
+{
+"assessment_id": 74,
+"hazard": "Vents violents",
+"mentions": 14
+},
+{
+"assessment_id": 74,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 74,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 74,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 75,
+"hazard": "Sécheresse",
+"mentions": 20
+},
+{
+"assessment_id": 75,
+"hazard": "Inondation",
+"mentions": 13
+},
+{
+"assessment_id": 75,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 75,
+"hazard": "Vents violents",
+"mentions": 17
+},
+{
+"assessment_id": 75,
+"hazard": "Glissements de terrain",
+"mentions": 5
+},
+{
+"assessment_id": 76,
+"hazard": "Sécheresse",
+"mentions": 19
+},
+{
+"assessment_id": 76,
+"hazard": "Inondation",
+"mentions": 17
+},
+{
+"assessment_id": 76,
+"hazard": "Feux de brousse",
+"mentions": 3
+},
+{
+"assessment_id": 76,
+"hazard": "Vents violents",
+"mentions": 18
+},
+{
+"assessment_id": 77,
+"hazard": "Sécheresse",
+"mentions": 20
+},
+{
+"assessment_id": 77,
+"hazard": "Inondation",
+"mentions": 19
+},
+{
+"assessment_id": 77,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 77,
+"hazard": "Vents violents",
+"mentions": 16
+},
+{
+"assessment_id": 77,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 77,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 77,
+"hazard": "Tornades",
+"mentions": 1
+},
+{
+"assessment_id": 78,
+"hazard": "Sécheresse",
+"mentions": 13
+},
+{
+"assessment_id": 78,
+"hazard": "Inondation",
+"mentions": 1
+},
+{
+"assessment_id": 78,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 78,
+"hazard": "Vents violents",
+"mentions": 16
+},
+{
+"assessment_id": 78,
+"hazard": "Tornades",
+"mentions": 3
+},
+{
+"assessment_id": 79,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 79,
+"hazard": "Inondation",
+"mentions": 21
+},
+{
+"assessment_id": 79,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 79,
+"hazard": "Vents violents",
+"mentions": 14
+},
+{
+"assessment_id": 79,
+"hazard": "Glissements de terrain",
+"mentions": 3
+},
+{
+"assessment_id": 79,
+"hazard": "Tornades",
+"mentions": 1
+},
+{
+"assessment_id": 80,
+"hazard": "Sécheresse",
+"mentions": 17
+},
+{
+"assessment_id": 80,
+"hazard": "Inondation",
+"mentions": 1
+},
+{
+"assessment_id": 80,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 80,
+"hazard": "Vents violents",
+"mentions": 16
+},
+{
+"assessment_id": 81,
+"hazard": "Sécheresse",
+"mentions": 16
+},
+{
+"assessment_id": 81,
+"hazard": "Inondation",
+"mentions": 16
+},
+{
+"assessment_id": 81,
+"hazard": "Feux de brousse",
+"mentions": 9
+},
+{
+"assessment_id": 81,
+"hazard": "Vents violents",
+"mentions": 9
+},
+{
+"assessment_id": 81,
+"hazard": "Glissements de terrain",
+"mentions": 3
+},
+{
+"assessment_id": 81,
+"hazard": "Orages / foudre",
+"mentions": 2
+},
+{
+"assessment_id": 82,
+"hazard": "Sécheresse",
+"mentions": 1
+},
+{
+"assessment_id": 82,
+"hazard": "Inondation",
+"mentions": 23
+},
+{
+"assessment_id": 82,
+"hazard": "Feux de brousse",
+"mentions": 2
+},
+{
+"assessment_id": 82,
+"hazard": "Vents violents",
+"mentions": 18
+},
+{
+"assessment_id": 82,
+"hazard": "Pluies diluviennes",
+"mentions": 3
+},
+{
+"assessment_id": 82,
+"hazard": "Chaleur extrême",
+"mentions": 13
+},
+{
+"assessment_id": 82,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 82,
+"hazard": "Orages / foudre",
+"mentions": 2
+},
+{
+"assessment_id": 83,
+"hazard": "Sécheresse",
+"mentions": 15
+},
+{
+"assessment_id": 83,
+"hazard": "Inondation",
+"mentions": 17
+},
+{
+"assessment_id": 83,
+"hazard": "Feux de brousse",
+"mentions": 10
+},
+{
+"assessment_id": 83,
+"hazard": "Vents violents",
+"mentions": 12
+},
+{
+"assessment_id": 83,
+"hazard": "Chaleur extrême",
+"mentions": 3
+},
+{
+"assessment_id": 83,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 83,
+"hazard": "Orages / foudre",
+"mentions": 3
+},
+{
+"assessment_id": 84,
+"hazard": "Sécheresse",
+"mentions": 15
+},
+{
+"assessment_id": 84,
+"hazard": "Inondation",
+"mentions": 19
+},
+{
+"assessment_id": 84,
+"hazard": "Feux de brousse",
+"mentions": 10
+},
+{
+"assessment_id": 84,
+"hazard": "Vents violents",
+"mentions": 13
+},
+{
+"assessment_id": 84,
+"hazard": "Chaleur extrême",
+"mentions": 3
+},
+{
+"assessment_id": 84,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 84,
+"hazard": "Orages / foudre",
+"mentions": 3
+},
+{
+"assessment_id": 85,
+"hazard": "Sécheresse",
+"mentions": 10
+},
+{
+"assessment_id": 85,
+"hazard": "Inondation",
+"mentions": 10
+},
+{
+"assessment_id": 85,
+"hazard": "Feux de brousse",
+"mentions": 9
+},
+{
+"assessment_id": 85,
+"hazard": "Vents violents",
+"mentions": 7
+},
+{
+"assessment_id": 85,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 85,
+"hazard": "Orages / foudre",
+"mentions": 3
+},
+{
+"assessment_id": 85,
+"hazard": "Épidémies",
+"mentions": 2
+},
+{
+"assessment_id": 86,
+"hazard": "Sécheresse",
+"mentions": 22
+},
+{
+"assessment_id": 86,
+"hazard": "Inondation",
+"mentions": 26
+},
+{
+"assessment_id": 86,
+"hazard": "Feux de brousse",
+"mentions": 32
+},
+{
+"assessment_id": 86,
+"hazard": "Vents violents",
+"mentions": 18
+},
+{
+"assessment_id": 86,
+"hazard": "Chaleur extrême",
+"mentions": 13
+},
+{
+"assessment_id": 86,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 86,
+"hazard": "Orages / foudre",
+"mentions": 3
+},
+{
+"assessment_id": 87,
+"hazard": "Sécheresse",
+"mentions": 18
+},
+{
+"assessment_id": 87,
+"hazard": "Inondation",
+"mentions": 17
+},
+{
+"assessment_id": 87,
+"hazard": "Feux de brousse",
+"mentions": 14
+},
+{
+"assessment_id": 87,
+"hazard": "Vents violents",
+"mentions": 13
+},
+{
+"assessment_id": 87,
+"hazard": "Chaleur extrême",
+"mentions": 11
+},
+{
+"assessment_id": 87,
+"hazard": "Érosion",
+"mentions": 14
+},
+{
+"assessment_id": 87,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 87,
+"hazard": "Orages / foudre",
+"mentions": 3
+},
+{
+"assessment_id": 88,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 88,
+"hazard": "Inondation",
+"mentions": 4
+},
+{
+"assessment_id": 88,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 88,
+"hazard": "Vents violents",
+"mentions": 2
+},
+{
+"assessment_id": 88,
+"hazard": "Érosion",
+"mentions": 1
+},
+{
+"assessment_id": 88,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 88,
+"hazard": "Orages / foudre",
+"mentions": 2
+},
+{
+"assessment_id": 89,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 89,
+"hazard": "Inondation",
+"mentions": 3
+},
+{
+"assessment_id": 89,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 89,
+"hazard": "Vents violents",
+"mentions": 2
+},
+{
+"assessment_id": 89,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 89,
+"hazard": "Érosion",
+"mentions": 1
+},
+{
+"assessment_id": 89,
+"hazard": "Orages / foudre",
+"mentions": 2
+},
+{
+"assessment_id": 90,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 90,
+"hazard": "Inondation",
+"mentions": 3
+},
+{
+"assessment_id": 90,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 90,
+"hazard": "Vents violents",
+"mentions": 1
+},
+{
+"assessment_id": 90,
+"hazard": "Érosion",
+"mentions": 1
+},
+{
+"assessment_id": 90,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 91,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 91,
+"hazard": "Inondation",
+"mentions": 4
+},
+{
+"assessment_id": 91,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 91,
+"hazard": "Vents violents",
+"mentions": 2
+},
+{
+"assessment_id": 91,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 91,
+"hazard": "Érosion",
+"mentions": 1
+},
+{
+"assessment_id": 91,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 92,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 92,
+"hazard": "Inondation",
+"mentions": 5
+},
+{
+"assessment_id": 92,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 92,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 92,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 92,
+"hazard": "Érosion",
+"mentions": 1
+},
+{
+"assessment_id": 92,
+"hazard": "Orages / foudre",
+"mentions": 3
+},
+{
+"assessment_id": 93,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 93,
+"hazard": "Inondation",
+"mentions": 4
+},
+{
+"assessment_id": 93,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 93,
+"hazard": "Vents violents",
+"mentions": 1
+},
+{
+"assessment_id": 93,
+"hazard": "Érosion",
+"mentions": 1
+},
+{
+"assessment_id": 93,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 94,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 94,
+"hazard": "Inondation",
+"mentions": 6
+},
+{
+"assessment_id": 94,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 94,
+"hazard": "Vents violents",
+"mentions": 2
+},
+{
+"assessment_id": 94,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 94,
+"hazard": "Érosion",
+"mentions": 1
+},
+{
+"assessment_id": 94,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 95,
+"hazard": "Sécheresse",
+"mentions": 7
+},
+{
+"assessment_id": 95,
+"hazard": "Inondation",
+"mentions": 4
+},
+{
+"assessment_id": 95,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 95,
+"hazard": "Vents violents",
+"mentions": 1
+},
+{
+"assessment_id": 95,
+"hazard": "Orages / foudre",
+"mentions": 2
+},
+{
+"assessment_id": 96,
+"hazard": "Sécheresse",
+"mentions": 4
+},
+{
+"assessment_id": 96,
+"hazard": "Inondation",
+"mentions": 6
+},
+{
+"assessment_id": 96,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 96,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 96,
+"hazard": "Chaleur extrême",
+"mentions": 2
+},
+{
+"assessment_id": 96,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 97,
+"hazard": "Sécheresse",
+"mentions": 3
+},
+{
+"assessment_id": 97,
+"hazard": "Inondation",
+"mentions": 2
+},
+{
+"assessment_id": 97,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 97,
+"hazard": "Vents violents",
+"mentions": 1
+},
+{
+"assessment_id": 97,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 98,
+"hazard": "Sécheresse",
+"mentions": 2
+},
+{
+"assessment_id": 98,
+"hazard": "Inondation",
+"mentions": 2
+},
+{
+"assessment_id": 98,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 98,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 98,
+"hazard": "Glissements de terrain",
+"mentions": 1
+},
+{
+"assessment_id": 98,
+"hazard": "Épidémies",
+"mentions": 2
+},
+{
+"assessment_id": 99,
+"hazard": "Sécheresse",
+"mentions": 4
+},
+{
+"assessment_id": 99,
+"hazard": "Inondation",
+"mentions": 4
+},
+{
+"assessment_id": 99,
+"hazard": "Vents violents",
+"mentions": 1
+},
+{
+"assessment_id": 99,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 100,
+"hazard": "Sécheresse",
+"mentions": 3
+},
+{
+"assessment_id": 100,
+"hazard": "Inondation",
+"mentions": 3
+},
+{
+"assessment_id": 100,
+"hazard": "Feux de brousse",
+"mentions": 2
+},
+{
+"assessment_id": 100,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 100,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 100,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 101,
+"hazard": "Sécheresse",
+"mentions": 3
+},
+{
+"assessment_id": 101,
+"hazard": "Inondation",
+"mentions": 5
+},
+{
+"assessment_id": 101,
+"hazard": "Feux de brousse",
+"mentions": 2
+},
+{
+"assessment_id": 101,
+"hazard": "Vents violents",
+"mentions": 2
+},
+{
+"assessment_id": 101,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 102,
+"hazard": "Sécheresse",
+"mentions": 2
+},
+{
+"assessment_id": 102,
+"hazard": "Inondation",
+"mentions": 1
+},
+{
+"assessment_id": 102,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 102,
+"hazard": "Orages / foudre",
+"mentions": 8
+},
+{
+"assessment_id": 103,
+"hazard": "Sécheresse",
+"mentions": 3
+},
+{
+"assessment_id": 103,
+"hazard": "Inondation",
+"mentions": 2
+},
+{
+"assessment_id": 103,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 103,
+"hazard": "Vents violents",
+"mentions": 1
+},
+{
+"assessment_id": 103,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 104,
+"hazard": "Sécheresse",
+"mentions": 5
+},
+{
+"assessment_id": 104,
+"hazard": "Inondation",
+"mentions": 5
+},
+{
+"assessment_id": 104,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 104,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 104,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 104,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 105,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 105,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 105,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 105,
+"hazard": "Glissements de terrain",
+"mentions": 3
+},
+{
+"assessment_id": 105,
+"hazard": "Orages / foudre",
+"mentions": 2
+},
+{
+"assessment_id": 106,
+"hazard": "Sécheresse",
+"mentions": 7
+},
+{
+"assessment_id": 106,
+"hazard": "Inondation",
+"mentions": 8
+},
+{
+"assessment_id": 106,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 106,
+"hazard": "Glissements de terrain",
+"mentions": 3
+},
+{
+"assessment_id": 106,
+"hazard": "Orages / foudre",
+"mentions": 3
+},
+{
+"assessment_id": 107,
+"hazard": "Sécheresse",
+"mentions": 5
+},
+{
+"assessment_id": 107,
+"hazard": "Inondation",
+"mentions": 5
+},
+{
+"assessment_id": 107,
+"hazard": "Feux de brousse",
+"mentions": 3
+},
+{
+"assessment_id": 107,
+"hazard": "Vents violents",
+"mentions": 2
+},
+{
+"assessment_id": 107,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 108,
+"hazard": "Sécheresse",
+"mentions": 5
+},
+{
+"assessment_id": 108,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 108,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 108,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 108,
+"hazard": "Orages / foudre",
+"mentions": 2
+},
+{
+"assessment_id": 109,
+"hazard": "Sécheresse",
+"mentions": 5
+},
+{
+"assessment_id": 109,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 109,
+"hazard": "Vents violents",
+"mentions": 7
+},
+{
+"assessment_id": 109,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 109,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 109,
+"hazard": "Orages / foudre",
+"mentions": 2
+},
+{
+"assessment_id": 110,
+"hazard": "Sécheresse",
+"mentions": 5
+},
+{
+"assessment_id": 110,
+"hazard": "Inondation",
+"mentions": 6
+},
+{
+"assessment_id": 110,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 110,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 110,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 110,
+"hazard": "Glissements de terrain",
+"mentions": 1
+},
+{
+"assessment_id": 110,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 111,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 111,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 111,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 111,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 111,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 111,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 111,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 112,
+"hazard": "Sécheresse",
+"mentions": 16
+},
+{
+"assessment_id": 112,
+"hazard": "Inondation",
+"mentions": 19
+},
+{
+"assessment_id": 112,
+"hazard": "Vents violents",
+"mentions": 15
+},
+{
+"assessment_id": 112,
+"hazard": "Glissements de terrain",
+"mentions": 4
+},
+{
+"assessment_id": 112,
+"hazard": "Orages / foudre",
+"mentions": 2
+},
+{
+"assessment_id": 113,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 113,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 113,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 113,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 113,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 113,
+"hazard": "Orages / foudre",
+"mentions": 3
+},
+{
+"assessment_id": 113,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 114,
+"hazard": "Sécheresse",
+"mentions": 4
+},
+{
+"assessment_id": 114,
+"hazard": "Inondation",
+"mentions": 5
+},
+{
+"assessment_id": 114,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 114,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 114,
+"hazard": "Glissements de terrain",
+"mentions": 1
+},
+{
+"assessment_id": 114,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 115,
+"hazard": "Sécheresse",
+"mentions": 7
+},
+{
+"assessment_id": 115,
+"hazard": "Inondation",
+"mentions": 9
+},
+{
+"assessment_id": 115,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 115,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 115,
+"hazard": "Glissements de terrain",
+"mentions": 4
+},
+{
+"assessment_id": 115,
+"hazard": "Orages / foudre",
+"mentions": 2
+},
+{
+"assessment_id": 116,
+"hazard": "Sécheresse",
+"mentions": 5
+},
+{
+"assessment_id": 116,
+"hazard": "Inondation",
+"mentions": 6
+},
+{
+"assessment_id": 116,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 116,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 116,
+"hazard": "Orages / foudre",
+"mentions": 3
+},
+{
+"assessment_id": 120,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 120,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 120,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 120,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 120,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 121,
+"hazard": "Sécheresse",
+"mentions": 4
+},
+{
+"assessment_id": 121,
+"hazard": "Inondation",
+"mentions": 5
+},
+{
+"assessment_id": 121,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 121,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 121,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 122,
+"hazard": "Sécheresse",
+"mentions": 2
+},
+{
+"assessment_id": 122,
+"hazard": "Inondation",
+"mentions": 2
+},
+{
+"assessment_id": 122,
+"hazard": "Vents violents",
+"mentions": 1
+},
+{
+"assessment_id": 122,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 122,
+"hazard": "Tornades",
+"mentions": 1
+},
+{
+"assessment_id": 122,
+"hazard": "Épidémies",
+"mentions": 2
+},
+{
+"assessment_id": 123,
+"hazard": "Sécheresse",
+"mentions": 4
+},
+{
+"assessment_id": 123,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 123,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 123,
+"hazard": "Chaleur extrême",
+"mentions": 2
+},
+{
+"assessment_id": 123,
+"hazard": "Épidémies",
+"mentions": 3
+},
+{
+"assessment_id": 124,
+"hazard": "Sécheresse",
+"mentions": 4
+},
+{
+"assessment_id": 124,
+"hazard": "Inondation",
+"mentions": 4
+},
+{
+"assessment_id": 124,
+"hazard": "Vents violents",
+"mentions": 2
+},
+{
+"assessment_id": 124,
+"hazard": "Épidémies",
+"mentions": 2
+},
+{
+"assessment_id": 125,
+"hazard": "Sécheresse",
+"mentions": 4
+},
+{
+"assessment_id": 125,
+"hazard": "Inondation",
+"mentions": 4
+},
+{
+"assessment_id": 125,
+"hazard": "Vents violents",
+"mentions": 1
+},
+{
+"assessment_id": 125,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 125,
+"hazard": "Tornades",
+"mentions": 1
+},
+{
+"assessment_id": 125,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 126,
+"hazard": "Sécheresse",
+"mentions": 4
+},
+{
+"assessment_id": 126,
+"hazard": "Inondation",
+"mentions": 9
+},
+{
+"assessment_id": 126,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 126,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 126,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 127,
+"hazard": "Sécheresse",
+"mentions": 2
+},
+{
+"assessment_id": 127,
+"hazard": "Inondation",
+"mentions": 4
+},
+{
+"assessment_id": 127,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 128,
+"hazard": "Sécheresse",
+"mentions": 2
+},
+{
+"assessment_id": 128,
+"hazard": "Inondation",
+"mentions": 6
+},
+{
+"assessment_id": 128,
+"hazard": "Épidémies",
+"mentions": 3
+},
+{
+"assessment_id": 129,
+"hazard": "Sécheresse",
+"mentions": 3
+},
+{
+"assessment_id": 129,
+"hazard": "Inondation",
+"mentions": 13
+},
+{
+"assessment_id": 129,
+"hazard": "Épidémies",
+"mentions": 3
+},
+{
+"assessment_id": 130,
+"hazard": "Sécheresse",
+"mentions": 11
+},
+{
+"assessment_id": 130,
+"hazard": "Inondation",
+"mentions": 9
+},
+{
+"assessment_id": 130,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 130,
+"hazard": "Érosion",
+"mentions": 2
+},
+{
+"assessment_id": 130,
+"hazard": "Glissements de terrain",
+"mentions": 1
+},
+{
+"assessment_id": 130,
+"hazard": "Orages / foudre",
+"mentions": 4
+},
+{
+"assessment_id": 130,
+"hazard": "Épidémies",
+"mentions": 4
+},
+{
+"assessment_id": 131,
+"hazard": "Sécheresse",
+"mentions": 8
+},
+{
+"assessment_id": 131,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 131,
+"hazard": "Feux de brousse",
+"mentions": 2
+},
+{
+"assessment_id": 131,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 131,
+"hazard": "Érosion",
+"mentions": 2
+},
+{
+"assessment_id": 131,
+"hazard": "Glissements de terrain",
+"mentions": 1
+},
+{
+"assessment_id": 131,
+"hazard": "Orages / foudre",
+"mentions": 3
+},
+{
+"assessment_id": 131,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 132,
+"hazard": "Sécheresse",
+"mentions": 11
+},
+{
+"assessment_id": 132,
+"hazard": "Inondation",
+"mentions": 8
+},
+{
+"assessment_id": 132,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 132,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 132,
+"hazard": "Érosion",
+"mentions": 2
+},
+{
+"assessment_id": 132,
+"hazard": "Glissements de terrain",
+"mentions": 1
+},
+{
+"assessment_id": 132,
+"hazard": "Orages / foudre",
+"mentions": 3
+},
+{
+"assessment_id": 132,
+"hazard": "Épidémies",
+"mentions": 4
+},
+{
+"assessment_id": 133,
+"hazard": "Sécheresse",
+"mentions": 11
+},
+{
+"assessment_id": 133,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 133,
+"hazard": "Feux de brousse",
+"mentions": 2
+},
+{
+"assessment_id": 133,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 133,
+"hazard": "Érosion",
+"mentions": 2
+},
+{
+"assessment_id": 133,
+"hazard": "Glissements de terrain",
+"mentions": 1
+},
+{
+"assessment_id": 133,
+"hazard": "Orages / foudre",
+"mentions": 6
+},
+{
+"assessment_id": 133,
+"hazard": "Épidémies",
+"mentions": 6
+},
+{
+"assessment_id": 134,
+"hazard": "Sécheresse",
+"mentions": 7
+},
+{
+"assessment_id": 134,
+"hazard": "Inondation",
+"mentions": 5
+},
+{
+"assessment_id": 134,
+"hazard": "Feux de brousse",
+"mentions": 2
+},
+{
+"assessment_id": 134,
+"hazard": "Vents violents",
+"mentions": 2
+},
+{
+"assessment_id": 134,
+"hazard": "Érosion",
+"mentions": 2
+},
+{
+"assessment_id": 134,
+"hazard": "Glissements de terrain",
+"mentions": 1
+},
+{
+"assessment_id": 134,
+"hazard": "Orages / foudre",
+"mentions": 3
+},
+{
+"assessment_id": 134,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 135,
+"hazard": "Sécheresse",
+"mentions": 12
+},
+{
+"assessment_id": 135,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 135,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 135,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 135,
+"hazard": "Érosion",
+"mentions": 2
+},
+{
+"assessment_id": 135,
+"hazard": "Glissements de terrain",
+"mentions": 1
+},
+{
+"assessment_id": 135,
+"hazard": "Orages / foudre",
+"mentions": 4
+},
+{
+"assessment_id": 135,
+"hazard": "Épidémies",
+"mentions": 4
+},
+{
+"assessment_id": 136,
+"hazard": "Sécheresse",
+"mentions": 8
+},
+{
+"assessment_id": 136,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 136,
+"hazard": "Feux de brousse",
+"mentions": 3
+},
+{
+"assessment_id": 136,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 136,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 136,
+"hazard": "Glissements de terrain",
+"mentions": 1
+},
+{
+"assessment_id": 136,
+"hazard": "Orages / foudre",
+"mentions": 2
+},
+{
+"assessment_id": 137,
+"hazard": "Sécheresse",
+"mentions": 8
+},
+{
+"assessment_id": 137,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 137,
+"hazard": "Feux de brousse",
+"mentions": 3
+},
+{
+"assessment_id": 137,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 137,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 138,
+"hazard": "Sécheresse",
+"mentions": 9
+},
+{
+"assessment_id": 138,
+"hazard": "Inondation",
+"mentions": 8
+},
+{
+"assessment_id": 138,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 138,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 138,
+"hazard": "Érosion",
+"mentions": 1
+},
+{
+"assessment_id": 138,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 138,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 139,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 139,
+"hazard": "Inondation",
+"mentions": 6
+},
+{
+"assessment_id": 139,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 139,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 139,
+"hazard": "Érosion",
+"mentions": 1
+},
+{
+"assessment_id": 139,
+"hazard": "Glissements de terrain",
+"mentions": 1
+},
+{
+"assessment_id": 139,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 139,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 140,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 140,
+"hazard": "Inondation",
+"mentions": 6
+},
+{
+"assessment_id": 140,
+"hazard": "Feux de brousse",
+"mentions": 2
+},
+{
+"assessment_id": 140,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 140,
+"hazard": "Érosion",
+"mentions": 4
+},
+{
+"assessment_id": 140,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 141,
+"hazard": "Sécheresse",
+"mentions": 8
+},
+{
+"assessment_id": 141,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 141,
+"hazard": "Feux de brousse",
+"mentions": 2
+},
+{
+"assessment_id": 141,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 141,
+"hazard": "Érosion",
+"mentions": 1
+},
+{
+"assessment_id": 141,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 142,
+"hazard": "Sécheresse",
+"mentions": 2
+},
+{
+"assessment_id": 142,
+"hazard": "Inondation",
+"mentions": 6
+},
+{
+"assessment_id": 142,
+"hazard": "Feux de brousse",
+"mentions": 6
+},
+{
+"assessment_id": 142,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 142,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 143,
+"hazard": "Sécheresse",
+"mentions": 5
+},
+{
+"assessment_id": 143,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 143,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 144,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 144,
+"hazard": "Inondation",
+"mentions": 4
+},
+{
+"assessment_id": 144,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 144,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 145,
+"hazard": "Sécheresse",
+"mentions": 7
+},
+{
+"assessment_id": 145,
+"hazard": "Inondation",
+"mentions": 5
+},
+{
+"assessment_id": 145,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 145,
+"hazard": "Vents violents",
+"mentions": 1
+},
+{
+"assessment_id": 145,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 146,
+"hazard": "Sécheresse",
+"mentions": 4
+},
+{
+"assessment_id": 146,
+"hazard": "Inondation",
+"mentions": 4
+},
+{
+"assessment_id": 146,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 146,
+"hazard": "Vents violents",
+"mentions": 2
+},
+{
+"assessment_id": 146,
+"hazard": "Orages / foudre",
+"mentions": 2
+},
+{
+"assessment_id": 147,
+"hazard": "Sécheresse",
+"mentions": 4
+},
+{
+"assessment_id": 147,
+"hazard": "Inondation",
+"mentions": 5
+},
+{
+"assessment_id": 148,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 148,
+"hazard": "Inondation",
+"mentions": 5
+},
+{
+"assessment_id": 148,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 148,
+"hazard": "Érosion",
+"mentions": 1
+},
+{
+"assessment_id": 148,
+"hazard": "Orages / foudre",
+"mentions": 2
+},
+{
+"assessment_id": 149,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 149,
+"hazard": "Inondation",
+"mentions": 5
+},
+{
+"assessment_id": 149,
+"hazard": "Feux de brousse",
+"mentions": 2
+},
+{
+"assessment_id": 149,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 149,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 149,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 150,
+"hazard": "Sécheresse",
+"mentions": 7
+},
+{
+"assessment_id": 150,
+"hazard": "Inondation",
+"mentions": 5
+},
+{
+"assessment_id": 150,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 150,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 151,
+"hazard": "Sécheresse",
+"mentions": 7
+},
+{
+"assessment_id": 151,
+"hazard": "Inondation",
+"mentions": 5
+},
+{
+"assessment_id": 151,
+"hazard": "Feux de brousse",
+"mentions": 2
+},
+{
+"assessment_id": 151,
+"hazard": "Vents violents",
+"mentions": 7
+},
+{
+"assessment_id": 152,
+"hazard": "Sécheresse",
+"mentions": 3
+},
+{
+"assessment_id": 152,
+"hazard": "Inondation",
+"mentions": 4
+},
+{
+"assessment_id": 152,
+"hazard": "Vents violents",
+"mentions": 2
+},
+{
+"assessment_id": 154,
+"hazard": "Sécheresse",
+"mentions": 4
+},
+{
+"assessment_id": 154,
+"hazard": "Inondation",
+"mentions": 3
+},
+{
+"assessment_id": 154,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 154,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 154,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 155,
+"hazard": "Sécheresse",
+"mentions": 7
+},
+{
+"assessment_id": 155,
+"hazard": "Inondation",
+"mentions": 5
+},
+{
+"assessment_id": 155,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 155,
+"hazard": "Orages / foudre",
+"mentions": 7
+},
+{
+"assessment_id": 156,
+"hazard": "Sécheresse",
+"mentions": 16
+},
+{
+"assessment_id": 156,
+"hazard": "Inondation",
+"mentions": 17
+},
+{
+"assessment_id": 156,
+"hazard": "Feux de brousse",
+"mentions": 10
+},
+{
+"assessment_id": 156,
+"hazard": "Vents violents",
+"mentions": 15
+},
+{
+"assessment_id": 156,
+"hazard": "Érosion",
+"mentions": 2
+},
+{
+"assessment_id": 156,
+"hazard": "Glissements de terrain",
+"mentions": 7
+},
+{
+"assessment_id": 156,
+"hazard": "Tornades",
+"mentions": 2
+},
+{
+"assessment_id": 156,
+"hazard": "Orages / foudre",
+"mentions": 6
+},
+{
+"assessment_id": 157,
+"hazard": "Sécheresse",
+"mentions": 3
+},
+{
+"assessment_id": 157,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 157,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 157,
+"hazard": "Vents violents",
+"mentions": 2
+},
+{
+"assessment_id": 158,
+"hazard": "Sécheresse",
+"mentions": 2
+},
+{
+"assessment_id": 158,
+"hazard": "Inondation",
+"mentions": 3
+},
+{
+"assessment_id": 158,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 158,
+"hazard": "Chaleur extrême",
+"mentions": 2
+},
+{
+"assessment_id": 158,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 159,
+"hazard": "Sécheresse",
+"mentions": 4
+},
+{
+"assessment_id": 159,
+"hazard": "Inondation",
+"mentions": 3
+},
+{
+"assessment_id": 159,
+"hazard": "Vents violents",
+"mentions": 1
+},
+{
+"assessment_id": 159,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 159,
+"hazard": "Chaleur extrême",
+"mentions": 2
+},
+{
+"assessment_id": 160,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 160,
+"hazard": "Inondation",
+"mentions": 6
+},
+{
+"assessment_id": 160,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 160,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 160,
+"hazard": "Chaleur extrême",
+"mentions": 3
+},
+{
+"assessment_id": 160,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 161,
+"hazard": "Sécheresse",
+"mentions": 7
+},
+{
+"assessment_id": 161,
+"hazard": "Inondation",
+"mentions": 6
+},
+{
+"assessment_id": 161,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 161,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 161,
+"hazard": "Érosion",
+"mentions": 3
+},
+{
+"assessment_id": 161,
+"hazard": "Glissements de terrain",
+"mentions": 4
+},
+{
+"assessment_id": 161,
+"hazard": "Tornades",
+"mentions": 1
+},
+{
+"assessment_id": 161,
+"hazard": "Orages / foudre",
+"mentions": 3
+},
+{
+"assessment_id": 161,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 162,
+"hazard": "Sécheresse",
+"mentions": 4
+},
+{
+"assessment_id": 162,
+"hazard": "Inondation",
+"mentions": 1
+},
+{
+"assessment_id": 162,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 162,
+"hazard": "Chaleur extrême",
+"mentions": 2
+},
+{
+"assessment_id": 162,
+"hazard": "Érosion",
+"mentions": 1
+},
+{
+"assessment_id": 163,
+"hazard": "Sécheresse",
+"mentions": 1
+},
+{
+"assessment_id": 163,
+"hazard": "Inondation",
+"mentions": 8
+},
+{
+"assessment_id": 163,
+"hazard": "Vents violents",
+"mentions": 7
+},
+{
+"assessment_id": 163,
+"hazard": "Glissements de terrain",
+"mentions": 6
+},
+{
+"assessment_id": 163,
+"hazard": "Tornades",
+"mentions": 1
+},
+{
+"assessment_id": 163,
+"hazard": "Orages / foudre",
+"mentions": 4
+},
+{
+"assessment_id": 164,
+"hazard": "Sécheresse",
+"mentions": 7
+},
+{
+"assessment_id": 164,
+"hazard": "Inondation",
+"mentions": 8
+},
+{
+"assessment_id": 164,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 164,
+"hazard": "Vents violents",
+"mentions": 8
+},
+{
+"assessment_id": 164,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 164,
+"hazard": "Érosion",
+"mentions": 5
+},
+{
+"assessment_id": 164,
+"hazard": "Glissements de terrain",
+"mentions": 13
+},
+{
+"assessment_id": 164,
+"hazard": "Tornades",
+"mentions": 2
+},
+{
+"assessment_id": 164,
+"hazard": "Orages / foudre",
+"mentions": 3
+},
+{
+"assessment_id": 164,
+"hazard": "Épidémies",
+"mentions": 3
+},
+{
+"assessment_id": 165,
+"hazard": "Sécheresse",
+"mentions": 5
+},
+{
+"assessment_id": 165,
+"hazard": "Inondation",
+"mentions": 6
+},
+{
+"assessment_id": 165,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 165,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 165,
+"hazard": "Chaleur extrême",
+"mentions": 2
+},
+{
+"assessment_id": 166,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 166,
+"hazard": "Inondation",
+"mentions": 8
+},
+{
+"assessment_id": 166,
+"hazard": "Vents violents",
+"mentions": 8
+},
+{
+"assessment_id": 166,
+"hazard": "Érosion",
+"mentions": 1
+},
+{
+"assessment_id": 167,
+"hazard": "Sécheresse",
+"mentions": 2
+},
+{
+"assessment_id": 167,
+"hazard": "Inondation",
+"mentions": 9
+},
+{
+"assessment_id": 167,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 167,
+"hazard": "Vents violents",
+"mentions": 7
+},
+{
+"assessment_id": 167,
+"hazard": "Glissements de terrain",
+"mentions": 8
+},
+{
+"assessment_id": 167,
+"hazard": "Tornades",
+"mentions": 2
+},
+{
+"assessment_id": 167,
+"hazard": "Orages / foudre",
+"mentions": 5
+},
+{
+"assessment_id": 169,
+"hazard": "Sécheresse",
+"mentions": 4
+},
+{
+"assessment_id": 169,
+"hazard": "Inondation",
+"mentions": 6
+},
+{
+"assessment_id": 169,
+"hazard": "Vents violents",
+"mentions": 2
+},
+{
+"assessment_id": 169,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 170,
+"hazard": "Sécheresse",
+"mentions": 5
+},
+{
+"assessment_id": 170,
+"hazard": "Inondation",
+"mentions": 5
+},
+{
+"assessment_id": 170,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 170,
+"hazard": "Vents violents",
+"mentions": 2
+},
+{
+"assessment_id": 170,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 170,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 171,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 171,
+"hazard": "Inondation",
+"mentions": 5
+},
+{
+"assessment_id": 171,
+"hazard": "Feux de brousse",
+"mentions": 2
+},
+{
+"assessment_id": 171,
+"hazard": "Vents violents",
+"mentions": 2
+},
+{
+"assessment_id": 171,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 171,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 172,
+"hazard": "Sécheresse",
+"mentions": 5
+},
+{
+"assessment_id": 172,
+"hazard": "Inondation",
+"mentions": 4
+},
+{
+"assessment_id": 172,
+"hazard": "Feux de brousse",
+"mentions": 2
+},
+{
+"assessment_id": 172,
+"hazard": "Vents violents",
+"mentions": 2
+},
+{
+"assessment_id": 172,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 172,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 173,
+"hazard": "Sécheresse",
+"mentions": 4
+},
+{
+"assessment_id": 173,
+"hazard": "Inondation",
+"mentions": 2
+},
+{
+"assessment_id": 173,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 173,
+"hazard": "Vents violents",
+"mentions": 1
+},
+{
+"assessment_id": 173,
+"hazard": "Érosion",
+"mentions": 1
+},
+{
+"assessment_id": 173,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 173,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 174,
+"hazard": "Sécheresse",
+"mentions": 7
+},
+{
+"assessment_id": 174,
+"hazard": "Inondation",
+"mentions": 4
+},
+{
+"assessment_id": 174,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 174,
+"hazard": "Vents violents",
+"mentions": 2
+},
+{
+"assessment_id": 174,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 174,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 175,
+"hazard": "Sécheresse",
+"mentions": 2
+},
+{
+"assessment_id": 175,
+"hazard": "Inondation",
+"mentions": 4
+},
+{
+"assessment_id": 175,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 175,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 175,
+"hazard": "Glissements de terrain",
+"mentions": 8
+},
+{
+"assessment_id": 175,
+"hazard": "Tornades",
+"mentions": 2
+},
+{
+"assessment_id": 175,
+"hazard": "Orages / foudre",
+"mentions": 4
+},
+{
+"assessment_id": 176,
+"hazard": "Sécheresse",
+"mentions": 5
+},
+{
+"assessment_id": 176,
+"hazard": "Inondation",
+"mentions": 5
+},
+{
+"assessment_id": 176,
+"hazard": "Vents violents",
+"mentions": 2
+},
+{
+"assessment_id": 176,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 177,
+"hazard": "Sécheresse",
+"mentions": 2
+},
+{
+"assessment_id": 177,
+"hazard": "Inondation",
+"mentions": 9
+},
+{
+"assessment_id": 177,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 177,
+"hazard": "Vents violents",
+"mentions": 7
+},
+{
+"assessment_id": 177,
+"hazard": "Glissements de terrain",
+"mentions": 8
+},
+{
+"assessment_id": 177,
+"hazard": "Tornades",
+"mentions": 2
+},
+{
+"assessment_id": 177,
+"hazard": "Orages / foudre",
+"mentions": 5
+},
+{
+"assessment_id": 178,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 178,
+"hazard": "Inondation",
+"mentions": 5
+},
+{
+"assessment_id": 178,
+"hazard": "Feux de brousse",
+"mentions": 2
+},
+{
+"assessment_id": 178,
+"hazard": "Vents violents",
+"mentions": 2
+},
+{
+"assessment_id": 178,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 178,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 179,
+"hazard": "Sécheresse",
+"mentions": 23
+},
+{
+"assessment_id": 179,
+"hazard": "Inondation",
+"mentions": 34
+},
+{
+"assessment_id": 179,
+"hazard": "Feux de brousse",
+"mentions": 17
+},
+{
+"assessment_id": 179,
+"hazard": "Vents violents",
+"mentions": 8
+},
+{
+"assessment_id": 179,
+"hazard": "Chaleur extrême",
+"mentions": 8
+},
+{
+"assessment_id": 179,
+"hazard": "Érosion",
+"mentions": 6
+},
+{
+"assessment_id": 180,
+"hazard": "Sécheresse",
+"mentions": 35
+},
+{
+"assessment_id": 180,
+"hazard": "Inondation",
+"mentions": 39
+},
+{
+"assessment_id": 180,
+"hazard": "Feux de brousse",
+"mentions": 13
+},
+{
+"assessment_id": 180,
+"hazard": "Vents violents",
+"mentions": 12
+},
+{
+"assessment_id": 180,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 180,
+"hazard": "Érosion",
+"mentions": 6
+},
+{
+"assessment_id": 180,
+"hazard": "Glissements de terrain",
+"mentions": 16
+},
+{
+"assessment_id": 180,
+"hazard": "Tornades",
+"mentions": 4
+},
+{
+"assessment_id": 180,
+"hazard": "Orages / foudre",
+"mentions": 12
+},
+{
+"assessment_id": 181,
+"hazard": "Sécheresse",
+"mentions": 52
+},
+{
+"assessment_id": 181,
+"hazard": "Inondation",
+"mentions": 21
+},
+{
+"assessment_id": 181,
+"hazard": "Feux de brousse",
+"mentions": 7
+},
+{
+"assessment_id": 181,
+"hazard": "Vents violents",
+"mentions": 13
+},
+{
+"assessment_id": 181,
+"hazard": "Chaleur extrême",
+"mentions": 2
+},
+{
+"assessment_id": 181,
+"hazard": "Érosion",
+"mentions": 9
+},
+{
+"assessment_id": 181,
+"hazard": "Glissements de terrain",
+"mentions": 1
+},
+{
+"assessment_id": 181,
+"hazard": "Orages / foudre",
+"mentions": 2
+},
+{
+"assessment_id": 184,
+"hazard": "Sécheresse",
+"mentions": 32
+},
+{
+"assessment_id": 184,
+"hazard": "Inondation",
+"mentions": 37
+},
+{
+"assessment_id": 184,
+"hazard": "Feux de brousse",
+"mentions": 12
+},
+{
+"assessment_id": 184,
+"hazard": "Vents violents",
+"mentions": 15
+},
+{
+"assessment_id": 184,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 184,
+"hazard": "Chaleur extrême",
+"mentions": 2
+},
+{
+"assessment_id": 184,
+"hazard": "Érosion",
+"mentions": 6
+},
+{
+"assessment_id": 185,
+"hazard": "Sécheresse",
+"mentions": 18
+},
+{
+"assessment_id": 185,
+"hazard": "Inondation",
+"mentions": 28
+},
+{
+"assessment_id": 185,
+"hazard": "Feux de brousse",
+"mentions": 11
+},
+{
+"assessment_id": 185,
+"hazard": "Vents violents",
+"mentions": 8
+},
+{
+"assessment_id": 185,
+"hazard": "Chaleur extrême",
+"mentions": 6
+},
+{
+"assessment_id": 185,
+"hazard": "Érosion",
+"mentions": 6
+},
+{
+"assessment_id": 186,
+"hazard": "Sécheresse",
+"mentions": 27
+},
+{
+"assessment_id": 186,
+"hazard": "Inondation",
+"mentions": 25
+},
+{
+"assessment_id": 186,
+"hazard": "Feux de brousse",
+"mentions": 9
+},
+{
+"assessment_id": 186,
+"hazard": "Vents violents",
+"mentions": 12
+},
+{
+"assessment_id": 186,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 186,
+"hazard": "Érosion",
+"mentions": 5
+},
+{
+"assessment_id": 186,
+"hazard": "Glissements de terrain",
+"mentions": 17
+},
+{
+"assessment_id": 186,
+"hazard": "Tornades",
+"mentions": 2
+},
+{
+"assessment_id": 186,
+"hazard": "Orages / foudre",
+"mentions": 12
+},
+{
+"assessment_id": 187,
+"hazard": "Sécheresse",
+"mentions": 25
+},
+{
+"assessment_id": 187,
+"hazard": "Inondation",
+"mentions": 27
+},
+{
+"assessment_id": 187,
+"hazard": "Feux de brousse",
+"mentions": 13
+},
+{
+"assessment_id": 187,
+"hazard": "Vents violents",
+"mentions": 7
+},
+{
+"assessment_id": 187,
+"hazard": "Chaleur extrême",
+"mentions": 6
+},
+{
+"assessment_id": 187,
+"hazard": "Érosion",
+"mentions": 8
+},
+{
+"assessment_id": 187,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 187,
+"hazard": "Ensablement",
+"mentions": 1
+},
+{
+"assessment_id": 188,
+"hazard": "Sécheresse",
+"mentions": 45
+},
+{
+"assessment_id": 188,
+"hazard": "Inondation",
+"mentions": 34
+},
+{
+"assessment_id": 188,
+"hazard": "Feux de brousse",
+"mentions": 6
+},
+{
+"assessment_id": 188,
+"hazard": "Vents violents",
+"mentions": 12
+},
+{
+"assessment_id": 188,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 188,
+"hazard": "Érosion",
+"mentions": 7
+},
+{
+"assessment_id": 188,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 189,
+"hazard": "Sécheresse",
+"mentions": 30
+},
+{
+"assessment_id": 189,
+"hazard": "Inondation",
+"mentions": 29
+},
+{
+"assessment_id": 189,
+"hazard": "Feux de brousse",
+"mentions": 6
+},
+{
+"assessment_id": 189,
+"hazard": "Vents violents",
+"mentions": 11
+},
+{
+"assessment_id": 189,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 189,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 189,
+"hazard": "Érosion",
+"mentions": 4
+},
+{
+"assessment_id": 189,
+"hazard": "Glissements de terrain",
+"mentions": 12
+},
+{
+"assessment_id": 189,
+"hazard": "Tornades",
+"mentions": 4
+},
+{
+"assessment_id": 189,
+"hazard": "Orages / foudre",
+"mentions": 10
+},
+{
+"assessment_id": 190,
+"hazard": "Sécheresse",
+"mentions": 32
+},
+{
+"assessment_id": 190,
+"hazard": "Inondation",
+"mentions": 23
+},
+{
+"assessment_id": 190,
+"hazard": "Feux de brousse",
+"mentions": 12
+},
+{
+"assessment_id": 190,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 190,
+"hazard": "Chaleur extrême",
+"mentions": 5
+},
+{
+"assessment_id": 190,
+"hazard": "Érosion",
+"mentions": 6
+},
+{
+"assessment_id": 191,
+"hazard": "Sécheresse",
+"mentions": 37
+},
+{
+"assessment_id": 191,
+"hazard": "Inondation",
+"mentions": 30
+},
+{
+"assessment_id": 191,
+"hazard": "Feux de brousse",
+"mentions": 13
+},
+{
+"assessment_id": 191,
+"hazard": "Vents violents",
+"mentions": 20
+},
+{
+"assessment_id": 191,
+"hazard": "Pluies diluviennes",
+"mentions": 2
+},
+{
+"assessment_id": 191,
+"hazard": "Érosion",
+"mentions": 5
+},
+{
+"assessment_id": 191,
+"hazard": "Glissements de terrain",
+"mentions": 14
+},
+{
+"assessment_id": 191,
+"hazard": "Tornades",
+"mentions": 5
+},
+{
+"assessment_id": 191,
+"hazard": "Orages / foudre",
+"mentions": 14
+},
+{
+"assessment_id": 191,
+"hazard": "Ensablement",
+"mentions": 1
+},
+{
+"assessment_id": 192,
+"hazard": "Sécheresse",
+"mentions": 34
+},
+{
+"assessment_id": 192,
+"hazard": "Inondation",
+"mentions": 21
+},
+{
+"assessment_id": 192,
+"hazard": "Feux de brousse",
+"mentions": 16
+},
+{
+"assessment_id": 192,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 192,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 192,
+"hazard": "Chaleur extrême",
+"mentions": 5
+},
+{
+"assessment_id": 192,
+"hazard": "Érosion",
+"mentions": 9
+},
+{
+"assessment_id": 192,
+"hazard": "Orages / foudre",
+"mentions": 5
+},
+{
+"assessment_id": 192,
+"hazard": "Épidémies",
+"mentions": 2
+},
+{
+"assessment_id": 193,
+"hazard": "Sécheresse",
+"mentions": 22
+},
+{
+"assessment_id": 193,
+"hazard": "Inondation",
+"mentions": 18
+},
+{
+"assessment_id": 193,
+"hazard": "Feux de brousse",
+"mentions": 15
+},
+{
+"assessment_id": 193,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 193,
+"hazard": "Chaleur extrême",
+"mentions": 5
+},
+{
+"assessment_id": 193,
+"hazard": "Érosion",
+"mentions": 5
+},
+{
+"assessment_id": 194,
+"hazard": "Sécheresse",
+"mentions": 22
+},
+{
+"assessment_id": 194,
+"hazard": "Inondation",
+"mentions": 18
+},
+{
+"assessment_id": 194,
+"hazard": "Feux de brousse",
+"mentions": 15
+},
+{
+"assessment_id": 194,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 194,
+"hazard": "Chaleur extrême",
+"mentions": 5
+},
+{
+"assessment_id": 194,
+"hazard": "Érosion",
+"mentions": 5
+},
+{
+"assessment_id": 195,
+"hazard": "Sécheresse",
+"mentions": 4
+},
+{
+"assessment_id": 195,
+"hazard": "Inondation",
+"mentions": 4
+},
+{
+"assessment_id": 195,
+"hazard": "Feux de brousse",
+"mentions": 3
+},
+{
+"assessment_id": 195,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 195,
+"hazard": "Chaleur extrême",
+"mentions": 3
+},
+{
+"assessment_id": 195,
+"hazard": "Glissements de terrain",
+"mentions": 3
+},
+{
+"assessment_id": 195,
+"hazard": "Orages / foudre",
+"mentions": 3
+},
+{
+"assessment_id": 195,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 197,
+"hazard": "Sécheresse",
+"mentions": 22
+},
+{
+"assessment_id": 197,
+"hazard": "Inondation",
+"mentions": 35
+},
+{
+"assessment_id": 197,
+"hazard": "Feux de brousse",
+"mentions": 12
+},
+{
+"assessment_id": 197,
+"hazard": "Vents violents",
+"mentions": 20
+},
+{
+"assessment_id": 197,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 197,
+"hazard": "Érosion",
+"mentions": 6
+},
+{
+"assessment_id": 197,
+"hazard": "Glissements de terrain",
+"mentions": 13
+},
+{
+"assessment_id": 197,
+"hazard": "Tornades",
+"mentions": 4
+},
+{
+"assessment_id": 197,
+"hazard": "Orages / foudre",
+"mentions": 17
+},
+{
+"assessment_id": 198,
+"hazard": "Sécheresse",
+"mentions": 23
+},
+{
+"assessment_id": 198,
+"hazard": "Inondation",
+"mentions": 30
+},
+{
+"assessment_id": 198,
+"hazard": "Feux de brousse",
+"mentions": 13
+},
+{
+"assessment_id": 198,
+"hazard": "Vents violents",
+"mentions": 7
+},
+{
+"assessment_id": 198,
+"hazard": "Chaleur extrême",
+"mentions": 4
+},
+{
+"assessment_id": 198,
+"hazard": "Érosion",
+"mentions": 9
+},
+{
+"assessment_id": 198,
+"hazard": "Glissements de terrain",
+"mentions": 1
+},
+{
+"assessment_id": 199,
+"hazard": "Sécheresse",
+"mentions": 2
+},
+{
+"assessment_id": 199,
+"hazard": "Inondation",
+"mentions": 17
+},
+{
+"assessment_id": 199,
+"hazard": "Feux de brousse",
+"mentions": 12
+},
+{
+"assessment_id": 199,
+"hazard": "Vents violents",
+"mentions": 8
+},
+{
+"assessment_id": 199,
+"hazard": "Chaleur extrême",
+"mentions": 10
+},
+{
+"assessment_id": 199,
+"hazard": "Érosion",
+"mentions": 1
+},
+{
+"assessment_id": 200,
+"hazard": "Sécheresse",
+"mentions": 2
+},
+{
+"assessment_id": 200,
+"hazard": "Inondation",
+"mentions": 17
+},
+{
+"assessment_id": 200,
+"hazard": "Feux de brousse",
+"mentions": 12
+},
+{
+"assessment_id": 200,
+"hazard": "Vents violents",
+"mentions": 8
+},
+{
+"assessment_id": 200,
+"hazard": "Chaleur extrême",
+"mentions": 10
+},
+{
+"assessment_id": 200,
+"hazard": "Érosion",
+"mentions": 1
+},
+{
+"assessment_id": 201,
+"hazard": "Sécheresse",
+"mentions": 29
+},
+{
+"assessment_id": 201,
+"hazard": "Inondation",
+"mentions": 34
+},
+{
+"assessment_id": 201,
+"hazard": "Feux de brousse",
+"mentions": 15
+},
+{
+"assessment_id": 201,
+"hazard": "Vents violents",
+"mentions": 11
+},
+{
+"assessment_id": 201,
+"hazard": "Érosion",
+"mentions": 9
+},
+{
+"assessment_id": 201,
+"hazard": "Glissements de terrain",
+"mentions": 6
+},
+{
+"assessment_id": 201,
+"hazard": "Tornades",
+"mentions": 4
+},
+{
+"assessment_id": 201,
+"hazard": "Orages / foudre",
+"mentions": 2
+},
+{
+"assessment_id": 202,
+"hazard": "Sécheresse",
+"mentions": 47
+},
+{
+"assessment_id": 202,
+"hazard": "Inondation",
+"mentions": 43
+},
+{
+"assessment_id": 202,
+"hazard": "Feux de brousse",
+"mentions": 12
+},
+{
+"assessment_id": 202,
+"hazard": "Vents violents",
+"mentions": 15
+},
+{
+"assessment_id": 202,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 202,
+"hazard": "Chaleur extrême",
+"mentions": 2
+},
+{
+"assessment_id": 202,
+"hazard": "Érosion",
+"mentions": 8
+},
+{
+"assessment_id": 202,
+"hazard": "Glissements de terrain",
+"mentions": 18
+},
+{
+"assessment_id": 202,
+"hazard": "Tornades",
+"mentions": 3
+},
+{
+"assessment_id": 202,
+"hazard": "Orages / foudre",
+"mentions": 14
+},
+{
+"assessment_id": 202,
+"hazard": "Ensablement",
+"mentions": 2
+},
+{
+"assessment_id": 203,
+"hazard": "Sécheresse",
+"mentions": 25
+},
+{
+"assessment_id": 203,
+"hazard": "Inondation",
+"mentions": 40
+},
+{
+"assessment_id": 203,
+"hazard": "Feux de brousse",
+"mentions": 13
+},
+{
+"assessment_id": 203,
+"hazard": "Vents violents",
+"mentions": 8
+},
+{
+"assessment_id": 203,
+"hazard": "Chaleur extrême",
+"mentions": 5
+},
+{
+"assessment_id": 203,
+"hazard": "Érosion",
+"mentions": 10
+},
+{
+"assessment_id": 204,
+"hazard": "Sécheresse",
+"mentions": 25
+},
+{
+"assessment_id": 204,
+"hazard": "Inondation",
+"mentions": 37
+},
+{
+"assessment_id": 204,
+"hazard": "Feux de brousse",
+"mentions": 12
+},
+{
+"assessment_id": 204,
+"hazard": "Vents violents",
+"mentions": 8
+},
+{
+"assessment_id": 204,
+"hazard": "Chaleur extrême",
+"mentions": 9
+},
+{
+"assessment_id": 204,
+"hazard": "Érosion",
+"mentions": 7
+},
+{
+"assessment_id": 205,
+"hazard": "Sécheresse",
+"mentions": 30
+},
+{
+"assessment_id": 205,
+"hazard": "Inondation",
+"mentions": 34
+},
+{
+"assessment_id": 205,
+"hazard": "Feux de brousse",
+"mentions": 14
+},
+{
+"assessment_id": 205,
+"hazard": "Vents violents",
+"mentions": 1
+},
+{
+"assessment_id": 205,
+"hazard": "Pluies diluviennes",
+"mentions": 4
+},
+{
+"assessment_id": 205,
+"hazard": "Chaleur extrême",
+"mentions": 3
+},
+{
+"assessment_id": 205,
+"hazard": "Érosion",
+"mentions": 6
+},
+{
+"assessment_id": 205,
+"hazard": "Orages / foudre",
+"mentions": 4
+},
+{
+"assessment_id": 205,
+"hazard": "Ensablement",
+"mentions": 2
+},
+{
+"assessment_id": 205,
+"hazard": "Épidémies",
+"mentions": 2
+},
+{
+"assessment_id": 206,
+"hazard": "Sécheresse",
+"mentions": 9
+},
+{
+"assessment_id": 206,
+"hazard": "Inondation",
+"mentions": 23
+},
+{
+"assessment_id": 206,
+"hazard": "Feux de brousse",
+"mentions": 10
+},
+{
+"assessment_id": 206,
+"hazard": "Vents violents",
+"mentions": 13
+},
+{
+"assessment_id": 206,
+"hazard": "Pluies diluviennes",
+"mentions": 2
+},
+{
+"assessment_id": 206,
+"hazard": "Chaleur extrême",
+"mentions": 2
+},
+{
+"assessment_id": 206,
+"hazard": "Érosion",
+"mentions": 6
+},
+{
+"assessment_id": 206,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 207,
+"hazard": "Sécheresse",
+"mentions": 28
+},
+{
+"assessment_id": 207,
+"hazard": "Inondation",
+"mentions": 38
+},
+{
+"assessment_id": 207,
+"hazard": "Feux de brousse",
+"mentions": 14
+},
+{
+"assessment_id": 207,
+"hazard": "Vents violents",
+"mentions": 12
+},
+{
+"assessment_id": 207,
+"hazard": "Pluies diluviennes",
+"mentions": 2
+},
+{
+"assessment_id": 207,
+"hazard": "Chaleur extrême",
+"mentions": 8
+},
+{
+"assessment_id": 207,
+"hazard": "Érosion",
+"mentions": 16
+},
+{
+"assessment_id": 208,
+"hazard": "Sécheresse",
+"mentions": 31
+},
+{
+"assessment_id": 208,
+"hazard": "Inondation",
+"mentions": 32
+},
+{
+"assessment_id": 208,
+"hazard": "Feux de brousse",
+"mentions": 20
+},
+{
+"assessment_id": 208,
+"hazard": "Vents violents",
+"mentions": 13
+},
+{
+"assessment_id": 208,
+"hazard": "Chaleur extrême",
+"mentions": 7
+},
+{
+"assessment_id": 208,
+"hazard": "Érosion",
+"mentions": 8
+},
+{
+"assessment_id": 208,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 209,
+"hazard": "Sécheresse",
+"mentions": 3
+},
+{
+"assessment_id": 209,
+"hazard": "Inondation",
+"mentions": 17
+},
+{
+"assessment_id": 209,
+"hazard": "Feux de brousse",
+"mentions": 10
+},
+{
+"assessment_id": 209,
+"hazard": "Vents violents",
+"mentions": 7
+},
+{
+"assessment_id": 209,
+"hazard": "Chaleur extrême",
+"mentions": 5
+},
+{
+"assessment_id": 209,
+"hazard": "Érosion",
+"mentions": 1
+},
+{
+"assessment_id": 210,
+"hazard": "Sécheresse",
+"mentions": 22
+},
+{
+"assessment_id": 210,
+"hazard": "Inondation",
+"mentions": 21
+},
+{
+"assessment_id": 210,
+"hazard": "Feux de brousse",
+"mentions": 9
+},
+{
+"assessment_id": 210,
+"hazard": "Vents violents",
+"mentions": 7
+},
+{
+"assessment_id": 210,
+"hazard": "Chaleur extrême",
+"mentions": 4
+},
+{
+"assessment_id": 210,
+"hazard": "Érosion",
+"mentions": 11
+},
+{
+"assessment_id": 211,
+"hazard": "Sécheresse",
+"mentions": 22
+},
+{
+"assessment_id": 211,
+"hazard": "Inondation",
+"mentions": 34
+},
+{
+"assessment_id": 211,
+"hazard": "Feux de brousse",
+"mentions": 19
+},
+{
+"assessment_id": 211,
+"hazard": "Vents violents",
+"mentions": 13
+},
+{
+"assessment_id": 211,
+"hazard": "Chaleur extrême",
+"mentions": 6
+},
+{
+"assessment_id": 211,
+"hazard": "Érosion",
+"mentions": 11
+},
+{
+"assessment_id": 211,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 212,
+"hazard": "Sécheresse",
+"mentions": 27
+},
+{
+"assessment_id": 212,
+"hazard": "Inondation",
+"mentions": 40
+},
+{
+"assessment_id": 212,
+"hazard": "Feux de brousse",
+"mentions": 16
+},
+{
+"assessment_id": 212,
+"hazard": "Vents violents",
+"mentions": 9
+},
+{
+"assessment_id": 212,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 212,
+"hazard": "Chaleur extrême",
+"mentions": 9
+},
+{
+"assessment_id": 212,
+"hazard": "Érosion",
+"mentions": 3
+},
+{
+"assessment_id": 213,
+"hazard": "Sécheresse",
+"mentions": 33
+},
+{
+"assessment_id": 213,
+"hazard": "Inondation",
+"mentions": 47
+},
+{
+"assessment_id": 213,
+"hazard": "Feux de brousse",
+"mentions": 13
+},
+{
+"assessment_id": 213,
+"hazard": "Vents violents",
+"mentions": 21
+},
+{
+"assessment_id": 213,
+"hazard": "Pluies diluviennes",
+"mentions": 3
+},
+{
+"assessment_id": 213,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 213,
+"hazard": "Érosion",
+"mentions": 10
+},
+{
+"assessment_id": 213,
+"hazard": "Glissements de terrain",
+"mentions": 8
+},
+{
+"assessment_id": 213,
+"hazard": "Tornades",
+"mentions": 5
+},
+{
+"assessment_id": 213,
+"hazard": "Orages / foudre",
+"mentions": 23
+},
+{
+"assessment_id": 213,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 214,
+"hazard": "Sécheresse",
+"mentions": 33
+},
+{
+"assessment_id": 214,
+"hazard": "Inondation",
+"mentions": 47
+},
+{
+"assessment_id": 214,
+"hazard": "Feux de brousse",
+"mentions": 13
+},
+{
+"assessment_id": 214,
+"hazard": "Vents violents",
+"mentions": 21
+},
+{
+"assessment_id": 214,
+"hazard": "Pluies diluviennes",
+"mentions": 3
+},
+{
+"assessment_id": 214,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 214,
+"hazard": "Érosion",
+"mentions": 10
+},
+{
+"assessment_id": 214,
+"hazard": "Glissements de terrain",
+"mentions": 8
+},
+{
+"assessment_id": 214,
+"hazard": "Tornades",
+"mentions": 5
+},
+{
+"assessment_id": 214,
+"hazard": "Orages / foudre",
+"mentions": 23
+},
+{
+"assessment_id": 214,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 215,
+"hazard": "Sécheresse",
+"mentions": 26
+},
+{
+"assessment_id": 215,
+"hazard": "Inondation",
+"mentions": 35
+},
+{
+"assessment_id": 215,
+"hazard": "Feux de brousse",
+"mentions": 14
+},
+{
+"assessment_id": 215,
+"hazard": "Vents violents",
+"mentions": 7
+},
+{
+"assessment_id": 215,
+"hazard": "Chaleur extrême",
+"mentions": 8
+},
+{
+"assessment_id": 215,
+"hazard": "Érosion",
+"mentions": 7
+},
+{
+"assessment_id": 216,
+"hazard": "Sécheresse",
+"mentions": 25
+},
+{
+"assessment_id": 216,
+"hazard": "Inondation",
+"mentions": 29
+},
+{
+"assessment_id": 216,
+"hazard": "Feux de brousse",
+"mentions": 15
+},
+{
+"assessment_id": 216,
+"hazard": "Vents violents",
+"mentions": 14
+},
+{
+"assessment_id": 216,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 216,
+"hazard": "Érosion",
+"mentions": 4
+},
+{
+"assessment_id": 216,
+"hazard": "Glissements de terrain",
+"mentions": 11
+},
+{
+"assessment_id": 216,
+"hazard": "Tornades",
+"mentions": 3
+},
+{
+"assessment_id": 216,
+"hazard": "Orages / foudre",
+"mentions": 10
+},
+{
+"assessment_id": 217,
+"hazard": "Sécheresse",
+"mentions": 33
+},
+{
+"assessment_id": 217,
+"hazard": "Inondation",
+"mentions": 31
+},
+{
+"assessment_id": 217,
+"hazard": "Feux de brousse",
+"mentions": 23
+},
+{
+"assessment_id": 217,
+"hazard": "Vents violents",
+"mentions": 15
+},
+{
+"assessment_id": 217,
+"hazard": "Chaleur extrême",
+"mentions": 5
+},
+{
+"assessment_id": 217,
+"hazard": "Érosion",
+"mentions": 7
+},
+{
+"assessment_id": 217,
+"hazard": "Glissements de terrain",
+"mentions": 27
+},
+{
+"assessment_id": 217,
+"hazard": "Tornades",
+"mentions": 12
+},
+{
+"assessment_id": 217,
+"hazard": "Orages / foudre",
+"mentions": 20
+},
+{
+"assessment_id": 218,
+"hazard": "Sécheresse",
+"mentions": 28
+},
+{
+"assessment_id": 218,
+"hazard": "Inondation",
+"mentions": 37
+},
+{
+"assessment_id": 218,
+"hazard": "Feux de brousse",
+"mentions": 8
+},
+{
+"assessment_id": 218,
+"hazard": "Vents violents",
+"mentions": 11
+},
+{
+"assessment_id": 218,
+"hazard": "Pluies diluviennes",
+"mentions": 3
+},
+{
+"assessment_id": 218,
+"hazard": "Érosion",
+"mentions": 9
+},
+{
+"assessment_id": 218,
+"hazard": "Glissements de terrain",
+"mentions": 6
+},
+{
+"assessment_id": 218,
+"hazard": "Tornades",
+"mentions": 3
+},
+{
+"assessment_id": 218,
+"hazard": "Orages / foudre",
+"mentions": 11
+},
+{
+"assessment_id": 218,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 220,
+"hazard": "Sécheresse",
+"mentions": 22
+},
+{
+"assessment_id": 220,
+"hazard": "Inondation",
+"mentions": 28
+},
+{
+"assessment_id": 220,
+"hazard": "Feux de brousse",
+"mentions": 21
+},
+{
+"assessment_id": 220,
+"hazard": "Vents violents",
+"mentions": 10
+},
+{
+"assessment_id": 220,
+"hazard": "Chaleur extrême",
+"mentions": 15
+},
+{
+"assessment_id": 220,
+"hazard": "Érosion",
+"mentions": 5
+},
+{
+"assessment_id": 220,
+"hazard": "Glissements de terrain",
+"mentions": 3
+},
+{
+"assessment_id": 222,
+"hazard": "Sécheresse",
+"mentions": 30
+},
+{
+"assessment_id": 222,
+"hazard": "Inondation",
+"mentions": 38
+},
+{
+"assessment_id": 222,
+"hazard": "Feux de brousse",
+"mentions": 6
+},
+{
+"assessment_id": 222,
+"hazard": "Vents violents",
+"mentions": 17
+},
+{
+"assessment_id": 222,
+"hazard": "Érosion",
+"mentions": 2
+},
+{
+"assessment_id": 222,
+"hazard": "Glissements de terrain",
+"mentions": 15
+},
+{
+"assessment_id": 222,
+"hazard": "Tornades",
+"mentions": 3
+},
+{
+"assessment_id": 222,
+"hazard": "Orages / foudre",
+"mentions": 12
+},
+{
+"assessment_id": 223,
+"hazard": "Sécheresse",
+"mentions": 32
+},
+{
+"assessment_id": 223,
+"hazard": "Inondation",
+"mentions": 30
+},
+{
+"assessment_id": 223,
+"hazard": "Feux de brousse",
+"mentions": 37
+},
+{
+"assessment_id": 223,
+"hazard": "Vents violents",
+"mentions": 13
+},
+{
+"assessment_id": 223,
+"hazard": "Pluies diluviennes",
+"mentions": 2
+},
+{
+"assessment_id": 223,
+"hazard": "Chaleur extrême",
+"mentions": 13
+},
+{
+"assessment_id": 223,
+"hazard": "Érosion",
+"mentions": 4
+},
+{
+"assessment_id": 223,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 223,
+"hazard": "Tornades",
+"mentions": 2
+},
+{
+"assessment_id": 224,
+"hazard": "Sécheresse",
+"mentions": 32
+},
+{
+"assessment_id": 224,
+"hazard": "Inondation",
+"mentions": 30
+},
+{
+"assessment_id": 224,
+"hazard": "Feux de brousse",
+"mentions": 37
+},
+{
+"assessment_id": 224,
+"hazard": "Vents violents",
+"mentions": 13
+},
+{
+"assessment_id": 224,
+"hazard": "Pluies diluviennes",
+"mentions": 2
+},
+{
+"assessment_id": 224,
+"hazard": "Chaleur extrême",
+"mentions": 13
+},
+{
+"assessment_id": 224,
+"hazard": "Érosion",
+"mentions": 4
+},
+{
+"assessment_id": 224,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 224,
+"hazard": "Tornades",
+"mentions": 2
+},
+{
+"assessment_id": 225,
+"hazard": "Sécheresse",
+"mentions": 20
+},
+{
+"assessment_id": 225,
+"hazard": "Inondation",
+"mentions": 30
+},
+{
+"assessment_id": 225,
+"hazard": "Feux de brousse",
+"mentions": 23
+},
+{
+"assessment_id": 225,
+"hazard": "Vents violents",
+"mentions": 23
+},
+{
+"assessment_id": 225,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 225,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 225,
+"hazard": "Érosion",
+"mentions": 6
+},
+{
+"assessment_id": 225,
+"hazard": "Glissements de terrain",
+"mentions": 6
+},
+{
+"assessment_id": 225,
+"hazard": "Tornades",
+"mentions": 3
+},
+{
+"assessment_id": 225,
+"hazard": "Orages / foudre",
+"mentions": 16
+},
+{
+"assessment_id": 226,
+"hazard": "Sécheresse",
+"mentions": 25
+},
+{
+"assessment_id": 226,
+"hazard": "Inondation",
+"mentions": 34
+},
+{
+"assessment_id": 226,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 226,
+"hazard": "Vents violents",
+"mentions": 9
+},
+{
+"assessment_id": 226,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 226,
+"hazard": "Érosion",
+"mentions": 3
+},
+{
+"assessment_id": 226,
+"hazard": "Glissements de terrain",
+"mentions": 10
+},
+{
+"assessment_id": 226,
+"hazard": "Tornades",
+"mentions": 2
+},
+{
+"assessment_id": 226,
+"hazard": "Orages / foudre",
+"mentions": 7
+},
+{
+"assessment_id": 226,
+"hazard": "Ensablement",
+"mentions": 1
+},
+{
+"assessment_id": 227,
+"hazard": "Sécheresse",
+"mentions": 22
+},
+{
+"assessment_id": 227,
+"hazard": "Inondation",
+"mentions": 21
+},
+{
+"assessment_id": 227,
+"hazard": "Feux de brousse",
+"mentions": 39
+},
+{
+"assessment_id": 227,
+"hazard": "Vents violents",
+"mentions": 11
+},
+{
+"assessment_id": 227,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 227,
+"hazard": "Chaleur extrême",
+"mentions": 13
+},
+{
+"assessment_id": 227,
+"hazard": "Érosion",
+"mentions": 6
+},
+{
+"assessment_id": 227,
+"hazard": "Glissements de terrain",
+"mentions": 1
+},
+{
+"assessment_id": 227,
+"hazard": "Tornades",
+"mentions": 1
+},
+{
+"assessment_id": 227,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 228,
+"hazard": "Sécheresse",
+"mentions": 24
+},
+{
+"assessment_id": 228,
+"hazard": "Inondation",
+"mentions": 19
+},
+{
+"assessment_id": 228,
+"hazard": "Feux de brousse",
+"mentions": 9
+},
+{
+"assessment_id": 228,
+"hazard": "Vents violents",
+"mentions": 8
+},
+{
+"assessment_id": 228,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 228,
+"hazard": "Chaleur extrême",
+"mentions": 2
+},
+{
+"assessment_id": 228,
+"hazard": "Érosion",
+"mentions": 2
+},
+{
+"assessment_id": 228,
+"hazard": "Orages / foudre",
+"mentions": 2
+},
+{
+"assessment_id": 228,
+"hazard": "Épidémies",
+"mentions": 2
+},
+{
+"assessment_id": 229,
+"hazard": "Sécheresse",
+"mentions": 29
+},
+{
+"assessment_id": 229,
+"hazard": "Inondation",
+"mentions": 26
+},
+{
+"assessment_id": 229,
+"hazard": "Feux de brousse",
+"mentions": 8
+},
+{
+"assessment_id": 229,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 229,
+"hazard": "Érosion",
+"mentions": 12
+},
+{
+"assessment_id": 229,
+"hazard": "Glissements de terrain",
+"mentions": 1
+},
+{
+"assessment_id": 229,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 229,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 232,
+"hazard": "Sécheresse",
+"mentions": 32
+},
+{
+"assessment_id": 232,
+"hazard": "Inondation",
+"mentions": 18
+},
+{
+"assessment_id": 232,
+"hazard": "Feux de brousse",
+"mentions": 9
+},
+{
+"assessment_id": 232,
+"hazard": "Vents violents",
+"mentions": 7
+},
+{
+"assessment_id": 232,
+"hazard": "Chaleur extrême",
+"mentions": 2
+},
+{
+"assessment_id": 232,
+"hazard": "Érosion",
+"mentions": 7
+},
+{
+"assessment_id": 232,
+"hazard": "Orages / foudre",
+"mentions": 12
+},
+{
+"assessment_id": 233,
+"hazard": "Sécheresse",
+"mentions": 26
+},
+{
+"assessment_id": 233,
+"hazard": "Inondation",
+"mentions": 31
+},
+{
+"assessment_id": 233,
+"hazard": "Feux de brousse",
+"mentions": 10
+},
+{
+"assessment_id": 233,
+"hazard": "Vents violents",
+"mentions": 13
+},
+{
+"assessment_id": 233,
+"hazard": "Chaleur extrême",
+"mentions": 3
+},
+{
+"assessment_id": 233,
+"hazard": "Érosion",
+"mentions": 4
+},
+{
+"assessment_id": 233,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 233,
+"hazard": "Tornades",
+"mentions": 1
+},
+{
+"assessment_id": 233,
+"hazard": "Orages / foudre",
+"mentions": 5
+},
+{
+"assessment_id": 233,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 234,
+"hazard": "Sécheresse",
+"mentions": 27
+},
+{
+"assessment_id": 234,
+"hazard": "Inondation",
+"mentions": 28
+},
+{
+"assessment_id": 234,
+"hazard": "Feux de brousse",
+"mentions": 9
+},
+{
+"assessment_id": 234,
+"hazard": "Vents violents",
+"mentions": 8
+},
+{
+"assessment_id": 234,
+"hazard": "Érosion",
+"mentions": 11
+},
+{
+"assessment_id": 234,
+"hazard": "Glissements de terrain",
+"mentions": 1
+},
+{
+"assessment_id": 234,
+"hazard": "Épidémies",
+"mentions": 3
+},
+{
+"assessment_id": 235,
+"hazard": "Sécheresse",
+"mentions": 40
+},
+{
+"assessment_id": 235,
+"hazard": "Inondation",
+"mentions": 49
+},
+{
+"assessment_id": 235,
+"hazard": "Feux de brousse",
+"mentions": 8
+},
+{
+"assessment_id": 235,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 235,
+"hazard": "Chaleur extrême",
+"mentions": 3
+},
+{
+"assessment_id": 235,
+"hazard": "Érosion",
+"mentions": 11
+},
+{
+"assessment_id": 237,
+"hazard": "Sécheresse",
+"mentions": 28
+},
+{
+"assessment_id": 237,
+"hazard": "Inondation",
+"mentions": 19
+},
+{
+"assessment_id": 237,
+"hazard": "Feux de brousse",
+"mentions": 11
+},
+{
+"assessment_id": 237,
+"hazard": "Vents violents",
+"mentions": 8
+},
+{
+"assessment_id": 237,
+"hazard": "Érosion",
+"mentions": 6
+},
+{
+"assessment_id": 237,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 238,
+"hazard": "Sécheresse",
+"mentions": 7
+},
+{
+"assessment_id": 238,
+"hazard": "Inondation",
+"mentions": 8
+},
+{
+"assessment_id": 238,
+"hazard": "Feux de brousse",
+"mentions": 5
+},
+{
+"assessment_id": 238,
+"hazard": "Vents violents",
+"mentions": 7
+},
+{
+"assessment_id": 238,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 238,
+"hazard": "Glissements de terrain",
+"mentions": 12
+},
+{
+"assessment_id": 238,
+"hazard": "Tornades",
+"mentions": 3
+},
+{
+"assessment_id": 238,
+"hazard": "Orages / foudre",
+"mentions": 9
+},
+{
+"assessment_id": 239,
+"hazard": "Sécheresse",
+"mentions": 30
+},
+{
+"assessment_id": 239,
+"hazard": "Inondation",
+"mentions": 28
+},
+{
+"assessment_id": 239,
+"hazard": "Feux de brousse",
+"mentions": 14
+},
+{
+"assessment_id": 239,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 239,
+"hazard": "Érosion",
+"mentions": 7
+},
+{
+"assessment_id": 239,
+"hazard": "Glissements de terrain",
+"mentions": 8
+},
+{
+"assessment_id": 239,
+"hazard": "Tornades",
+"mentions": 2
+},
+{
+"assessment_id": 239,
+"hazard": "Orages / foudre",
+"mentions": 6
+},
+{
+"assessment_id": 240,
+"hazard": "Sécheresse",
+"mentions": 30
+},
+{
+"assessment_id": 240,
+"hazard": "Inondation",
+"mentions": 28
+},
+{
+"assessment_id": 240,
+"hazard": "Feux de brousse",
+"mentions": 14
+},
+{
+"assessment_id": 240,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 240,
+"hazard": "Érosion",
+"mentions": 7
+},
+{
+"assessment_id": 240,
+"hazard": "Glissements de terrain",
+"mentions": 8
+},
+{
+"assessment_id": 240,
+"hazard": "Tornades",
+"mentions": 2
+},
+{
+"assessment_id": 240,
+"hazard": "Orages / foudre",
+"mentions": 6
+},
+{
+"assessment_id": 241,
+"hazard": "Sécheresse",
+"mentions": 1
+},
+{
+"assessment_id": 241,
+"hazard": "Inondation",
+"mentions": 6
+},
+{
+"assessment_id": 241,
+"hazard": "Feux de brousse",
+"mentions": 3
+},
+{
+"assessment_id": 241,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 241,
+"hazard": "Glissements de terrain",
+"mentions": 7
+},
+{
+"assessment_id": 241,
+"hazard": "Tornades",
+"mentions": 1
+},
+{
+"assessment_id": 241,
+"hazard": "Orages / foudre",
+"mentions": 5
+},
+{
+"assessment_id": 242,
+"hazard": "Sécheresse",
+"mentions": 36
+},
+{
+"assessment_id": 242,
+"hazard": "Inondation",
+"mentions": 25
+},
+{
+"assessment_id": 242,
+"hazard": "Feux de brousse",
+"mentions": 6
+},
+{
+"assessment_id": 242,
+"hazard": "Vents violents",
+"mentions": 9
+},
+{
+"assessment_id": 242,
+"hazard": "Érosion",
+"mentions": 5
+},
+{
+"assessment_id": 243,
+"hazard": "Sécheresse",
+"mentions": 25
+},
+{
+"assessment_id": 243,
+"hazard": "Inondation",
+"mentions": 34
+},
+{
+"assessment_id": 243,
+"hazard": "Feux de brousse",
+"mentions": 14
+},
+{
+"assessment_id": 243,
+"hazard": "Vents violents",
+"mentions": 8
+},
+{
+"assessment_id": 243,
+"hazard": "Pluies diluviennes",
+"mentions": 2
+},
+{
+"assessment_id": 243,
+"hazard": "Chaleur extrême",
+"mentions": 7
+},
+{
+"assessment_id": 243,
+"hazard": "Érosion",
+"mentions": 4
+},
+{
+"assessment_id": 243,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 243,
+"hazard": "Tornades",
+"mentions": 1
+},
+{
+"assessment_id": 243,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 244,
+"hazard": "Sécheresse",
+"mentions": 30
+},
+{
+"assessment_id": 244,
+"hazard": "Inondation",
+"mentions": 29
+},
+{
+"assessment_id": 244,
+"hazard": "Feux de brousse",
+"mentions": 12
+},
+{
+"assessment_id": 244,
+"hazard": "Vents violents",
+"mentions": 13
+},
+{
+"assessment_id": 244,
+"hazard": "Chaleur extrême",
+"mentions": 3
+},
+{
+"assessment_id": 244,
+"hazard": "Érosion",
+"mentions": 4
+},
+{
+"assessment_id": 244,
+"hazard": "Glissements de terrain",
+"mentions": 18
+},
+{
+"assessment_id": 244,
+"hazard": "Tornades",
+"mentions": 4
+},
+{
+"assessment_id": 244,
+"hazard": "Orages / foudre",
+"mentions": 12
+},
+{
+"assessment_id": 245,
+"hazard": "Sécheresse",
+"mentions": 29
+},
+{
+"assessment_id": 245,
+"hazard": "Inondation",
+"mentions": 47
+},
+{
+"assessment_id": 245,
+"hazard": "Feux de brousse",
+"mentions": 10
+},
+{
+"assessment_id": 245,
+"hazard": "Vents violents",
+"mentions": 9
+},
+{
+"assessment_id": 245,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 245,
+"hazard": "Chaleur extrême",
+"mentions": 7
+},
+{
+"assessment_id": 245,
+"hazard": "Érosion",
+"mentions": 4
+},
+{
+"assessment_id": 245,
+"hazard": "Orages / foudre",
+"mentions": 2
+},
+{
+"assessment_id": 245,
+"hazard": "Ensablement",
+"mentions": 1
+},
+{
+"assessment_id": 246,
+"hazard": "Sécheresse",
+"mentions": 26
+},
+{
+"assessment_id": 246,
+"hazard": "Inondation",
+"mentions": 20
+},
+{
+"assessment_id": 246,
+"hazard": "Feux de brousse",
+"mentions": 9
+},
+{
+"assessment_id": 246,
+"hazard": "Vents violents",
+"mentions": 7
+},
+{
+"assessment_id": 246,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 246,
+"hazard": "Érosion",
+"mentions": 4
+},
+{
+"assessment_id": 246,
+"hazard": "Orages / foudre",
+"mentions": 3
+},
+{
+"assessment_id": 246,
+"hazard": "Épidémies",
+"mentions": 2
+},
+{
+"assessment_id": 247,
+"hazard": "Sécheresse",
+"mentions": 32
+},
+{
+"assessment_id": 247,
+"hazard": "Inondation",
+"mentions": 46
+},
+{
+"assessment_id": 247,
+"hazard": "Feux de brousse",
+"mentions": 2
+},
+{
+"assessment_id": 247,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 247,
+"hazard": "Pluies diluviennes",
+"mentions": 4
+},
+{
+"assessment_id": 247,
+"hazard": "Chaleur extrême",
+"mentions": 8
+},
+{
+"assessment_id": 247,
+"hazard": "Érosion",
+"mentions": 6
+},
+{
+"assessment_id": 247,
+"hazard": "Orages / foudre",
+"mentions": 8
+},
+{
+"assessment_id": 247,
+"hazard": "Épidémies",
+"mentions": 3
+},
+{
+"assessment_id": 248,
+"hazard": "Sécheresse",
+"mentions": 37
+},
+{
+"assessment_id": 248,
+"hazard": "Inondation",
+"mentions": 49
+},
+{
+"assessment_id": 248,
+"hazard": "Feux de brousse",
+"mentions": 7
+},
+{
+"assessment_id": 248,
+"hazard": "Vents violents",
+"mentions": 7
+},
+{
+"assessment_id": 248,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 248,
+"hazard": "Chaleur extrême",
+"mentions": 6
+},
+{
+"assessment_id": 248,
+"hazard": "Érosion",
+"mentions": 9
+},
+{
+"assessment_id": 248,
+"hazard": "Glissements de terrain",
+"mentions": 3
+},
+{
+"assessment_id": 248,
+"hazard": "Orages / foudre",
+"mentions": 4
+},
+{
+"assessment_id": 248,
+"hazard": "Épidémies",
+"mentions": 3
+},
+{
+"assessment_id": 249,
+"hazard": "Sécheresse",
+"mentions": 32
+},
+{
+"assessment_id": 249,
+"hazard": "Inondation",
+"mentions": 44
+},
+{
+"assessment_id": 249,
+"hazard": "Feux de brousse",
+"mentions": 11
+},
+{
+"assessment_id": 249,
+"hazard": "Vents violents",
+"mentions": 12
+},
+{
+"assessment_id": 249,
+"hazard": "Chaleur extrême",
+"mentions": 10
+},
+{
+"assessment_id": 249,
+"hazard": "Érosion",
+"mentions": 9
+},
+{
+"assessment_id": 249,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 250,
+"hazard": "Sécheresse",
+"mentions": 39
+},
+{
+"assessment_id": 250,
+"hazard": "Inondation",
+"mentions": 41
+},
+{
+"assessment_id": 250,
+"hazard": "Feux de brousse",
+"mentions": 15
+},
+{
+"assessment_id": 250,
+"hazard": "Vents violents",
+"mentions": 1
+},
+{
+"assessment_id": 250,
+"hazard": "Érosion",
+"mentions": 12
+},
+{
+"assessment_id": 250,
+"hazard": "Glissements de terrain",
+"mentions": 1
+},
+{
+"assessment_id": 250,
+"hazard": "Orages / foudre",
+"mentions": 5
+},
+{
+"assessment_id": 250,
+"hazard": "Épidémies",
+"mentions": 3
+},
+{
+"assessment_id": 251,
+"hazard": "Sécheresse",
+"mentions": 35
+},
+{
+"assessment_id": 251,
+"hazard": "Inondation",
+"mentions": 34
+},
+{
+"assessment_id": 251,
+"hazard": "Feux de brousse",
+"mentions": 6
+},
+{
+"assessment_id": 251,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 251,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 251,
+"hazard": "Chaleur extrême",
+"mentions": 7
+},
+{
+"assessment_id": 251,
+"hazard": "Érosion",
+"mentions": 6
+},
+{
+"assessment_id": 251,
+"hazard": "Tornades",
+"mentions": 4
+},
+{
+"assessment_id": 251,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 251,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 252,
+"hazard": "Sécheresse",
+"mentions": 32
+},
+{
+"assessment_id": 252,
+"hazard": "Inondation",
+"mentions": 36
+},
+{
+"assessment_id": 252,
+"hazard": "Feux de brousse",
+"mentions": 8
+},
+{
+"assessment_id": 252,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 252,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 252,
+"hazard": "Érosion",
+"mentions": 5
+},
+{
+"assessment_id": 252,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 252,
+"hazard": "Orages / foudre",
+"mentions": 8
+},
+{
+"assessment_id": 253,
+"hazard": "Sécheresse",
+"mentions": 30
+},
+{
+"assessment_id": 253,
+"hazard": "Inondation",
+"mentions": 35
+},
+{
+"assessment_id": 253,
+"hazard": "Feux de brousse",
+"mentions": 2
+},
+{
+"assessment_id": 253,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 253,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 253,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 253,
+"hazard": "Érosion",
+"mentions": 5
+},
+{
+"assessment_id": 253,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 253,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 254,
+"hazard": "Sécheresse",
+"mentions": 31
+},
+{
+"assessment_id": 254,
+"hazard": "Inondation",
+"mentions": 37
+},
+{
+"assessment_id": 254,
+"hazard": "Feux de brousse",
+"mentions": 10
+},
+{
+"assessment_id": 254,
+"hazard": "Vents violents",
+"mentions": 7
+},
+{
+"assessment_id": 254,
+"hazard": "Pluies diluviennes",
+"mentions": 3
+},
+{
+"assessment_id": 254,
+"hazard": "Chaleur extrême",
+"mentions": 4
+},
+{
+"assessment_id": 254,
+"hazard": "Érosion",
+"mentions": 3
+},
+{
+"assessment_id": 254,
+"hazard": "Glissements de terrain",
+"mentions": 1
+},
+{
+"assessment_id": 254,
+"hazard": "Orages / foudre",
+"mentions": 2
+},
+{
+"assessment_id": 254,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 257,
+"hazard": "Sécheresse",
+"mentions": 28
+},
+{
+"assessment_id": 257,
+"hazard": "Inondation",
+"mentions": 40
+},
+{
+"assessment_id": 257,
+"hazard": "Feux de brousse",
+"mentions": 3
+},
+{
+"assessment_id": 257,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 257,
+"hazard": "Chaleur extrême",
+"mentions": 2
+},
+{
+"assessment_id": 257,
+"hazard": "Érosion",
+"mentions": 5
+},
+{
+"assessment_id": 257,
+"hazard": "Glissements de terrain",
+"mentions": 3
+},
+{
+"assessment_id": 257,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 258,
+"hazard": "Sécheresse",
+"mentions": 28
+},
+{
+"assessment_id": 258,
+"hazard": "Inondation",
+"mentions": 33
+},
+{
+"assessment_id": 258,
+"hazard": "Feux de brousse",
+"mentions": 5
+},
+{
+"assessment_id": 258,
+"hazard": "Vents violents",
+"mentions": 8
+},
+{
+"assessment_id": 258,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 258,
+"hazard": "Érosion",
+"mentions": 3
+},
+{
+"assessment_id": 258,
+"hazard": "Glissements de terrain",
+"mentions": 3
+},
+{
+"assessment_id": 258,
+"hazard": "Orages / foudre",
+"mentions": 2
+},
+{
+"assessment_id": 259,
+"hazard": "Sécheresse",
+"mentions": 31
+},
+{
+"assessment_id": 259,
+"hazard": "Inondation",
+"mentions": 35
+},
+{
+"assessment_id": 259,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 259,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 259,
+"hazard": "Pluies diluviennes",
+"mentions": 4
+},
+{
+"assessment_id": 259,
+"hazard": "Chaleur extrême",
+"mentions": 8
+},
+{
+"assessment_id": 259,
+"hazard": "Érosion",
+"mentions": 2
+},
+{
+"assessment_id": 259,
+"hazard": "Orages / foudre",
+"mentions": 9
+},
+{
+"assessment_id": 259,
+"hazard": "Épidémies",
+"mentions": 3
+},
+{
+"assessment_id": 261,
+"hazard": "Sécheresse",
+"mentions": 25
+},
+{
+"assessment_id": 261,
+"hazard": "Inondation",
+"mentions": 38
+},
+{
+"assessment_id": 261,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 261,
+"hazard": "Vents violents",
+"mentions": 10
+},
+{
+"assessment_id": 261,
+"hazard": "Pluies diluviennes",
+"mentions": 2
+},
+{
+"assessment_id": 261,
+"hazard": "Chaleur extrême",
+"mentions": 7
+},
+{
+"assessment_id": 261,
+"hazard": "Érosion",
+"mentions": 4
+},
+{
+"assessment_id": 261,
+"hazard": "Glissements de terrain",
+"mentions": 3
+},
+{
+"assessment_id": 261,
+"hazard": "Orages / foudre",
+"mentions": 2
+},
+{
+"assessment_id": 261,
+"hazard": "Épidémies",
+"mentions": 3
+},
+{
+"assessment_id": 262,
+"hazard": "Sécheresse",
+"mentions": 22
+},
+{
+"assessment_id": 262,
+"hazard": "Inondation",
+"mentions": 33
+},
+{
+"assessment_id": 262,
+"hazard": "Feux de brousse",
+"mentions": 13
+},
+{
+"assessment_id": 262,
+"hazard": "Vents violents",
+"mentions": 7
+},
+{
+"assessment_id": 262,
+"hazard": "Chaleur extrême",
+"mentions": 4
+},
+{
+"assessment_id": 262,
+"hazard": "Érosion",
+"mentions": 5
+},
+{
+"assessment_id": 262,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 262,
+"hazard": "Ensablement",
+"mentions": 1
+},
+{
+"assessment_id": 263,
+"hazard": "Sécheresse",
+"mentions": 28
+},
+{
+"assessment_id": 263,
+"hazard": "Inondation",
+"mentions": 26
+},
+{
+"assessment_id": 263,
+"hazard": "Feux de brousse",
+"mentions": 18
+},
+{
+"assessment_id": 263,
+"hazard": "Vents violents",
+"mentions": 9
+},
+{
+"assessment_id": 263,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 263,
+"hazard": "Érosion",
+"mentions": 2
+},
+{
+"assessment_id": 263,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 264,
+"hazard": "Sécheresse",
+"mentions": 21
+},
+{
+"assessment_id": 264,
+"hazard": "Inondation",
+"mentions": 26
+},
+{
+"assessment_id": 264,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 264,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 264,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 264,
+"hazard": "Érosion",
+"mentions": 11
+},
+{
+"assessment_id": 264,
+"hazard": "Tornades",
+"mentions": 9
+},
+{
+"assessment_id": 264,
+"hazard": "Orages / foudre",
+"mentions": 9
+},
+{
+"assessment_id": 264,
+"hazard": "Ensablement",
+"mentions": 1
+},
+{
+"assessment_id": 265,
+"hazard": "Sécheresse",
+"mentions": 21
+},
+{
+"assessment_id": 265,
+"hazard": "Inondation",
+"mentions": 42
+},
+{
+"assessment_id": 265,
+"hazard": "Feux de brousse",
+"mentions": 32
+},
+{
+"assessment_id": 265,
+"hazard": "Vents violents",
+"mentions": 9
+},
+{
+"assessment_id": 265,
+"hazard": "Pluies diluviennes",
+"mentions": 8
+},
+{
+"assessment_id": 265,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 265,
+"hazard": "Érosion",
+"mentions": 21
+},
+{
+"assessment_id": 265,
+"hazard": "Glissements de terrain",
+"mentions": 1
+},
+{
+"assessment_id": 265,
+"hazard": "Orages / foudre",
+"mentions": 15
+},
+{
+"assessment_id": 265,
+"hazard": "Ensablement",
+"mentions": 1
+},
+{
+"assessment_id": 266,
+"hazard": "Sécheresse",
+"mentions": 18
+},
+{
+"assessment_id": 266,
+"hazard": "Inondation",
+"mentions": 19
+},
+{
+"assessment_id": 266,
+"hazard": "Feux de brousse",
+"mentions": 22
+},
+{
+"assessment_id": 266,
+"hazard": "Vents violents",
+"mentions": 9
+},
+{
+"assessment_id": 266,
+"hazard": "Érosion",
+"mentions": 5
+},
+{
+"assessment_id": 266,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 267,
+"hazard": "Sécheresse",
+"mentions": 22
+},
+{
+"assessment_id": 267,
+"hazard": "Inondation",
+"mentions": 14
+},
+{
+"assessment_id": 267,
+"hazard": "Feux de brousse",
+"mentions": 14
+},
+{
+"assessment_id": 267,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 267,
+"hazard": "Pluies diluviennes",
+"mentions": 3
+},
+{
+"assessment_id": 267,
+"hazard": "Érosion",
+"mentions": 4
+},
+{
+"assessment_id": 267,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 268,
+"hazard": "Sécheresse",
+"mentions": 22
+},
+{
+"assessment_id": 268,
+"hazard": "Inondation",
+"mentions": 18
+},
+{
+"assessment_id": 268,
+"hazard": "Feux de brousse",
+"mentions": 31
+},
+{
+"assessment_id": 268,
+"hazard": "Vents violents",
+"mentions": 14
+},
+{
+"assessment_id": 268,
+"hazard": "Érosion",
+"mentions": 6
+},
+{
+"assessment_id": 268,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 269,
+"hazard": "Sécheresse",
+"mentions": 22
+},
+{
+"assessment_id": 269,
+"hazard": "Inondation",
+"mentions": 21
+},
+{
+"assessment_id": 269,
+"hazard": "Feux de brousse",
+"mentions": 11
+},
+{
+"assessment_id": 269,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 269,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 269,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 269,
+"hazard": "Érosion",
+"mentions": 3
+},
+{
+"assessment_id": 269,
+"hazard": "Orages / foudre",
+"mentions": 2
+},
+{
+"assessment_id": 270,
+"hazard": "Sécheresse",
+"mentions": 35
+},
+{
+"assessment_id": 270,
+"hazard": "Inondation",
+"mentions": 39
+},
+{
+"assessment_id": 270,
+"hazard": "Feux de brousse",
+"mentions": 16
+},
+{
+"assessment_id": 270,
+"hazard": "Vents violents",
+"mentions": 2
+},
+{
+"assessment_id": 270,
+"hazard": "Pluies diluviennes",
+"mentions": 3
+},
+{
+"assessment_id": 270,
+"hazard": "Érosion",
+"mentions": 8
+},
+{
+"assessment_id": 270,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 271,
+"hazard": "Sécheresse",
+"mentions": 42
+},
+{
+"assessment_id": 271,
+"hazard": "Inondation",
+"mentions": 38
+},
+{
+"assessment_id": 271,
+"hazard": "Feux de brousse",
+"mentions": 11
+},
+{
+"assessment_id": 271,
+"hazard": "Vents violents",
+"mentions": 21
+},
+{
+"assessment_id": 271,
+"hazard": "Érosion",
+"mentions": 8
+},
+{
+"assessment_id": 271,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 273,
+"hazard": "Sécheresse",
+"mentions": 19
+},
+{
+"assessment_id": 273,
+"hazard": "Inondation",
+"mentions": 15
+},
+{
+"assessment_id": 273,
+"hazard": "Feux de brousse",
+"mentions": 19
+},
+{
+"assessment_id": 273,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 273,
+"hazard": "Pluies diluviennes",
+"mentions": 6
+},
+{
+"assessment_id": 273,
+"hazard": "Érosion",
+"mentions": 12
+},
+{
+"assessment_id": 273,
+"hazard": "Glissements de terrain",
+"mentions": 2
+},
+{
+"assessment_id": 273,
+"hazard": "Orages / foudre",
+"mentions": 4
+},
+{
+"assessment_id": 273,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 274,
+"hazard": "Sécheresse",
+"mentions": 22
+},
+{
+"assessment_id": 274,
+"hazard": "Inondation",
+"mentions": 27
+},
+{
+"assessment_id": 274,
+"hazard": "Feux de brousse",
+"mentions": 35
+},
+{
+"assessment_id": 274,
+"hazard": "Vents violents",
+"mentions": 14
+},
+{
+"assessment_id": 274,
+"hazard": "Érosion",
+"mentions": 7
+},
+{
+"assessment_id": 274,
+"hazard": "Orages / foudre",
+"mentions": 2
+},
+{
+"assessment_id": 275,
+"hazard": "Sécheresse",
+"mentions": 36
+},
+{
+"assessment_id": 275,
+"hazard": "Inondation",
+"mentions": 42
+},
+{
+"assessment_id": 275,
+"hazard": "Feux de brousse",
+"mentions": 15
+},
+{
+"assessment_id": 275,
+"hazard": "Vents violents",
+"mentions": 11
+},
+{
+"assessment_id": 275,
+"hazard": "Pluies diluviennes",
+"mentions": 2
+},
+{
+"assessment_id": 275,
+"hazard": "Érosion",
+"mentions": 2
+},
+{
+"assessment_id": 275,
+"hazard": "Orages / foudre",
+"mentions": 2
+},
+{
+"assessment_id": 277,
+"hazard": "Sécheresse",
+"mentions": 29
+},
+{
+"assessment_id": 277,
+"hazard": "Inondation",
+"mentions": 29
+},
+{
+"assessment_id": 277,
+"hazard": "Feux de brousse",
+"mentions": 9
+},
+{
+"assessment_id": 277,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 277,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 277,
+"hazard": "Chaleur extrême",
+"mentions": 3
+},
+{
+"assessment_id": 277,
+"hazard": "Érosion",
+"mentions": 12
+},
+{
+"assessment_id": 277,
+"hazard": "Orages / foudre",
+"mentions": 2
+},
+{
+"assessment_id": 278,
+"hazard": "Sécheresse",
+"mentions": 2
+},
+{
+"assessment_id": 278,
+"hazard": "Inondation",
+"mentions": 11
+},
+{
+"assessment_id": 278,
+"hazard": "Feux de brousse",
+"mentions": 7
+},
+{
+"assessment_id": 278,
+"hazard": "Vents violents",
+"mentions": 8
+},
+{
+"assessment_id": 278,
+"hazard": "Pluies diluviennes",
+"mentions": 2
+},
+{
+"assessment_id": 278,
+"hazard": "Chaleur extrême",
+"mentions": 4
+},
+{
+"assessment_id": 278,
+"hazard": "Glissements de terrain",
+"mentions": 1
+},
+{
+"assessment_id": 278,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 279,
+"hazard": "Sécheresse",
+"mentions": 17
+},
+{
+"assessment_id": 279,
+"hazard": "Inondation",
+"mentions": 25
+},
+{
+"assessment_id": 279,
+"hazard": "Feux de brousse",
+"mentions": 7
+},
+{
+"assessment_id": 279,
+"hazard": "Pluies diluviennes",
+"mentions": 2
+},
+{
+"assessment_id": 279,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 279,
+"hazard": "Érosion",
+"mentions": 3
+},
+{
+"assessment_id": 280,
+"hazard": "Sécheresse",
+"mentions": 32
+},
+{
+"assessment_id": 280,
+"hazard": "Inondation",
+"mentions": 38
+},
+{
+"assessment_id": 280,
+"hazard": "Feux de brousse",
+"mentions": 14
+},
+{
+"assessment_id": 280,
+"hazard": "Vents violents",
+"mentions": 7
+},
+{
+"assessment_id": 280,
+"hazard": "Érosion",
+"mentions": 2
+},
+{
+"assessment_id": 281,
+"hazard": "Sécheresse",
+"mentions": 16
+},
+{
+"assessment_id": 281,
+"hazard": "Inondation",
+"mentions": 23
+},
+{
+"assessment_id": 281,
+"hazard": "Feux de brousse",
+"mentions": 11
+},
+{
+"assessment_id": 281,
+"hazard": "Vents violents",
+"mentions": 14
+},
+{
+"assessment_id": 281,
+"hazard": "Érosion",
+"mentions": 8
+},
+{
+"assessment_id": 281,
+"hazard": "Glissements de terrain",
+"mentions": 3
+},
+{
+"assessment_id": 281,
+"hazard": "Orages / foudre",
+"mentions": 8
+},
+{
+"assessment_id": 282,
+"hazard": "Sécheresse",
+"mentions": 23
+},
+{
+"assessment_id": 282,
+"hazard": "Inondation",
+"mentions": 37
+},
+{
+"assessment_id": 282,
+"hazard": "Feux de brousse",
+"mentions": 18
+},
+{
+"assessment_id": 282,
+"hazard": "Vents violents",
+"mentions": 8
+},
+{
+"assessment_id": 282,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 282,
+"hazard": "Érosion",
+"mentions": 4
+},
+{
+"assessment_id": 282,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 282,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 283,
+"hazard": "Sécheresse",
+"mentions": 32
+},
+{
+"assessment_id": 283,
+"hazard": "Inondation",
+"mentions": 33
+},
+{
+"assessment_id": 283,
+"hazard": "Feux de brousse",
+"mentions": 15
+},
+{
+"assessment_id": 283,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 283,
+"hazard": "Érosion",
+"mentions": 3
+},
+{
+"assessment_id": 283,
+"hazard": "Orages / foudre",
+"mentions": 2
+},
+{
+"assessment_id": 284,
+"hazard": "Sécheresse",
+"mentions": 18
+},
+{
+"assessment_id": 284,
+"hazard": "Inondation",
+"mentions": 18
+},
+{
+"assessment_id": 284,
+"hazard": "Feux de brousse",
+"mentions": 15
+},
+{
+"assessment_id": 284,
+"hazard": "Vents violents",
+"mentions": 13
+},
+{
+"assessment_id": 284,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 284,
+"hazard": "Érosion",
+"mentions": 2
+},
+{
+"assessment_id": 284,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 285,
+"hazard": "Sécheresse",
+"mentions": 28
+},
+{
+"assessment_id": 285,
+"hazard": "Inondation",
+"mentions": 21
+},
+{
+"assessment_id": 285,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 285,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 285,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 285,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 285,
+"hazard": "Érosion",
+"mentions": 15
+},
+{
+"assessment_id": 285,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 285,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 286,
+"hazard": "Sécheresse",
+"mentions": 28
+},
+{
+"assessment_id": 286,
+"hazard": "Inondation",
+"mentions": 21
+},
+{
+"assessment_id": 286,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 286,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 286,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 286,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 286,
+"hazard": "Érosion",
+"mentions": 15
+},
+{
+"assessment_id": 286,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 286,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 287,
+"hazard": "Sécheresse",
+"mentions": 26
+},
+{
+"assessment_id": 287,
+"hazard": "Inondation",
+"mentions": 37
+},
+{
+"assessment_id": 287,
+"hazard": "Feux de brousse",
+"mentions": 17
+},
+{
+"assessment_id": 287,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 287,
+"hazard": "Chaleur extrême",
+"mentions": 4
+},
+{
+"assessment_id": 287,
+"hazard": "Érosion",
+"mentions": 8
+},
+{
+"assessment_id": 289,
+"hazard": "Sécheresse",
+"mentions": 2
+},
+{
+"assessment_id": 289,
+"hazard": "Inondation",
+"mentions": 3
+},
+{
+"assessment_id": 289,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 289,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 289,
+"hazard": "Érosion",
+"mentions": 2
+},
+{
+"assessment_id": 289,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 290,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 290,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 290,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 290,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 290,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 290,
+"hazard": "Érosion",
+"mentions": 3
+},
+{
+"assessment_id": 290,
+"hazard": "Tornades",
+"mentions": 1
+},
+{
+"assessment_id": 290,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 291,
+"hazard": "Sécheresse",
+"mentions": 9
+},
+{
+"assessment_id": 291,
+"hazard": "Inondation",
+"mentions": 3
+},
+{
+"assessment_id": 291,
+"hazard": "Feux de brousse",
+"mentions": 5
+},
+{
+"assessment_id": 291,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 291,
+"hazard": "Érosion",
+"mentions": 1
+},
+{
+"assessment_id": 291,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 292,
+"hazard": "Sécheresse",
+"mentions": 7
+},
+{
+"assessment_id": 292,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 292,
+"hazard": "Feux de brousse",
+"mentions": 5
+},
+{
+"assessment_id": 292,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 292,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 293,
+"hazard": "Sécheresse",
+"mentions": 9
+},
+{
+"assessment_id": 293,
+"hazard": "Inondation",
+"mentions": 3
+},
+{
+"assessment_id": 293,
+"hazard": "Feux de brousse",
+"mentions": 5
+},
+{
+"assessment_id": 293,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 293,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 293,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 294,
+"hazard": "Sécheresse",
+"mentions": 3
+},
+{
+"assessment_id": 294,
+"hazard": "Inondation",
+"mentions": 6
+},
+{
+"assessment_id": 294,
+"hazard": "Feux de brousse",
+"mentions": 3
+},
+{
+"assessment_id": 294,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 294,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 294,
+"hazard": "Érosion",
+"mentions": 3
+},
+{
+"assessment_id": 294,
+"hazard": "Tornades",
+"mentions": 1
+},
+{
+"assessment_id": 294,
+"hazard": "Ensablement",
+"mentions": 2
+},
+{
+"assessment_id": 294,
+"hazard": "Épidémies",
+"mentions": 2
+},
+{
+"assessment_id": 295,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 295,
+"hazard": "Inondation",
+"mentions": 4
+},
+{
+"assessment_id": 295,
+"hazard": "Feux de brousse",
+"mentions": 8
+},
+{
+"assessment_id": 295,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 295,
+"hazard": "Érosion",
+"mentions": 1
+},
+{
+"assessment_id": 295,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 296,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 296,
+"hazard": "Inondation",
+"mentions": 3
+},
+{
+"assessment_id": 296,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 296,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 296,
+"hazard": "Érosion",
+"mentions": 1
+},
+{
+"assessment_id": 296,
+"hazard": "Orages / foudre",
+"mentions": 2
+},
+{
+"assessment_id": 296,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 297,
+"hazard": "Sécheresse",
+"mentions": 2
+},
+{
+"assessment_id": 297,
+"hazard": "Inondation",
+"mentions": 1
+},
+{
+"assessment_id": 297,
+"hazard": "Feux de brousse",
+"mentions": 3
+},
+{
+"assessment_id": 297,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 298,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 298,
+"hazard": "Inondation",
+"mentions": 6
+},
+{
+"assessment_id": 298,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 298,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 298,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 299,
+"hazard": "Sécheresse",
+"mentions": 10
+},
+{
+"assessment_id": 299,
+"hazard": "Inondation",
+"mentions": 4
+},
+{
+"assessment_id": 299,
+"hazard": "Feux de brousse",
+"mentions": 3
+},
+{
+"assessment_id": 299,
+"hazard": "Vents violents",
+"mentions": 8
+},
+{
+"assessment_id": 299,
+"hazard": "Orages / foudre",
+"mentions": 2
+},
+{
+"assessment_id": 300,
+"hazard": "Sécheresse",
+"mentions": 7
+},
+{
+"assessment_id": 300,
+"hazard": "Inondation",
+"mentions": 3
+},
+{
+"assessment_id": 300,
+"hazard": "Feux de brousse",
+"mentions": 5
+},
+{
+"assessment_id": 300,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 300,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 300,
+"hazard": "Érosion",
+"mentions": 1
+},
+{
+"assessment_id": 300,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 301,
+"hazard": "Sécheresse",
+"mentions": 2
+},
+{
+"assessment_id": 301,
+"hazard": "Inondation",
+"mentions": 8
+},
+{
+"assessment_id": 301,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 301,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 301,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 301,
+"hazard": "Érosion",
+"mentions": 3
+},
+{
+"assessment_id": 301,
+"hazard": "Tornades",
+"mentions": 1
+},
+{
+"assessment_id": 301,
+"hazard": "Ensablement",
+"mentions": 2
+},
+{
+"assessment_id": 301,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 302,
+"hazard": "Sécheresse",
+"mentions": 1
+},
+{
+"assessment_id": 302,
+"hazard": "Inondation",
+"mentions": 6
+},
+{
+"assessment_id": 302,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 302,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 303,
+"hazard": "Sécheresse",
+"mentions": 5
+},
+{
+"assessment_id": 303,
+"hazard": "Inondation",
+"mentions": 2
+},
+{
+"assessment_id": 303,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 303,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 303,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 303,
+"hazard": "Érosion",
+"mentions": 1
+},
+{
+"assessment_id": 304,
+"hazard": "Sécheresse",
+"mentions": 4
+},
+{
+"assessment_id": 304,
+"hazard": "Inondation",
+"mentions": 3
+},
+{
+"assessment_id": 304,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 304,
+"hazard": "Vents violents",
+"mentions": 8
+},
+{
+"assessment_id": 304,
+"hazard": "Pluies diluviennes",
+"mentions": 2
+},
+{
+"assessment_id": 304,
+"hazard": "Tornades",
+"mentions": 1
+},
+{
+"assessment_id": 304,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 305,
+"hazard": "Sécheresse",
+"mentions": 3
+},
+{
+"assessment_id": 305,
+"hazard": "Inondation",
+"mentions": 5
+},
+{
+"assessment_id": 305,
+"hazard": "Feux de brousse",
+"mentions": 3
+},
+{
+"assessment_id": 305,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 305,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 305,
+"hazard": "Érosion",
+"mentions": 1
+},
+{
+"assessment_id": 305,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 305,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 306,
+"hazard": "Sécheresse",
+"mentions": 7
+},
+{
+"assessment_id": 306,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 306,
+"hazard": "Feux de brousse",
+"mentions": 3
+},
+{
+"assessment_id": 306,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 306,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 306,
+"hazard": "Érosion",
+"mentions": 3
+},
+{
+"assessment_id": 306,
+"hazard": "Ensablement",
+"mentions": 2
+},
+{
+"assessment_id": 306,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 307,
+"hazard": "Sécheresse",
+"mentions": 4
+},
+{
+"assessment_id": 307,
+"hazard": "Inondation",
+"mentions": 6
+},
+{
+"assessment_id": 307,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 307,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 307,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 307,
+"hazard": "Érosion",
+"mentions": 1
+},
+{
+"assessment_id": 307,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 308,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 308,
+"hazard": "Inondation",
+"mentions": 4
+},
+{
+"assessment_id": 308,
+"hazard": "Feux de brousse",
+"mentions": 3
+},
+{
+"assessment_id": 308,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 308,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 308,
+"hazard": "Érosion",
+"mentions": 3
+},
+{
+"assessment_id": 308,
+"hazard": "Ensablement",
+"mentions": 4
+},
+{
+"assessment_id": 308,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 309,
+"hazard": "Sécheresse",
+"mentions": 8
+},
+{
+"assessment_id": 309,
+"hazard": "Inondation",
+"mentions": 9
+},
+{
+"assessment_id": 309,
+"hazard": "Feux de brousse",
+"mentions": 2
+},
+{
+"assessment_id": 309,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 309,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 309,
+"hazard": "Érosion",
+"mentions": 3
+},
+{
+"assessment_id": 309,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 309,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 310,
+"hazard": "Sécheresse",
+"mentions": 7
+},
+{
+"assessment_id": 310,
+"hazard": "Inondation",
+"mentions": 6
+},
+{
+"assessment_id": 310,
+"hazard": "Feux de brousse",
+"mentions": 2
+},
+{
+"assessment_id": 310,
+"hazard": "Vents violents",
+"mentions": 7
+},
+{
+"assessment_id": 310,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 310,
+"hazard": "Érosion",
+"mentions": 3
+},
+{
+"assessment_id": 310,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 311,
+"hazard": "Sécheresse",
+"mentions": 2
+},
+{
+"assessment_id": 311,
+"hazard": "Inondation",
+"mentions": 9
+},
+{
+"assessment_id": 311,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 311,
+"hazard": "Vents violents",
+"mentions": 2
+},
+{
+"assessment_id": 311,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 311,
+"hazard": "Érosion",
+"mentions": 1
+},
+{
+"assessment_id": 311,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 311,
+"hazard": "Ensablement",
+"mentions": 2
+},
+{
+"assessment_id": 311,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 317,
+"hazard": "Sécheresse",
+"mentions": 7
+},
+{
+"assessment_id": 317,
+"hazard": "Inondation",
+"mentions": 8
+},
+{
+"assessment_id": 317,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 317,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 317,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 317,
+"hazard": "Érosion",
+"mentions": 2
+},
+{
+"assessment_id": 317,
+"hazard": "Ensablement",
+"mentions": 3
+},
+{
+"assessment_id": 317,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 318,
+"hazard": "Sécheresse",
+"mentions": 5
+},
+{
+"assessment_id": 318,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 318,
+"hazard": "Feux de brousse",
+"mentions": 5
+},
+{
+"assessment_id": 318,
+"hazard": "Vents violents",
+"mentions": 8
+},
+{
+"assessment_id": 318,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 318,
+"hazard": "Érosion",
+"mentions": 2
+},
+{
+"assessment_id": 318,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 319,
+"hazard": "Sécheresse",
+"mentions": 4
+},
+{
+"assessment_id": 319,
+"hazard": "Inondation",
+"mentions": 5
+},
+{
+"assessment_id": 319,
+"hazard": "Feux de brousse",
+"mentions": 2
+},
+{
+"assessment_id": 319,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 319,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 319,
+"hazard": "Érosion",
+"mentions": 1
+},
+{
+"assessment_id": 320,
+"hazard": "Sécheresse",
+"mentions": 7
+},
+{
+"assessment_id": 320,
+"hazard": "Inondation",
+"mentions": 4
+},
+{
+"assessment_id": 320,
+"hazard": "Feux de brousse",
+"mentions": 2
+},
+{
+"assessment_id": 320,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 320,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 320,
+"hazard": "Érosion",
+"mentions": 3
+},
+{
+"assessment_id": 322,
+"hazard": "Sécheresse",
+"mentions": 4
+},
+{
+"assessment_id": 322,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 322,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 322,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 322,
+"hazard": "Érosion",
+"mentions": 4
+},
+{
+"assessment_id": 322,
+"hazard": "Glissements de terrain",
+"mentions": 1
+},
+{
+"assessment_id": 322,
+"hazard": "Tornades",
+"mentions": 1
+},
+{
+"assessment_id": 322,
+"hazard": "Ensablement",
+"mentions": 1
+},
+{
+"assessment_id": 322,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 323,
+"hazard": "Sécheresse",
+"mentions": 4
+},
+{
+"assessment_id": 323,
+"hazard": "Inondation",
+"mentions": 6
+},
+{
+"assessment_id": 323,
+"hazard": "Feux de brousse",
+"mentions": 5
+},
+{
+"assessment_id": 323,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 323,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 324,
+"hazard": "Sécheresse",
+"mentions": 2
+},
+{
+"assessment_id": 324,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 324,
+"hazard": "Feux de brousse",
+"mentions": 5
+},
+{
+"assessment_id": 324,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 324,
+"hazard": "Épidémies",
+"mentions": 2
+},
+{
+"assessment_id": 325,
+"hazard": "Sécheresse",
+"mentions": 8
+},
+{
+"assessment_id": 325,
+"hazard": "Inondation",
+"mentions": 6
+},
+{
+"assessment_id": 325,
+"hazard": "Feux de brousse",
+"mentions": 2
+},
+{
+"assessment_id": 325,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 325,
+"hazard": "Érosion",
+"mentions": 2
+},
+{
+"assessment_id": 325,
+"hazard": "Glissements de terrain",
+"mentions": 1
+},
+{
+"assessment_id": 325,
+"hazard": "Orages / foudre",
+"mentions": 3
+},
+{
+"assessment_id": 325,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 326,
+"hazard": "Sécheresse",
+"mentions": 5
+},
+{
+"assessment_id": 326,
+"hazard": "Inondation",
+"mentions": 8
+},
+{
+"assessment_id": 326,
+"hazard": "Feux de brousse",
+"mentions": 2
+},
+{
+"assessment_id": 326,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 326,
+"hazard": "Pluies diluviennes",
+"mentions": 3
+},
+{
+"assessment_id": 326,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 326,
+"hazard": "Érosion",
+"mentions": 2
+},
+{
+"assessment_id": 326,
+"hazard": "Glissements de terrain",
+"mentions": 3
+},
+{
+"assessment_id": 326,
+"hazard": "Tornades",
+"mentions": 2
+},
+{
+"assessment_id": 326,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 326,
+"hazard": "Épidémies",
+"mentions": 2
+},
+{
+"assessment_id": 328,
+"hazard": "Sécheresse",
+"mentions": 4
+},
+{
+"assessment_id": 328,
+"hazard": "Inondation",
+"mentions": 8
+},
+{
+"assessment_id": 328,
+"hazard": "Feux de brousse",
+"mentions": 2
+},
+{
+"assessment_id": 328,
+"hazard": "Vents violents",
+"mentions": 2
+},
+{
+"assessment_id": 328,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 328,
+"hazard": "Érosion",
+"mentions": 4
+},
+{
+"assessment_id": 328,
+"hazard": "Épidémies",
+"mentions": 2
+},
+{
+"assessment_id": 329,
+"hazard": "Sécheresse",
+"mentions": 2
+},
+{
+"assessment_id": 329,
+"hazard": "Inondation",
+"mentions": 8
+},
+{
+"assessment_id": 329,
+"hazard": "Feux de brousse",
+"mentions": 2
+},
+{
+"assessment_id": 329,
+"hazard": "Vents violents",
+"mentions": 2
+},
+{
+"assessment_id": 329,
+"hazard": "Érosion",
+"mentions": 1
+},
+{
+"assessment_id": 329,
+"hazard": "Épidémies",
+"mentions": 3
+},
+{
+"assessment_id": 330,
+"hazard": "Sécheresse",
+"mentions": 4
+},
+{
+"assessment_id": 330,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 330,
+"hazard": "Feux de brousse",
+"mentions": 3
+},
+{
+"assessment_id": 330,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 330,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 330,
+"hazard": "Érosion",
+"mentions": 4
+},
+{
+"assessment_id": 330,
+"hazard": "Épidémies",
+"mentions": 2
+},
+{
+"assessment_id": 331,
+"hazard": "Sécheresse",
+"mentions": 4
+},
+{
+"assessment_id": 331,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 331,
+"hazard": "Feux de brousse",
+"mentions": 3
+},
+{
+"assessment_id": 331,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 331,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 331,
+"hazard": "Érosion",
+"mentions": 4
+},
+{
+"assessment_id": 331,
+"hazard": "Épidémies",
+"mentions": 2
+},
+{
+"assessment_id": 332,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 332,
+"hazard": "Inondation",
+"mentions": 10
+},
+{
+"assessment_id": 332,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 332,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 332,
+"hazard": "Glissements de terrain",
+"mentions": 1
+},
+{
+"assessment_id": 332,
+"hazard": "Épidémies",
+"mentions": 4
+},
+{
+"assessment_id": 333,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 333,
+"hazard": "Inondation",
+"mentions": 9
+},
+{
+"assessment_id": 333,
+"hazard": "Feux de brousse",
+"mentions": 5
+},
+{
+"assessment_id": 333,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 333,
+"hazard": "Chaleur extrême",
+"mentions": 1
+},
+{
+"assessment_id": 333,
+"hazard": "Glissements de terrain",
+"mentions": 1
+},
+{
+"assessment_id": 333,
+"hazard": "Ensablement",
+"mentions": 1
+},
+{
+"assessment_id": 333,
+"hazard": "Épidémies",
+"mentions": 2
+},
+{
+"assessment_id": 334,
+"hazard": "Sécheresse",
+"mentions": 3
+},
+{
+"assessment_id": 334,
+"hazard": "Inondation",
+"mentions": 9
+},
+{
+"assessment_id": 334,
+"hazard": "Feux de brousse",
+"mentions": 3
+},
+{
+"assessment_id": 334,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 334,
+"hazard": "Érosion",
+"mentions": 3
+},
+{
+"assessment_id": 334,
+"hazard": "Tornades",
+"mentions": 1
+},
+{
+"assessment_id": 335,
+"hazard": "Sécheresse",
+"mentions": 7
+},
+{
+"assessment_id": 335,
+"hazard": "Inondation",
+"mentions": 14
+},
+{
+"assessment_id": 335,
+"hazard": "Feux de brousse",
+"mentions": 5
+},
+{
+"assessment_id": 335,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 335,
+"hazard": "Pluies diluviennes",
+"mentions": 2
+},
+{
+"assessment_id": 335,
+"hazard": "Chaleur extrême",
+"mentions": 4
+},
+{
+"assessment_id": 335,
+"hazard": "Érosion",
+"mentions": 2
+},
+{
+"assessment_id": 335,
+"hazard": "Glissements de terrain",
+"mentions": 1
+},
+{
+"assessment_id": 335,
+"hazard": "Orages / foudre",
+"mentions": 2
+},
+{
+"assessment_id": 335,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 336,
+"hazard": "Sécheresse",
+"mentions": 7
+},
+{
+"assessment_id": 336,
+"hazard": "Inondation",
+"mentions": 3
+},
+{
+"assessment_id": 336,
+"hazard": "Feux de brousse",
+"mentions": 2
+},
+{
+"assessment_id": 336,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 336,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 336,
+"hazard": "Érosion",
+"mentions": 1
+},
+{
+"assessment_id": 336,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 336,
+"hazard": "Épidémies",
+"mentions": 2
+},
+{
+"assessment_id": 337,
+"hazard": "Sécheresse",
+"mentions": 8
+},
+{
+"assessment_id": 337,
+"hazard": "Inondation",
+"mentions": 4
+},
+{
+"assessment_id": 337,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 337,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 337,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 337,
+"hazard": "Orages / foudre",
+"mentions": 3
+},
+{
+"assessment_id": 337,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 341,
+"hazard": "Sécheresse",
+"mentions": 8
+},
+{
+"assessment_id": 341,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 341,
+"hazard": "Feux de brousse",
+"mentions": 2
+},
+{
+"assessment_id": 341,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 341,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 341,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 341,
+"hazard": "Épidémies",
+"mentions": 2
+},
+{
+"assessment_id": 342,
+"hazard": "Sécheresse",
+"mentions": 9
+},
+{
+"assessment_id": 342,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 342,
+"hazard": "Feux de brousse",
+"mentions": 5
+},
+{
+"assessment_id": 342,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 342,
+"hazard": "Orages / foudre",
+"mentions": 2
+},
+{
+"assessment_id": 342,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 343,
+"hazard": "Sécheresse",
+"mentions": 8
+},
+{
+"assessment_id": 343,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 343,
+"hazard": "Feux de brousse",
+"mentions": 6
+},
+{
+"assessment_id": 343,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 343,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 343,
+"hazard": "Ensablement",
+"mentions": 1
+},
+{
+"assessment_id": 344,
+"hazard": "Sécheresse",
+"mentions": 9
+},
+{
+"assessment_id": 344,
+"hazard": "Inondation",
+"mentions": 5
+},
+{
+"assessment_id": 344,
+"hazard": "Feux de brousse",
+"mentions": 2
+},
+{
+"assessment_id": 344,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 344,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 344,
+"hazard": "Érosion",
+"mentions": 1
+},
+{
+"assessment_id": 344,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 345,
+"hazard": "Sécheresse",
+"mentions": 8
+},
+{
+"assessment_id": 345,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 345,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 345,
+"hazard": "Tornades",
+"mentions": 1
+},
+{
+"assessment_id": 345,
+"hazard": "Orages / foudre",
+"mentions": 2
+},
+{
+"assessment_id": 345,
+"hazard": "Épidémies",
+"mentions": 2
+},
+{
+"assessment_id": 346,
+"hazard": "Sécheresse",
+"mentions": 7
+},
+{
+"assessment_id": 346,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 346,
+"hazard": "Feux de brousse",
+"mentions": 5
+},
+{
+"assessment_id": 346,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 346,
+"hazard": "Orages / foudre",
+"mentions": 2
+},
+{
+"assessment_id": 347,
+"hazard": "Sécheresse",
+"mentions": 3
+},
+{
+"assessment_id": 347,
+"hazard": "Inondation",
+"mentions": 4
+},
+{
+"assessment_id": 347,
+"hazard": "Vents violents",
+"mentions": 7
+},
+{
+"assessment_id": 348,
+"hazard": "Sécheresse",
+"mentions": 4
+},
+{
+"assessment_id": 348,
+"hazard": "Inondation",
+"mentions": 7
+},
+{
+"assessment_id": 348,
+"hazard": "Vents violents",
+"mentions": 5
+},
+{
+"assessment_id": 348,
+"hazard": "Épidémies",
+"mentions": 2
+},
+{
+"assessment_id": 351,
+"hazard": "Sécheresse",
+"mentions": 3
+},
+{
+"assessment_id": 351,
+"hazard": "Inondation",
+"mentions": 5
+},
+{
+"assessment_id": 351,
+"hazard": "Feux de brousse",
+"mentions": 1
+},
+{
+"assessment_id": 351,
+"hazard": "Vents violents",
+"mentions": 8
+},
+{
+"assessment_id": 355,
+"hazard": "Sécheresse",
+"mentions": 4
+},
+{
+"assessment_id": 355,
+"hazard": "Inondation",
+"mentions": 5
+},
+{
+"assessment_id": 355,
+"hazard": "Vents violents",
+"mentions": 7
+},
+{
+"assessment_id": 355,
+"hazard": "Tornades",
+"mentions": 1
+},
+{
+"assessment_id": 355,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 356,
+"hazard": "Sécheresse",
+"mentions": 5
+},
+{
+"assessment_id": 356,
+"hazard": "Inondation",
+"mentions": 5
+},
+{
+"assessment_id": 356,
+"hazard": "Vents violents",
+"mentions": 6
+},
+{
+"assessment_id": 357,
+"hazard": "Sécheresse",
+"mentions": 2
+},
+{
+"assessment_id": 357,
+"hazard": "Inondation",
+"mentions": 5
+},
+{
+"assessment_id": 357,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 358,
+"hazard": "Sécheresse",
+"mentions": 7
+},
+{
+"assessment_id": 358,
+"hazard": "Feux de brousse",
+"mentions": 5
+},
+{
+"assessment_id": 358,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 358,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 358,
+"hazard": "Orages / foudre",
+"mentions": 1
+},
+{
+"assessment_id": 358,
+"hazard": "Épidémies",
+"mentions": 2
+},
+{
+"assessment_id": 359,
+"hazard": "Sécheresse",
+"mentions": 4
+},
+{
+"assessment_id": 359,
+"hazard": "Inondation",
+"mentions": 2
+},
+{
+"assessment_id": 359,
+"hazard": "Feux de brousse",
+"mentions": 7
+},
+{
+"assessment_id": 360,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 360,
+"hazard": "Feux de brousse",
+"mentions": 6
+},
+{
+"assessment_id": 360,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 360,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 360,
+"hazard": "Épidémies",
+"mentions": 3
+},
+{
+"assessment_id": 361,
+"hazard": "Sécheresse",
+"mentions": 5
+},
+{
+"assessment_id": 361,
+"hazard": "Inondation",
+"mentions": 2
+},
+{
+"assessment_id": 361,
+"hazard": "Feux de brousse",
+"mentions": 5
+},
+{
+"assessment_id": 361,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 361,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 361,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 362,
+"hazard": "Sécheresse",
+"mentions": 5
+},
+{
+"assessment_id": 362,
+"hazard": "Inondation",
+"mentions": 1
+},
+{
+"assessment_id": 362,
+"hazard": "Feux de brousse",
+"mentions": 5
+},
+{
+"assessment_id": 362,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 362,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 362,
+"hazard": "Épidémies",
+"mentions": 2
+},
+{
+"assessment_id": 363,
+"hazard": "Sécheresse",
+"mentions": 5
+},
+{
+"assessment_id": 363,
+"hazard": "Inondation",
+"mentions": 2
+},
+{
+"assessment_id": 363,
+"hazard": "Feux de brousse",
+"mentions": 5
+},
+{
+"assessment_id": 363,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 363,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 363,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 364,
+"hazard": "Sécheresse",
+"mentions": 4
+},
+{
+"assessment_id": 364,
+"hazard": "Inondation",
+"mentions": 1
+},
+{
+"assessment_id": 364,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 364,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 364,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 364,
+"hazard": "Épidémies",
+"mentions": 2
+},
+{
+"assessment_id": 365,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 365,
+"hazard": "Inondation",
+"mentions": 2
+},
+{
+"assessment_id": 365,
+"hazard": "Feux de brousse",
+"mentions": 3
+},
+{
+"assessment_id": 365,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 365,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 365,
+"hazard": "Orages / foudre",
+"mentions": 2
+},
+{
+"assessment_id": 365,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 369,
+"hazard": "Sécheresse",
+"mentions": 4
+},
+{
+"assessment_id": 369,
+"hazard": "Inondation",
+"mentions": 1
+},
+{
+"assessment_id": 369,
+"hazard": "Feux de brousse",
+"mentions": 3
+},
+{
+"assessment_id": 369,
+"hazard": "Vents violents",
+"mentions": 1
+},
+{
+"assessment_id": 370,
+"hazard": "Sécheresse",
+"mentions": 4
+},
+{
+"assessment_id": 370,
+"hazard": "Feux de brousse",
+"mentions": 3
+},
+{
+"assessment_id": 370,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 370,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 370,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 371,
+"hazard": "Sécheresse",
+"mentions": 6
+},
+{
+"assessment_id": 371,
+"hazard": "Inondation",
+"mentions": 1
+},
+{
+"assessment_id": 371,
+"hazard": "Feux de brousse",
+"mentions": 6
+},
+{
+"assessment_id": 371,
+"hazard": "Vents violents",
+"mentions": 2
+},
+{
+"assessment_id": 371,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 371,
+"hazard": "Épidémies",
+"mentions": 2
+},
+{
+"assessment_id": 372,
+"hazard": "Sécheresse",
+"mentions": 5
+},
+{
+"assessment_id": 372,
+"hazard": "Inondation",
+"mentions": 3
+},
+{
+"assessment_id": 372,
+"hazard": "Feux de brousse",
+"mentions": 7
+},
+{
+"assessment_id": 372,
+"hazard": "Vents violents",
+"mentions": 2
+},
+{
+"assessment_id": 372,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 372,
+"hazard": "Épidémies",
+"mentions": 2
+},
+{
+"assessment_id": 373,
+"hazard": "Sécheresse",
+"mentions": 5
+},
+{
+"assessment_id": 373,
+"hazard": "Inondation",
+"mentions": 1
+},
+{
+"assessment_id": 373,
+"hazard": "Feux de brousse",
+"mentions": 5
+},
+{
+"assessment_id": 373,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 373,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 373,
+"hazard": "Épidémies",
+"mentions": 2
+},
+{
+"assessment_id": 374,
+"hazard": "Sécheresse",
+"mentions": 5
+},
+{
+"assessment_id": 374,
+"hazard": "Inondation",
+"mentions": 1
+},
+{
+"assessment_id": 374,
+"hazard": "Feux de brousse",
+"mentions": 6
+},
+{
+"assessment_id": 374,
+"hazard": "Vents violents",
+"mentions": 2
+},
+{
+"assessment_id": 374,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 374,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 375,
+"hazard": "Sécheresse",
+"mentions": 7
+},
+{
+"assessment_id": 375,
+"hazard": "Inondation",
+"mentions": 1
+},
+{
+"assessment_id": 375,
+"hazard": "Feux de brousse",
+"mentions": 5
+},
+{
+"assessment_id": 375,
+"hazard": "Vents violents",
+"mentions": 3
+},
+{
+"assessment_id": 375,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 375,
+"hazard": "Épidémies",
+"mentions": 1
+},
+{
+"assessment_id": 376,
+"hazard": "Sécheresse",
+"mentions": 7
+},
+{
+"assessment_id": 376,
+"hazard": "Inondation",
+"mentions": 3
+},
+{
+"assessment_id": 376,
+"hazard": "Feux de brousse",
+"mentions": 4
+},
+{
+"assessment_id": 376,
+"hazard": "Vents violents",
+"mentions": 4
+},
+{
+"assessment_id": 376,
+"hazard": "Pluies diluviennes",
+"mentions": 1
+},
+{
+"assessment_id": 376,
+"hazard": "Épidémies",
+"mentions": 1
+}
+]

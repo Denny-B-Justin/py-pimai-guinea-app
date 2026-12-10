@@ -1,0 +1,233 @@
+{
+  "version": 1,
+  "locale": "en_US.UTF-8",
+  "metadata": {
+    "appmode": "python-dash",
+    "entrypoint": "app:app"
+  },
+  "python": {
+    "version": "3.11.9",
+    "package_manager": {
+      "name": "pip",
+      "version": "26.3.1",
+      "package_file": "requirements.txt"
+    }
+  },
+  "environment": {
+    "python": {
+      "requires": "==3.11.9"
+    }
+  },
+  "files": {
+    "requirements.txt": {
+      "checksum": "01e7a0127e3f6366ed5d9175c974ef6a"
+    },
+    ".env.sample": {
+      "checksum": "8650ee07caab28192d53c7180c25904e"
+    },
+    ".gitignore": {
+      "checksum": "7d0906b17002d2a8e40d598f88a907d3"
+    },
+    ".ruff_cache/.gitignore": {
+      "checksum": "07813ad49b7c958916325086d422ca91"
+    },
+    ".ruff_cache/0.17.7/15205718806012280811": {
+      "checksum": "72d088000e7742e6bfa04c074b961db5"
+    },
+    ".ruff_cache/0.17.7/15483182588725374666": {
+      "checksum": "006200b1b93c9fd666aa4b37a9079e27"
+    },
+    ".ruff_cache/0.17.7/17143521558448836650": {
+      "checksum": "7ab6d54df1c5f1333f11034caa202f02"
+    },
+    ".ruff_cache/0.17.7/4207128622457425915": {
+      "checksum": "8295f98110a1dc8105743218acc55d28"
+    },
+    ".ruff_cache/0.17.7/6784975101595563220": {
+      "checksum": "fbb52ad5fe960ae36bb5e2af984cd5b2"
+    },
+    ".ruff_cache/0.17.7/7485412573443288742": {
+      "checksum": "bdb590785de4a92704c2f4f732b7d6a7"
+    },
+    ".ruff_cache/0.17.7/7822845786047538649": {
+      "checksum": "f0cc20698e07b07731cd0d634a2af2eb"
+    },
+    ".ruff_cache/0.17.7/9156048831507500806": {
+      "checksum": "c32e66472de917d59e8781d0d8fab7d3"
+    },
+    ".ruff_cache/CACHEDIR.TAG": {
+      "checksum": "4b50dc490ca121c935cec9c15273aa95"
+    },
+    "README.md": {
+      "checksum": "3949baa10e53ec1160648c862d21bff4"
+    },
+    "app.py": {
+      "checksum": "6afa619e0a1827de165961b11c42abc6"
+    },
+    "assets/PIM-PAM-Logo.png": {
+      "checksum": "b6989f4624d6180e7d84528254c26e4c"
+    },
+    "assets/app.js": {
+      "checksum": "77e5a193b7274f29cea0a8ef1693af17"
+    },
+    "assets/favicon.ico": {
+      "checksum": "2be26fb5639bc7a24d9c816567b0de5f"
+    },
+    "assets/fonts/LICENSE-Inter.txt": {
+      "checksum": "2eeb2b3ada55f38ae966db32bcb1f92a"
+    },
+    "assets/fonts/inter-latin-ext-wght-normal.woff2": {
+      "checksum": "1ad231aac0a8a891b8374aa5526a5813"
+    },
+    "assets/fonts/inter-latin-wght-normal.woff2": {
+      "checksum": "260c81a4759baf163c025001c4f27872"
+    },
+    "assets/style.css": {
+      "checksum": "7d992af402903c0293aa96f29a433677"
+    },
+    "communes.geojson": {
+      "checksum": "e307581906db8c1c0b8f00eabbe9e4fe"
+    },
+    "data/content/data_dictionary.json": {
+      "checksum": "669e341c2806c8e30ecac568c03eeacd"
+    },
+    "data/content/releases.json": {
+      "checksum": "bd6cfb53a8661db4abe0817b9dad86e1"
+    },
+    "data/downloads/commune-register-data-dictionary.xlsx": {
+      "checksum": "c24f53ec97d9aaf4ce0291c13a7755df"
+    },
+    "data/downloads/evidence-measures-and-questions.xlsx": {
+      "checksum": "e7a2bf24bd27b45d47f9c8402221beea"
+    },
+    "data/i18n/en.json": {
+      "checksum": "0c032cc0f951ecd51c58efbe5045fce6"
+    },
+    "data/i18n/fr.json": {
+      "checksum": "6be289715181ae168651e745937882b7"
+    },
+    "data/local/assessment_evidence.json": {
+      "checksum": "553de9789c387a2cc08f191b84e20fce"
+    },
+    "data/local/assessment_hazards.json": {
+      "checksum": "8eca778096b54349b62b8add3a5f7ced"
+    },
+    "data/local/assessments.json": {
+      "checksum": "5ce623450a0c799c6d032add18161d87"
+    },
+    "data/local/communes.json": {
+      "checksum": "9b0be2f85220124166bc6f1ea0c75f7a"
+    },
+    "data/local/hazard_events.json": {
+      "checksum": "cdaceabf8cc405ebf9725700ef6dec65"
+    },
+    "data/local/indicators.json": {
+      "checksum": "781613eda5569ddaeab3bfd98908a907"
+    },
+    "data/local/investments.json": {
+      "checksum": "1fcd94784a7e490f3f9c383a9fc0e5a2"
+    },
+    "data/local/prefectures.json": {
+      "checksum": "ec47455c6f9009ab7f20997d3deec42a"
+    },
+    "data/local/regions.json": {
+      "checksum": "bd5953d640ce92dfd59e4229b5d57581"
+    },
+    "data/local/second_round_questions.json": {
+      "checksum": "bbdc664a41259f7f3ba2feb4fc05ecb4"
+    },
+    "data/local/tools.json": {
+      "checksum": "b1b302be13d2b8c3b5cfc7fe00dcee78"
+    },
+    "guinea_boundary.geojson": {
+      "checksum": "e0037e35a8c5a742ca5f58ec2d307eb1"
+    },
+    "migration/00_setup_volume_and_grants.sql": {
+      "checksum": "306d5914d4ede8f78922ce54cfd8a09e"
+    },
+    "migration/01_create_tables.sql": {
+      "checksum": "28d09c817f596f063c5ca952e28c19b0"
+    },
+    "migration/02_load_tables_from_volume.sql": {
+      "checksum": "6167b698d8c8a2ab0bdea68122ee9d1d"
+    },
+    "migration/03_create_views.sql": {
+      "checksum": "63e5994b559818c7f7df020ab9344e43"
+    },
+    "migration/build_uc_package.py": {
+      "checksum": "a4633586cf7b10046c67bea62920c235"
+    },
+    "migration/uc_schema.py": {
+      "checksum": "c779e460fa73de657dac76e688432d7a"
+    },
+    "pages/__init__.py": {
+      "checksum": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    "pages/assessments.py": {
+      "checksum": "301767518e6d946e919a7f912ed2d0e2"
+    },
+    "pages/commune.py": {
+      "checksum": "390777ca513b0affd99c999a7a6f9075"
+    },
+    "pages/communes.py": {
+      "checksum": "39e366d06b729b9c19e42702f42cd9ef"
+    },
+    "pages/data_method.py": {
+      "checksum": "c51ad276905169dda8d89e7334c9fc0c"
+    },
+    "pages/home.py": {
+      "checksum": "a45df7abe56c2110efc75f4f87b231d4"
+    },
+    "pages/not_found.py": {
+      "checksum": "c49f4ad162078a018cb31a053dff42f9"
+    },
+    "pages/prefecture.py": {
+      "checksum": "6c84be5ab16e298123aa835aeaec2695"
+    },
+    "pages/prefectures.py": {
+      "checksum": "53a8834a3919071616091aa999ece245"
+    },
+    "pages/release_notes.py": {
+      "checksum": "b139f3b84f1b9d13bc75d6ebb961f694"
+    },
+    "prefectures.geojson": {
+      "checksum": "e1e2158520baea37907184d34377a2f0"
+    },
+    "utils/__init__.py": {
+      "checksum": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    "utils/components.py": {
+      "checksum": "4d4384eb8f0d5bf175b80e6f67332bed"
+    },
+    "utils/constants.py": {
+      "checksum": "af87ecad860521c56fe4cfed1137e1d8"
+    },
+    "utils/content.py": {
+      "checksum": "1e865c328529afd83148b181a803fa92"
+    },
+    "utils/coverage.py": {
+      "checksum": "5413bef524b2773429414bed348c86e0"
+    },
+    "utils/data_access.py": {
+      "checksum": "a6d509023490423fead5eb8af94aa6a3"
+    },
+    "utils/documents.py": {
+      "checksum": "c300a9e684c9173d5cd86e451258fd81"
+    },
+    "utils/excel_export.py": {
+      "checksum": "14986adc51905469acd11eae4778016f"
+    },
+    "utils/i18n.py": {
+      "checksum": "d9d7e25748f23cb8c72869e6949096ea"
+    },
+    "utils/map_figure.py": {
+      "checksum": "fde0d3706a322e996204e053ab13f45d"
+    },
+    "utils/routes.py": {
+      "checksum": "66ac09047164a9941458d1aa6d3615c7"
+    },
+    "utils/sorting.py": {
+      "checksum": "ee1a6e3577468e633f6a7d60557e1ff7"
+    }
+  }
+}

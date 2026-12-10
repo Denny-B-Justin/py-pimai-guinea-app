@@ -1,0 +1,488 @@
+{
+ "registerFields": [
+  {
+   "name": "code",
+   "type": "key",
+   "source": "derived",
+   "description": {
+    "en": "Provisional gazetteer code: admin region, prefecture and sequence number. Stable key used in URLs and joins until the MATD codes are de-duplicated.",
+    "fr": "Code provisoire du répertoire : région administrative, préfecture et numéro d'ordre. Clé stable utilisée dans les URL et les jointures tant que les codes MATD ne sont pas dédoublonnés."
+   },
+   "detail": {
+    "en": "Assigned during the gazetteer build (October 2026) from the PIU folder structure.",
+    "fr": "Attribué lors de la constitution du répertoire (octobre 2026) à partir de l'arborescence des dossiers de l'UGP."
+   },
+   "example": "GN-BOK-BOF-07"
+  },
+  {
+   "name": "name",
+   "type": "text",
+   "source": "piu",
+   "description": {
+    "en": "Canonical commune name used in the application.",
+    "fr": "Nom canonique de la commune utilisé dans l'application."
+   },
+   "detail": {
+    "en": "Assessment folder name in \"Consolidation of 9 Tools Datasets / November 2025 2\", corrected from the report title where it differed; for the 27 communes without a folder, the most frequent spelling in the FNDL / PAI 2024 lists.",
+    "fr": "Nom du dossier de diagnostic dans « Consolidation of 9 Tools Datasets / November 2025 2 », corrigé d'après le titre du rapport en cas d'écart ; pour les 27 communes sans dossier, l'orthographe la plus fréquente des listes FNDL / PAI 2024."
+   },
+   "example": "Tamita"
+  },
+  {
+   "name": "type",
+   "type": "cucr",
+   "source": "piu",
+   "description": {
+    "en": "Urban commune (CU) or rural commune (CR).",
+    "fr": "Commune urbaine (CU) ou commune rurale (CR)."
+   },
+   "detail": {
+    "en": "CU prefixes in the assessment file names and in the FNDL and PAI 2024 lists; a commune named after its prefecture is treated as CU.",
+    "fr": "Préfixes CU dans les noms des fichiers de diagnostic et dans les listes FNDL et PAI 2024 ; une commune portant le nom de sa préfecture est traitée comme CU."
+   },
+   "example": "CR"
+  },
+  {
+   "name": "natural_region",
+   "type": "text",
+   "source": "piu",
+   "description": {
+    "en": "Natural region (Basse-Guinée, Moyenne-Guinée, Haute-Guinée, Guinée Forestière).",
+    "fr": "Région naturelle (Basse-Guinée, Moyenne-Guinée, Haute-Guinée, Guinée Forestière)."
+   },
+   "detail": {
+    "en": "First level of the PIU folder structure.",
+    "fr": "Premier niveau de l'arborescence des dossiers de l'UGP."
+   },
+   "example": "Basse-Guinée"
+  },
+  {
+   "name": "admin_region",
+   "type": "text",
+   "source": "piu",
+   "description": {
+    "en": "Administrative region (8 in Guinea, 7 in the project).",
+    "fr": "Région administrative (8 en Guinée, 7 dans le projet)."
+   },
+   "detail": {
+    "en": "Second level of the PIU folder structure; matches the HDX admin 1 names.",
+    "fr": "Deuxième niveau de l'arborescence ; correspond aux noms admin 1 de HDX."
+   },
+   "example": "Boké"
+  },
+  {
+   "name": "prefecture",
+   "type": "text",
+   "source": "piu",
+   "description": {
+    "en": "Prefecture (33 in the project).",
+    "fr": "Préfecture (33 dans le projet)."
+   },
+   "detail": {
+    "en": "Third level of the PIU folder structure; Kintinian and Banié corrected to the prefecture named in their own report.",
+    "fr": "Troisième niveau de l'arborescence ; Kintinian et Banié rattachées à la préfecture indiquée dans leur propre rapport."
+   },
+   "example": "Boffa"
+  },
+  {
+   "name": "prefecture_pcode",
+   "type": "text",
+   "source": "ocha",
+   "description": {
+    "en": "Prefecture P-code (admin 2).",
+    "fr": "P-code de la préfecture (admin 2)."
+   },
+   "detail": {
+    "en": "HDX COD-AB adm2_pcode, matched on the prefecture name.",
+    "fr": "adm2_pcode de HDX COD-AB, apparié sur le nom de la préfecture."
+   },
+   "example": "GN001001"
+  },
+  {
+   "name": "adm3_pcode",
+   "type": "text",
+   "source": "ocha",
+   "description": {
+    "en": "Sub-prefecture polygon P-code (admin 3). Empty for the 28 communes created after the 2016 delimitation.",
+    "fr": "P-code du polygone de sous-préfecture (admin 3). Vide pour les 28 communes créées après le découpage de 2016."
+   },
+   "detail": {
+    "en": "HDX COD-AB adm3_pcode, matched on name within prefecture (304 identical, 28 spelling variants, 3 by hand).",
+    "fr": "adm3_pcode de HDX COD-AB, apparié sur le nom au sein de la préfecture (304 identiques, 28 variantes d'orthographe, 3 à la main)."
+   },
+   "example": "GN00100107"
+  },
+  {
+   "name": "adm3_name",
+   "type": "text",
+   "source": "ocha",
+   "description": {
+    "en": "Sub-prefecture name as spelled in the HDX layer.",
+    "fr": "Nom de la sous-préfecture tel qu'orthographié dans la couche HDX."
+   },
+   "detail": {
+    "en": "HDX COD-AB adm3_name.",
+    "fr": "adm3_name de HDX COD-AB."
+   },
+   "example": "Tamita"
+  },
+  {
+   "name": "hdx_match",
+   "type": "text",
+   "source": "derived",
+   "description": {
+    "en": "How the HDX polygon was matched: exact, fuzzy, manual.",
+    "fr": "Mode d'appariement du polygone HDX : exact, approché (fuzzy), manuel."
+   },
+   "detail": {
+    "en": "Gazetteer build.",
+    "fr": "Constitution du répertoire."
+   },
+   "example": "exact"
+  },
+  {
+   "name": "has_folder",
+   "type": "boolean",
+   "source": "piu",
+   "description": {
+    "en": "An assessment folder exists for the commune in the PIU master set.",
+    "fr": "Un dossier de diagnostic existe pour la commune dans le jeu de référence de l'UGP."
+   },
+   "detail": {
+    "en": "Presence of the commune folder in \"November 2025 2\".",
+    "fr": "Présence du dossier de la commune dans « November 2025 2 »."
+   },
+   "example": "true"
+  },
+  {
+   "name": "folder_path",
+   "type": "text",
+   "source": "piu",
+   "description": {
+    "en": "Relative path of that folder in the data room.",
+    "fr": "Chemin relatif de ce dossier dans la base documentaire."
+   },
+   "detail": {
+    "en": "PIU folder structure.",
+    "fr": "Arborescence des dossiers de l'UGP."
+   },
+   "example": "Consolidation of 9 Tools Datasets/November 2025 2/Basse-Guinée (84 CL)/Boké (37)/Boffa (08)/Tamita"
+  },
+  {
+   "name": "has_report",
+   "type": "boolean",
+   "source": "piu",
+   "description": {
+    "en": "At least one nine-tool participatory climate report (PDF, Word, ODT) is present.",
+    "fr": "Au moins un rapport de diagnostic participatif climatique en neuf outils (PDF, Word, ODT) est présent."
+   },
+   "detail": {
+    "en": "Classification of the files in the folder (climate report, full DSEL/PDL, attendance list).",
+    "fr": "Classement des fichiers du dossier (rapport climatique, DSEL/PDL complet, liste de présence)."
+   },
+   "example": "true"
+  },
+  {
+   "name": "has_pdl",
+   "type": "boolean",
+   "source": "piu",
+   "description": {
+    "en": "A full DSEL / local development plan document is present.",
+    "fr": "Un document DSEL / plan de développement local complet est présent."
+   },
+   "detail": {
+    "en": "Same classification; 5 communes have only this document.",
+    "fr": "Même classement ; 5 communes n'ont que ce document."
+   },
+   "example": "false"
+  },
+  {
+   "name": "match_quality",
+   "type": "text",
+   "source": "derived",
+   "description": {
+    "en": "Confidence of the commune record: Exact, Auto (fuzzy), Resolved manually, Folder only, No assessment folder (confirmed).",
+    "fr": "Degré de confiance de la fiche : Exact, Auto (approché), Résolu à la main, Dossier seul, Sans dossier de diagnostic (confirmé)."
+   },
+   "detail": {
+    "en": "Gazetteer build; the 63 ambiguous spellings were decided against the report texts.",
+    "fr": "Constitution du répertoire ; les 63 orthographes ambiguës ont été tranchées à partir des textes des rapports."
+   },
+   "example": "Exact"
+  },
+  {
+   "name": "notes",
+   "type": "text",
+   "source": "derived",
+   "description": {
+    "en": "Free-text caveats: prefecture corrections, duplicate 2025 code, codification under another prefecture, legacy file formats.",
+    "fr": "Remarques en texte libre : corrections de préfecture, code 2025 en double, codification sous une autre préfecture, formats de fichiers anciens."
+   },
+   "detail": {
+    "en": "Gazetteer build.",
+    "fr": "Constitution du répertoire."
+   }
+  },
+  {
+   "name": "code_2025",
+   "type": "text",
+   "source": "piu",
+   "description": {
+    "en": "Official MATD commune code 2025 in the format of the list revised on 1 November 2026: prefecture, sequence number, region (for example BFA07-03). Unique in the register; corrected for two communes (see code_2025_corrected).",
+    "fr": "Code officiel MATD de la commune 2025 au format de la liste révisée le 1er novembre 2026 : préfecture, numéro d'ordre, région (par exemple BFA07-03). Unique dans le registre ; corrigé pour deux communes (voir code_2025_corrected)."
+   },
+   "detail": {
+    "en": "Revised MATD codification (\"Codification 375 communes, 8 régions, 34 préfectures, GN2025, Revisé\") supplied by the PIU on 1 November 2026 and applied on 15 November 2026; the 363 register communes pair one to one (Manéah under Conakry).",
+    "fr": "Codification MATD révisée (« Codification 375 communes, 8 régions, 34 préfectures, GN2025, Revisé ») transmise par l'UGP le 1er novembre 2026 et appliquée le 15 novembre 2026 ; les 363 communes du registre correspondent une à une (Manéah sous Conakry)."
+   },
+   "example": "BFA07-03"
+  },
+  {
+   "name": "name_2025",
+   "type": "text",
+   "source": "piu",
+   "description": {
+    "en": "Commune name as spelled in the revised MATD codification (urban communes keep the CU prefix).",
+    "fr": "Nom de la commune tel qu'orthographié dans la codification MATD révisée (les communes urbaines gardent le préfixe CU)."
+   },
+   "detail": {
+    "en": "Same file, column \"Nom CL\"; six spellings differ from the first list.",
+    "fr": "Même fichier, colonne « Nom CL » ; six orthographes diffèrent de la première liste."
+   },
+   "example": "Tamita"
+  },
+  {
+   "name": "prefecture_code_2025",
+   "type": "text",
+   "source": "piu",
+   "description": {
+    "en": "MATD prefecture code 2025 (for example BFA-03; CKY-01 for Manéah). Unchanged by the revision.",
+    "fr": "Code MATD de la préfecture 2025 (par exemple BFA-03 ; CKY-01 pour Manéah). Inchangé par la révision."
+   },
+   "detail": {
+    "en": "First three and last two characters of the commune code.",
+    "fr": "Trois premiers et deux derniers caractères du code de la commune."
+   },
+   "example": "BFA-03"
+  },
+  {
+   "name": "region_code_2025",
+   "type": "text",
+   "source": "piu",
+   "description": {
+    "en": "MATD region code 2025 (01 Conakry to 08 N'Zérékoré). Unchanged by the revision.",
+    "fr": "Code MATD de la région 2025 (01 Conakry à 08 N'Zérékoré). Inchangé par la révision."
+   },
+   "detail": {
+    "en": "Last two characters of the commune code.",
+    "fr": "Deux derniers caractères du code de la commune."
+   },
+   "example": "03"
+  },
+  {
+   "name": "code_2025_duplicate",
+   "type": "boolean",
+   "source": "derived",
+   "description": {
+    "en": "True when the 2025 code is shared with another commune of the register. None since the revision: the two duplicates of the first list are resolved and the two of the revised list are corrected.",
+    "fr": "Vrai lorsque le code 2025 est partagé avec une autre commune du registre. Aucun depuis la révision : les deux doublons de la première liste sont résolus et les deux de la liste révisée sont corrigés."
+   },
+   "detail": {
+    "en": "Computed from the codes applied to the register.",
+    "fr": "Calculé à partir des codes appliqués au registre."
+   },
+   "example": "false"
+  },
+  {
+   "name": "code_2025_prev",
+   "type": "text",
+   "source": "piu",
+   "description": {
+    "en": "Code of the first MATD list (26 October 2026; format prefecture, region, sequence number, for example BFA-0307), superseded by code_2025. Kept as a crosswalk: the sequence numbers were reassigned and differ for 261 communes.",
+    "fr": "Code de la première liste MATD (26 octobre 2026 ; format préfecture, région, numéro d'ordre, par exemple BFA-0307), remplacé par code_2025. Conservé comme table de passage : les numéros d'ordre ont été réattribués et diffèrent pour 261 communes."
+   },
+   "detail": {
+    "en": "First MATD codification supplied by the PIU, matched on 29 October 2026 (FRC-0209 and PTA-0406 were each given to two communes).",
+    "fr": "Première codification MATD transmise par l'UGP, rapprochée le 29 octobre 2026 (FRC-0209 et PTA-0406 étaient chacun attribués à deux communes)."
+   },
+   "example": "BFA-0307"
+  },
+  {
+   "name": "code_2025_corrected",
+   "type": "boolean",
+   "source": "derived",
+   "description": {
+    "en": "True for Allassoyah (FRC02-02) and Fafaya (KBA02-05): the revised list prints FRC01-02 and KBA01-05, the codes of CU Forécariah and CU Koubia. To be confirmed by MATD.",
+    "fr": "Vrai pour Allassoyah (FRC02-02) et Fafaya (KBA02-05) : la liste révisée indique FRC01-02 et KBA01-05, codes des CU de Forécariah et de Koubia. À confirmer par le MATD."
+   },
+   "detail": {
+    "en": "Corrected from the decree transcription attached to the revised list (Allassoyah FRC02, Fafaya KBA02); both numbers are unused in the list.",
+    "fr": "Corrigé d'après la transcription du décret jointe à la liste révisée (Allassoyah FRC02, Fafaya KBA02) ; ces deux numéros sont inutilisés dans la liste."
+   },
+   "example": "false"
+  },
+  {
+   "name": "area_km2",
+   "type": "numeric",
+   "source": "ocha",
+   "description": {
+    "en": "Area of the sub-prefecture polygon in km².",
+    "fr": "Superficie du polygone de sous-préfecture en km²."
+   },
+   "detail": {
+    "en": "HDX COD-AB area_sqkm of the matched polygon; empty without polygon.",
+    "fr": "area_sqkm de HDX COD-AB du polygone apparié ; vide sans polygone."
+   },
+   "example": "341.9"
+  },
+  {
+   "name": "center_lat",
+   "type": "numeric",
+   "source": "ocha",
+   "description": {
+    "en": "Latitude of the polygon centre.",
+    "fr": "Latitude du centre du polygone."
+   },
+   "detail": {
+    "en": "HDX COD-AB center_lat.",
+    "fr": "center_lat de HDX COD-AB."
+   },
+   "example": "10.1816"
+  },
+  {
+   "name": "center_lon",
+   "type": "numeric",
+   "source": "ocha",
+   "description": {
+    "en": "Longitude of the polygon centre.",
+    "fr": "Longitude du centre du polygone."
+   },
+   "detail": {
+    "en": "HDX COD-AB center_lon.",
+    "fr": "center_lon de HDX COD-AB."
+   },
+   "example": "-13.9247"
+  },
+  {
+   "name": "n_fndl",
+   "type": "integer",
+   "source": "piu",
+   "description": {
+    "en": "Number of FNDL microprojects (PAI 2019, 2021, 2023) matched to the commune.",
+    "fr": "Nombre de microprojets FNDL (PAI 2019, 2021, 2023) rattachés à la commune."
+   },
+   "detail": {
+    "en": "ANAFIC list \"Liste générale Infrastructures FNDL PAGL2\" (May 2025): 1,985 rows, 1,983 loaded and matched by name within prefecture.",
+    "fr": "Liste ANAFIC « Liste générale Infrastructures FNDL PAGL2 » (mai 2025) : 1 985 lignes, 1 983 chargées et appariées par le nom au sein de la préfecture."
+   },
+   "example": "6"
+  },
+  {
+   "name": "n_bp2024",
+   "type": "integer",
+   "source": "piu",
+   "description": {
+    "en": "Number of climate-resilient microprojects selected in the 2024 participatory budgeting.",
+    "fr": "Nombre de microprojets climato-résilients retenus au budget participatif 2024."
+   },
+   "detail": {
+    "en": "ANAFIC list \"Microprojets Climato Résilient BP PAI2024 SES VF\", 465 rows.",
+    "fr": "Liste ANAFIC « Microprojets Climato Résilient BP PAI2024 SES VF », 465 lignes."
+   },
+   "example": "1"
+  }
+ ],
+ "viewFields": [
+  {
+   "name": "assessment_available",
+   "type": "boolean",
+   "source": "derived",
+   "description": {
+    "en": "A participatory field assessment document exists (has_report or has_pdl).",
+    "fr": "Un document de diagnostic participatif de terrain existe (has_report ou has_pdl)."
+   },
+   "detail": {
+    "en": "Computed in the coverage view.",
+    "fr": "Calculé dans la vue de couverture."
+   }
+  },
+  {
+   "name": "investment_available",
+   "type": "boolean",
+   "source": "derived",
+   "description": {
+    "en": "At least one FNDL or PAI 2024 microproject is listed for the commune.",
+    "fr": "Au moins un microprojet FNDL ou PAI 2024 est listé pour la commune."
+   },
+   "detail": {
+    "en": "Computed from the investments table.",
+    "fr": "Calculé à partir de la table des investissements."
+   }
+  },
+  {
+   "name": "provider",
+   "type": "text",
+   "source": "piu",
+   "description": {
+    "en": "NGO or consultant that produced the counted report (RENASCEDD-CECODE, GAAPE, GT2050, OCPH…).",
+    "fr": "ONG ou consultant ayant produit le rapport retenu (RENASCEDD-CECODE, GAAPE, GT2050, OCPH…)."
+   },
+   "detail": {
+    "en": "Detected in the report text.",
+    "fr": "Détecté dans le texte du rapport."
+   }
+  },
+  {
+   "name": "n_tools",
+   "type": "integer",
+   "source": "piu",
+   "description": {
+    "en": "Number of the nine standard tools detected in the counted report (0 to 9).",
+    "fr": "Nombre d'outils standard (sur neuf) détectés dans le rapport retenu (0 à 9)."
+   },
+   "detail": {
+    "en": "Heading search in the extracted text of the PIU report.",
+    "fr": "Recherche des titres dans le texte extrait du rapport de l'UGP."
+   }
+  },
+  {
+   "name": "words, pages, format",
+   "type": "mixed",
+   "source": "piu",
+   "description": {
+    "en": "Size and format of the counted report.",
+    "fr": "Taille et format du rapport retenu."
+   },
+   "detail": {
+    "en": "Text extraction; page counts from the PDF, the Word metadata or a LibreOffice render.",
+    "fr": "Extraction du texte ; nombre de pages d'après le PDF, les métadonnées Word ou un rendu LibreOffice."
+   }
+  },
+  {
+   "name": "n_fndl_2019, n_fndl_2021, n_fndl_2023",
+   "type": "integer",
+   "source": "piu",
+   "description": {
+    "en": "FNDL microprojects by PAI year.",
+    "fr": "Microprojets FNDL par année de PAI."
+   },
+   "detail": {
+    "en": "FNDL list, column \"Année PAI\".",
+    "fr": "Liste FNDL, colonne « Année PAI »."
+   }
+  },
+  {
+   "name": "prefecture_population_2024",
+   "type": "integer",
+   "source": "codps",
+   "description": {
+    "en": "Projected population 2024 of the prefecture (no commune-level series exists).",
+    "fr": "Population projetée 2024 de la préfecture (aucune série communale n'existe)."
+   },
+   "detail": {
+    "en": "HDX COD-PS Guinea 2024, joined on prefecture_pcode.",
+    "fr": "HDX COD-PS Guinée 2024, jointure sur prefecture_pcode."
+   }
+  }
+ ]
+}

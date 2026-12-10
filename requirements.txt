@@ -1,0 +1,8 @@
+# Python 3.11.9 (Posit Connect). Exact versions tested together.
+dash==3.2.0
+plotly==6.3.0
+Flask==3.1.3
+openpyxl==3.1.5
+python-dotenv==1.2.4
+databricks-sql-connector==4.11.0
+databricks-sdk==0.175.0

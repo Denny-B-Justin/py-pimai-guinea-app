@@ -1,0 +1,256 @@
+[
+ {
+  "version": "2.0.0",
+  "date": "2026-12-10",
+  "type": "release",
+  "title": {
+   "en": "Python Dash on Posit Connect, data in Databricks Unity Catalog",
+   "fr": "Python Dash sur Posit Connect, données dans Databricks Unity Catalog"
+  },
+  "items": {
+   "en": [
+    "The application is rebuilt in Python Dash for Posit Connect. Pages are addressed with a page parameter (for example ?page=communes&lang=fr); every page, map indicator, filter and download of version 1.9.0 is kept.",
+    "Tables are read from Databricks Unity Catalog (schema prd_mega.sgpbpi163) through a service principal; the bundled JSON export remains the fallback when no connection is configured.",
+    "Assessment documents are stored in a Unity Catalog volume and streamed by the application with the Databricks credentials only; no public storage link is exposed.",
+    "Supabase is no longer used."
+   ],
+   "fr": [
+    "L'application est reconstruite en Python Dash pour Posit Connect. Les pages sont adressées par un paramètre page (par exemple ?page=communes&lang=fr) ; toutes les pages, indicateurs de carte, filtres et téléchargements de la version 1.9.0 sont conservés.",
+    "Les tables sont lues dans Databricks Unity Catalog (schéma prd_mega.sgpbpi163) au moyen d'un principal de service ; l'export JSON intégré reste la solution de repli lorsqu'aucune connexion n'est configurée.",
+    "Les documents de diagnostic sont stockés dans un volume Unity Catalog et transmis par l'application avec les seuls identifiants Databricks ; aucun lien de stockage public n'est exposé.",
+    "Supabase n'est plus utilisé."
+   ]
+  }
+ },
+ {
+  "version": "1.9.0",
+  "date": "2026-11-15",
+  "type": "feature",
+  "title": {
+   "en": "Evidence measures, dated events and second-round questions",
+   "fr": "Mesures de preuve, événements datés et questions de second tour"
+  },
+  "items": {
+   "en": [
+    "Each commune page now shows how well its participatory report documents its evidence: a documentation index from 0 to 100 with six components, the hazard events its timeline dates, and what is missing (dates, quantities, counts of participants).",
+    "2,351 dated hazard events from the timelines of 318 communes are stored as data, one per commune, year and hazard.",
+    "Every commune with a report receives up to five plain second-round questions in French, generated from the gaps in its own report and explained by the gap that triggers each.",
+    "The commune list and the Excel export carry the documentation index; the map gains two indicators (documentation index, dated hazard events); the Assessments page summarises the corpus by hazard and by report template.",
+    "Three database tables, a JSON endpoint and an Excel download are documented on the Data & method page. The measures read text only: reports held mostly as photographs are understated, and the index describes the written record, not the community process."
+   ],
+   "fr": [
+    "Chaque page de commune indique désormais dans quelle mesure son rapport participatif documente ses éléments de preuve : un indice de documentation de 0 à 100 avec six composantes, les événements d'aléa datés dans son tableau chronologique, et ce qui manque (dates, quantités, décompte des participants).",
+    "2 351 événements d'aléa datés, issus des tableaux chronologiques de 318 communes, sont enregistrés comme données, à raison d'un par commune, année et aléa.",
+    "Chaque commune disposant d'un rapport reçoit jusqu'à cinq questions simples de second tour, générées à partir des lacunes de son propre rapport et expliquées par la lacune qui les déclenche.",
+    "La liste des communes et l'export Excel portent l'indice de documentation ; la carte gagne deux indicateurs (indice de documentation, événements d'aléa datés) ; la page Diagnostics résume le corpus par aléa et par modèle de rapport.",
+    "Trois tables de la base, un point d'accès JSON et un téléchargement Excel sont décrits sur la page Données et méthode. Les mesures ne lisent que le texte : les rapports composés surtout de photographies sont sous-estimés, et l'indice décrit la trace écrite, non le processus communautaire."
+   ]
+  }
+ },
+ {
+  "version": "1.8.1",
+  "date": "2026-11-15",
+  "type": "improvement",
+  "title": {
+   "en": "Corrected dating of the code lists",
+   "fr": "Datation corrigée des listes de codes"
+  },
+  "items": {
+   "en": [
+    "Version 1.8.0 described the two MATD code lists as dating from October and November 2025. The files were issued on 26 October 2026 and 1 November 2026; labels, notes, the Excel export, the data dictionary and the database were corrected. No code value changed."
+   ],
+   "fr": [
+    "La version 1.8.0 datait les deux listes de codes MATD d'octobre et de novembre 2025. Les fichiers ont été émis le 26 octobre 2026 et le 1er novembre 2026 ; les libellés, les notes, l'export Excel, le dictionnaire des données et la base ont été corrigés. Aucune valeur de code n'a changé."
+   ]
+  }
+ },
+ {
+  "version": "1.8.0",
+  "date": "2026-11-15",
+  "type": "improvement",
+  "title": {
+   "en": "Revised 2025 commune codes",
+   "fr": "Codes 2025 révisés des communes"
+  },
+  "items": {
+   "en": [
+    "Commune codes now follow the MATD list revised on 1 November 2026. The format changes from prefecture-region-sequence (BFA-0307) to prefecture-sequence-region (BFA07-03) and the sequence numbers were reassigned to follow the decree, so 261 of the 363 communes carry a different number. Prefecture and region codes are unchanged.",
+    "The code of the first list is kept as the previous code: shown on each commune page, searchable in the commune list and included in the Excel export, the JSON API and the database.",
+    "The two duplicated codes of the first list are resolved. The revised list repeats FRC01-02 and KBA01-05; Allassoyah and Fafaya are shown with the decree's codes FRC02-02 and KBA02-05 and flagged as corrected until MATD confirms. Six official spellings change (for example Koliah, Madina Salambandé, Kignéko).",
+    "The data dictionary on the Data & method page documents the two new fields (previous code, corrected flag)."
+   ],
+   "fr": [
+    "Les codes des communes suivent désormais la liste MATD révisée le 1er novembre 2026. Le format passe de préfecture-région-numéro (BFA-0307) à préfecture-numéro-région (BFA07-03) et les numéros d'ordre ont été réattribués selon le décret : 261 des 363 communes portent un numéro différent. Les codes des préfectures et des régions sont inchangés.",
+    "Le code de la première liste est conservé comme ancien code : affiché sur chaque page de commune, interrogeable dans la liste des communes et inclus dans l'export Excel, l'API JSON et la base de données.",
+    "Les deux codes en double de la première liste sont résolus. La liste révisée répète FRC01-02 et KBA01-05 ; Allassoyah et Fafaya sont affichées avec les codes du décret FRC02-02 et KBA02-05 et signalées comme corrigées jusqu'à confirmation du MATD. Six orthographes officielles changent (par exemple Koliah, Madina Salambandé, Kignéko).",
+    "Le dictionnaire des données de la page Données et méthode documente les deux nouveaux champs (ancien code, indicateur de correction)."
+   ]
+  }
+ },
+ {
+  "version": "1.7.0",
+  "date": "2026-11-01",
+  "type": "feature",
+  "title": {
+   "en": "Data dictionary of the commune register",
+   "fr": "Dictionnaire des données du registre des communes"
+  },
+  "items": {
+   "en": [
+    "The Data & method page now documents the 26 fields of the commune register with type, definition, method, source and an example value: 6 fields from the OCHA COD-AB master layer, 15 added from the Project Implementation Unit (PIU) data (assessment folders, FNDL and PAI 2024 lists, MATD codification 2025) and 5 derived during the gazetteer build, plus the fields computed in the coverage view and the API.",
+    "The same dictionary can be downloaded as an Excel workbook from the page and from the Downloads list."
+   ],
+   "fr": [
+    "La page Données et méthode documente désormais les 26 champs du registre des communes avec type, définition, méthode, source et une valeur d'exemple : 6 champs issus du référentiel OCHA COD-AB, 15 ajoutés à partir des données de l'Unité de gestion du projet (UGP) (dossiers de diagnostic, listes FNDL et PAI 2024, codification MATD 2025) et 5 dérivés lors de la constitution du répertoire, ainsi que les champs calculés dans la vue de couverture et l'API.",
+    "Le même dictionnaire est téléchargeable en classeur Excel depuis la page et depuis la liste des téléchargements."
+   ]
+  }
+ },
+ {
+  "version": "1.6.0",
+  "date": "2026-10-29",
+  "type": "feature",
+  "title": {
+   "en": "Official 2025 commune codes",
+   "fr": "Codes officiels des communes 2025"
+  },
+  "items": {
+   "en": [
+    "The MATD codification of 2025 (8 region codes, 34 prefecture codes, 375 commune codes such as BFA-0307) is now attached to every commune and prefecture: shown on commune and prefecture pages, as the first column of the commune list, in the Excel export, the JSON API and the database.",
+    "Matched against the gazetteer: all 362 communes outside Conakry map one-to-one; Manéah is codified under Conakry (CKY-0112) and is kept under Coyah here. The provisional internal code remains the primary key because two MATD codes are duplicated (FRC-0209 Moribayah / Moussayah, PTA-0406 Ley Miro / Maci); those are flagged.",
+    "Conakry has 13 communes in the 2025 list; no open boundary layer exists for them yet."
+   ],
+   "fr": [
+    "La codification MATD 2025 (8 codes de région, 34 codes de préfecture, 375 codes de commune tels que BFA-0307) est désormais rattachée à chaque commune et préfecture : affichée sur les pages des communes et des préfectures, en première colonne de la liste des communes, dans l'export Excel, l'API JSON et la base de données.",
+    "Rapprochée du répertoire : les 362 communes hors Conakry correspondent une à une ; Manéah est codifiée sous Conakry (CKY-0112) et reste rattachée à Coyah ici. Le code interne provisoire reste la clé primaire car deux codes MATD sont en double (FRC-0209 Moribayah / Moussayah, PTA-0406 Ley Miro / Maci) ; ils sont signalés.",
+    "Conakry compte 13 communes dans la liste 2025 ; aucune couche de limites ouverte n'existe encore pour elles."
+   ]
+  }
+ },
+ {
+  "version": "1.5.0",
+  "date": "2026-10-24",
+  "type": "improvement",
+  "title": {
+   "en": "Release notes",
+   "fr": "Notes de version"
+  },
+  "items": {
+   "en": [
+    "Added this Release notes page so partners can follow how the application evolves; the current version is shown in the footer.",
+    "The commune file table no longer wraps long file names character by character."
+   ],
+   "fr": [
+    "Ajout de cette page de notes de version pour suivre l'évolution de l'application ; la version courante figure en pied de page.",
+    "Le tableau des fichiers d'une commune ne coupe plus les noms de fichiers longs caractère par caractère."
+   ]
+  }
+ },
+ {
+  "version": "1.4.0",
+  "date": "2026-10-24",
+  "type": "feature",
+  "title": {
+   "en": "View and download the assessment documents",
+   "fr": "Consulter et télécharger les documents de diagnostic"
+  },
+  "items": {
+   "en": [
+    "Every participatory assessment file is now online: 376 originals and 374 PDF copies served from the project's Supabase Storage bucket (about 2 GB).",
+    "Commune pages and the Assessments list gain View (PDF in the browser) and Download (original file with its format and size) actions.",
+    "Word, ODT and DOC reports were rendered to PDF with LibreOffice so they open directly in the browser; three large DSEL/PDL documents are download-only and one 75 MB original is served as its PDF copy.",
+    "An incremental upload script with retries writes the storage keys back to the database and to the bundled data."
+   ],
+   "fr": [
+    "Tous les fichiers de diagnostic participatif sont en ligne : 376 originaux et 374 copies PDF servis depuis le stockage Supabase du projet (environ 2 Go).",
+    "Les pages des communes et la liste des diagnostics gagnent les actions Voir (PDF dans le navigateur) et Télécharger (fichier original avec son format et sa taille).",
+    "Les rapports Word, ODT et DOC ont été rendus en PDF avec LibreOffice pour s'ouvrir directement dans le navigateur ; trois gros documents DSEL/PDL sont seulement téléchargeables et un original de 75 Mo est servi sous forme de copie PDF.",
+    "Un script de téléversement incrémental avec reprises inscrit les clés de stockage dans la base et dans les données embarquées."
+   ]
+  }
+ },
+ {
+  "version": "1.3.0",
+  "date": "2026-10-24",
+  "type": "feature",
+  "title": {
+   "en": "Summary flags, filters and Excel export",
+   "fr": "Indicateurs de synthèse, filtres et export Excel"
+  },
+  "items": {
+   "en": [
+    "Two Yes/No summary variables per commune: Field assessment (a participatory assessment document exists) and Investment data (at least one FNDL or PAI 2024 microproject is listed), with matching filters in the commune list, in the JSON API and in the database view.",
+    "Download Excel button on the commune list: exports exactly the rows currently shown, with a Notes sheet giving the definitions and sources; the workbook is built in the browser."
+   ],
+   "fr": [
+    "Deux variables de synthèse Oui/Non par commune : Diagnostic terrain (un document de diagnostic participatif existe) et Données d'investissement (au moins un microprojet FNDL ou PAI 2024 est listé), avec les filtres correspondants dans la liste des communes, dans l'API JSON et dans la vue de la base.",
+    "Bouton Télécharger Excel sur la liste des communes : exporte exactement les lignes affichées, avec une feuille Notes donnant les définitions et les sources ; le classeur est construit dans le navigateur."
+   ]
+  }
+ },
+ {
+  "version": "1.2.0",
+  "date": "2026-10-24",
+  "type": "feature",
+  "title": {
+   "en": "English and French",
+   "fr": "Anglais et français"
+  },
+  "items": {
+   "en": [
+    "The interface is available in English and French under /en and /fr; unprefixed links are redirected to the language the browser prefers.",
+    "A language menu in the header switches language while keeping the current page.",
+    "All interface text, tool names, hazard labels and statuses are translated; numbers follow the locale; page titles and hreflang alternates are set."
+   ],
+   "fr": [
+    "L'interface est disponible en anglais et en français sous /en et /fr ; les liens sans préfixe sont redirigés vers la langue préférée du navigateur.",
+    "Un menu de langue dans l'en-tête change de langue en conservant la page courante.",
+    "Tous les textes de l'interface, noms d'outils, libellés d'aléas et états sont traduits ; les nombres suivent la langue ; titres de page et alternatives hreflang sont renseignés."
+   ]
+  }
+ },
+ {
+  "version": "1.1.0",
+  "date": "2026-10-24",
+  "type": "feature",
+  "title": {
+   "en": "Live Supabase database",
+   "fr": "Base de données Supabase en direct"
+  },
+  "items": {
+   "en": [
+    "The Supabase database (PostgreSQL) is now the source of the site: regions, prefectures, 363 communes, 378 assessment files, 2,144 hazard counts, 2,448 investments, 479 indicators and 1,152 name variants, with public-read policies and two coverage views.",
+    "Pages are prerendered and revalidated hourly, so edits made in the database appear within the hour or on the next deploy.",
+    "The code is versioned on GitHub (kai2ser/pimai-guinea-app) and deploys to Vercel on every push to main."
+   ],
+   "fr": [
+    "La base de données Supabase (PostgreSQL) alimente désormais le site : régions, préfectures, 363 communes, 378 fichiers de diagnostic, 2 144 comptages d'aléas, 2 448 investissements, 479 indicateurs et 1 152 variantes de noms, avec des politiques de lecture publique et deux vues de couverture.",
+    "Les pages sont prégénérées et revalidées chaque heure : les modifications faites dans la base apparaissent dans l'heure ou au prochain déploiement.",
+    "Le code est versionné sur GitHub (kai2ser/pimai-guinea-app) et déployé sur Vercel à chaque push sur main."
+   ]
+  }
+ },
+ {
+  "version": "1.0.0",
+  "date": "2026-10-23",
+  "type": "release",
+  "title": {
+   "en": "Initial launch",
+   "fr": "Lancement initial"
+  },
+  "items": {
+   "en": [
+    "Interactive map of Guinea's 33 project prefectures and 335 commune polygons (OCHA COD-AB), switchable between communes and prefectures and five indicators: assessment status, tools detected, FNDL projects, PAI 2024 projects and population 2024.",
+    "Commune list with search, filters and sorting; commune pages with report files, the nine tools detected, hazards mentioned, FNDL and PAI 2024 investments and prefecture indicators; prefecture pages; an Assessments corpus overview; a Data & method page with downloads and a JSON API.",
+    "Provisional gazetteer of 363 communes matched to the HDX boundaries and to the two investment lists; 28 communes created after 2016 have no polygon yet.",
+    "PIM-PAM styling (pim-pam.net): dark theme, Inter, accent colours and the PIM-PAM logo in the header."
+   ],
+   "fr": [
+    "Carte interactive des 33 préfectures du projet et de 335 polygones communaux (OCHA COD-AB), commutable entre communes et préfectures et cinq indicateurs : état du diagnostic, outils détectés, projets FNDL, projets PAI 2024 et population 2024.",
+    "Liste des communes avec recherche, filtres et tri ; pages des communes avec les fichiers de rapport, les neuf outils détectés, les aléas mentionnés, les investissements FNDL et PAI 2024 et les indicateurs de la préfecture ; pages des préfectures ; vue d'ensemble du corpus des diagnostics ; page Données et méthode avec téléchargements et API JSON.",
+    "Répertoire provisoire de 363 communes rattachées aux limites HDX et aux deux listes d'investissements ; 28 communes créées après 2016 n'ont pas encore de polygone.",
+    "Habillage PIM-PAM (pim-pam.net) : thème sombre, Inter, couleurs d'accent et logo PIM-PAM dans l'en-tête."
+   ]
+  }
+ }
+]
