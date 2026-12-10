@@ -77,7 +77,7 @@ UC_TABLES: dict[str, tuple[str, str | None]] = {
 }
 
 # Unity Catalog volume that holds the folder uploaded from `pimai_guinea_files/`.
-UC_VOLUME = os.getenv("UC_VOLUME", "pimai_guinea_files")
+UC_VOLUME = os.getenv("UC_VOLUME", "pimpam_policy/LDT_Local Development Plans/Guinea/participatory-climate-risk-assesments")
 UC_VOLUME_ROOT = f"/Volumes/{UC_CATALOG}/{UC_SCHEMA}/{UC_VOLUME}"
 # Assessment documents: <UC_DOCUMENTS_ROOT>/<commune code>/<assessment id>/<file name>
 UC_DOCUMENTS_ROOT = f"{UC_VOLUME_ROOT}/assessment_documents"
