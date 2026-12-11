@@ -140,7 +140,7 @@ def footer(locale: str) -> html.Footer:
                         html.Div(t["links"], className="footer-title"),
                         html.Ul(
                             [
-                                html.Li(html.A("pim-pam.net", href=C.PIM_PAM_URL, className="footer-link")),
+                                html.Li(html.A("PIM-PAM", href=C.PIM_PAM_URL, className="footer-link")),
                                 html.Li(dcc.Link(d["nav"]["data"], href=page_href(locale, C.PAGE_DATA), className="footer-link")),
                                 html.Li(html.A(t["download"], href=server_path("/downloads/communes.geojson"), className="footer-link")),
                                 html.Li(dcc.Link(f"{d['nav']['releases']} · v{current_version()}", href=page_href(locale, C.PAGE_RELEASES), className="footer-link")),

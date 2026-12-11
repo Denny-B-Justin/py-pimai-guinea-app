@@ -106,7 +106,7 @@ def databricks_files_configured() -> bool:
 
 
 # --------------------------------------------------------------------------------------------------
-# Design tokens (pim-pam.net)
+# Design tokens
 # --------------------------------------------------------------------------------------------------
 COLOR_BG = "#0a0e1a"
 COLOR_SURFACE = "#121829"
@@ -143,6 +143,6 @@ PAGE_RELEASES = "release-notes"
 PAGES = [PAGE_HOME, PAGE_COMMUNES, PAGE_COMMUNE, PAGE_PREFECTURES, PAGE_PREFECTURE, PAGE_ASSESSMENTS, PAGE_CLIMATE, PAGE_DATA, PAGE_RELEASES]
 
 LOGO_FILE = "PIM-PAM-Logo.png"
-PIM_PAM_URL = "https://www.pim-pam.net/"
+PIM_PAM_URL = "https://datanalytics.worldbank.org/pim-pam/"
 HDX_COD_AB_URL = "https://data.humdata.org/dataset/cod-ab-gin"
 HDX_COD_PS_URL = "https://data.humdata.org/dataset/cod-ps-gin"

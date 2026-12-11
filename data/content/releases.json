@@ -264,13 +264,13 @@
     "Interactive map of Guinea's 33 project prefectures and 335 commune polygons (OCHA COD-AB), switchable between communes and prefectures and five indicators: assessment status, tools detected, FNDL projects, PAI 2024 projects and population 2024.",
     "Commune list with search, filters and sorting; commune pages with report files, the nine tools detected, hazards mentioned, FNDL and PAI 2024 investments and prefecture indicators; prefecture pages; an Assessments corpus overview; a Data & method page with downloads and a JSON API.",
     "Provisional gazetteer of 363 communes matched to the HDX boundaries and to the two investment lists; 28 communes created after 2016 have no polygon yet.",
-    "PIM-PAM styling (pim-pam.net): dark theme, Inter, accent colours and the PIM-PAM logo in the header."
+    "PIM-PAM styling: dark theme, Inter, accent colours and the PIM-PAM logo in the header."
    ],
    "fr": [
     "Carte interactive des 33 préfectures du projet et de 335 polygones communaux (OCHA COD-AB), commutable entre communes et préfectures et cinq indicateurs : état du diagnostic, outils détectés, projets FNDL, projets PAI 2024 et population 2024.",
     "Liste des communes avec recherche, filtres et tri ; pages des communes avec les fichiers de rapport, les neuf outils détectés, les aléas mentionnés, les investissements FNDL et PAI 2024 et les indicateurs de la préfecture ; pages des préfectures ; vue d'ensemble du corpus des diagnostics ; page Données et méthode avec téléchargements et API JSON.",
     "Répertoire provisoire de 363 communes rattachées aux limites HDX et aux deux listes d'investissements ; 28 communes créées après 2016 n'ont pas encore de polygone.",
-    "Habillage PIM-PAM (pim-pam.net) : thème sombre, Inter, couleurs d'accent et logo PIM-PAM dans l'en-tête."
+    "Habillage PIM-PAM: thème sombre, Inter, couleurs d'accent et logo PIM-PAM dans l'en-tête."
    ]
   }
  }

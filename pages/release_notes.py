@@ -51,7 +51,7 @@ def layout(locale: str, params: dict):
         [
             html.Div(t["title"], className="eyebrow-strong"),
             html.H1(t["heading"], className="detail-title mt-1"),
-            html.P([t["intro"], " ", html.A("pim-pam.net", href=C.PIM_PAM_URL, className="link-accent"), "."], className="muted mt-2"),
+            html.P([t["intro"], " ", html.A("PIM-PAM", href=C.PIM_PAM_URL, className="link-accent"), "."], className="muted mt-2"),
             html.Ol(items, className="release-list"),
         ],
         className="container-3xl release-page",
