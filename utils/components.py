@@ -74,7 +74,7 @@ def language_switcher(locale: str, query: dict) -> html.Details:
 def header(locale: str, query: dict) -> html.Header:
     d = get_dictionary(locale)
     nav = [
-        (C.PAGE_HOME, d["nav"]["map"]),
+        (C.PAGE_HOME, d["nav"]["home"]),
         (C.PAGE_COMMUNES, d["nav"]["communes"]),
         (C.PAGE_PREFECTURES, d["nav"]["prefectures"]),
         (C.PAGE_ASSESSMENTS, d["nav"]["assessments"]),

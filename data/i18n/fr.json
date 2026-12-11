@@ -5,7 +5,7 @@
   "description": "Couverture des diagnostics participatifs des risques climatiques, des investissements locaux et des indicateurs de population dans les préfectures et communes de Guinée (pilote PAGL2 IA-climat)."
  },
  "nav": {
-  "map": "Carte",
+  "home": "Accueil",
   "communes": "Communes",
   "prefectures": "Préfectures",
   "assessments": "Diagnostics",
@@ -74,7 +74,7 @@
   "title": "Couverture de la résilience climatique des communes de Guinée",
   "lead": "Où les diagnostics participatifs des risques climatiques ont été livrés, où les investissements climatiques locaux sont programmés, et comment cela se compare à la population, préfecture par préfecture et commune par commune.",
   "browse": "Parcourir les communes",
-  "data": "Données et méthode",
+  "climate": "Risque climatique",
   "tiles": {
    "communes": "Communes",
    "prefectures": "{n} préfectures",

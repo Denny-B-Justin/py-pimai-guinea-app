@@ -5,7 +5,7 @@
   "description": "Coverage of participatory climate risk assessments, local investments and population indicators across the prefectures and communes of Guinea (PAGL2 IA-climat pilot)."
  },
  "nav": {
-  "map": "Map",
+  "home": "Home",
   "communes": "Communes",
   "prefectures": "Prefectures",
   "assessments": "Assessments",
@@ -74,7 +74,7 @@
   "title": "Climate-resilience coverage of Guinea's communes",
   "lead": "Where the participatory climate risk assessments have been delivered, where local climate investments are programmed, and how that compares with population, prefecture by prefecture and commune by commune.",
   "browse": "Browse communes",
-  "data": "Data & method",
+  "climate": "Climate Risk",
   "tiles": {
    "communes": "Communes",
    "prefectures": "{n} prefectures",

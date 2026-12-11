@@ -40,7 +40,7 @@ def layout(locale: str, params: dict):
                             html.Div(
                                 [
                                     dcc.Link(t["browse"], href=page_href(locale, C.PAGE_COMMUNES), className="btn btn-primary"),
-                                    dcc.Link(t["data"], href=page_href(locale, C.PAGE_DATA), className="btn btn-ghost"),
+                                    dcc.Link(t["climate"], href=page_href(locale, C.PAGE_CLIMATE), className="btn btn-ghost"),
                                 ],
                                 className="hero-actions",
                             ),
