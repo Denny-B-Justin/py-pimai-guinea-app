@@ -18,6 +18,7 @@ Python **3.11.9**.
 | `/?page=prefectures` | Prefecture coverage table | `/[locale]/prefectures` |
 | `/?page=prefecture&pcode=GN001001` | One prefecture | `/[locale]/prefectures/[pcode]` |
 | `/?page=assessments` | Assessment corpus and evidence summary | `/[locale]/assessments` |
+| `/?page=climate` (+ `tab`, `code`) | Climate Risk: LDT climate tables per commune (maps, charts, CSV) | new in 2.1.0 |
 | `/?page=data` | Data & method, data dictionary, downloads | `/[locale]/data` |
 | `/?page=release-notes` | Release notes | `/[locale]/release-notes` |
 
@@ -151,6 +152,22 @@ the Delta tables above, with these type changes: `integer/bigint → BIGINT`, `n
 **volume**. The bundled `src/data/*.json` files are flat row exports of those tables, not documents with nesting.
 One column holds a list: `assessment_evidence.hazards_undated` (`drought;heat;…`); it stays a `STRING` because the
 app splits it, or can be exposed as `split(hazards_undated, ';')` (`ARRAY<STRING>`) in a view if needed.
+
+## Climate Risk tab
+
+The tab reads the climate tables of the Local Development Tool, `prd_mega.sgpbpi163.ldt_clim_<key>_guinea` (one row per
+commune keyed by `NAM_1` + `NAM_2`, one column per year, scenario or period), and links them to the register through
+`ldt_boundaries_admin2_guinea_lookup.commune_code` = `communes.code_2025`. The values are display only: never combined
+into a score or fed into an LDT indicator.
+
+* `data/content/climate_catalog.json`: every parameter (names, units, colour scale, captions, caveats, EN/FR) and the
+  cards of each sub-tab. A new card or layer is a catalog entry; no code change is needed.
+* `utils/climate.py`: loading (Unity Catalog or the bundled copy, re-read hourly), join, ranks, shared colour classes.
+* `utils/climate_figures.py`: maps (MapLibre choropleth, simplified commune polygons) and charts. `pages/climate.py`: page.
+* Tables that do not exist yet are shown as pending and appear automatically; all-null tables as "no data for Guinea".
+* `data/local/climate/` is the bundled copy for `DATA_SOURCE=local`; refresh it with
+  `python migration/export_climate_local.py` (needs the Databricks variables). The service principal needs `SELECT` on the
+  `ldt_clim_*_guinea` tables and on `ldt_boundaries_admin2_guinea_lookup`.
 
 ## Boundary GeoJSON
 

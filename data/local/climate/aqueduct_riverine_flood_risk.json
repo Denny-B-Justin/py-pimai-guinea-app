@@ -1,0 +1,1817 @@
+[
+{
+"NAM_1": "Conakry",
+"NAM_2": "Manéah",
+"baseline": 4.0128
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Allassoyah",
+"baseline": 4.0128
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Bady",
+"baseline": 3.0742
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Bangouyah",
+"baseline": 3.224
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Benty",
+"baseline": 4.0128
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Brouwal",
+"baseline": 3.1129
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Coyah",
+"baseline": 4.0128
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Damakania",
+"baseline": 3.1417
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Daramagnaki",
+"baseline": 3.7694
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Dubréka",
+"baseline": 4.0038
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Falessadé",
+"baseline": 3.0742
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Farmoréah",
+"baseline": 4.0128
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Forécariah",
+"baseline": 4.0128
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Friguiagbé",
+"baseline": 3.2519
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Gougoudjè",
+"baseline": 3.1668
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Kaback",
+"baseline": 4.0128
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Kakossa",
+"baseline": 4.0128
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Kaliah",
+"baseline": 4.0128
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Kawessi",
+"baseline": null
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Khorira",
+"baseline": 3.6648
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Kindia",
+"baseline": 3.6865
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Koba",
+"baseline": 3.47
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Kolente",
+"baseline": 4.0045
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Kollet",
+"baseline": 3.0742
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Konsotami",
+"baseline": 3.7736
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Kouriah",
+"baseline": 3.2181
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Linsan",
+"baseline": null
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Madina Oula",
+"baseline": 4.0214
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Maférinyah",
+"baseline": 4.0128
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Mambia",
+"baseline": 3.5558
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Missira",
+"baseline": 3.7933
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Molota",
+"baseline": 4.0128
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Moribayah",
+"baseline": null
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Moussayah",
+"baseline": 4.0128
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Ouassou",
+"baseline": 3.0742
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Samayah",
+"baseline": 3.0742
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Santou",
+"baseline": 3.1887
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Sarékaly",
+"baseline": 3.6471
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Sikhourou",
+"baseline": 4.0128
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Sinta",
+"baseline": 3.3389
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Sogolon",
+"baseline": 3.2192
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Souguéta",
+"baseline": 3.5749
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Tanènè",
+"baseline": 3.518
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Tarihoye",
+"baseline": 3.5974
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Thionthian",
+"baseline": 3.7628
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Tondon",
+"baseline": 3.0742
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Télémilé",
+"baseline": 3.6283
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Wonkifong",
+"baseline": 3.9059
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Baguinet",
+"baseline": 3.4812
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Banguigny",
+"baseline": 3.7628
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Bintimodia",
+"baseline": 3.7628
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Boffa",
+"baseline": 3.7628
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Boké",
+"baseline": 3.7628
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Colia",
+"baseline": 3.7628
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Dabis",
+"baseline": 3.7902
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Douprou",
+"baseline": 3.7628
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Foulamory",
+"baseline": 3.1433
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Fria",
+"baseline": 3.4268
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Gaoual",
+"baseline": 3.1433
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Guinguan",
+"baseline": 2.5147
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Kakony",
+"baseline": 3.1433
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Kamaby",
+"baseline": 3.0841
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Kamsar",
+"baseline": 3.7628
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Kanfarandé",
+"baseline": 3.8807
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Koba",
+"baseline": 3.7316
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Kolaboui",
+"baseline": 3.7628
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Koumbia",
+"baseline": 3.1956
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Koundara",
+"baseline": 2.3308
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Kounsitel",
+"baseline": 2.993
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Lisso",
+"baseline": 3.7628
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Malanta",
+"baseline": 3.1433
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Malapouyah",
+"baseline": 3.7628
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Mankountan",
+"baseline": 3.7628
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Sambailo",
+"baseline": 2.6506
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Sangarédi",
+"baseline": 3.7784
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Sansalé",
+"baseline": 3.8743
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Sareboido",
+"baseline": 3.1259
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Tamita",
+"baseline": 3.7628
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Tanènè",
+"baseline": 3.7666
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Termessè",
+"baseline": 2.0081
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Tormelen",
+"baseline": 3.7082
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Touba",
+"baseline": 3.1433
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Tougnifily",
+"baseline": 3.7628
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Wendou Mbour",
+"baseline": 3.3293
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Younkounkoun",
+"baseline": 2.3382
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Bantignel",
+"baseline": 3.1126
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Bodié",
+"baseline": 3.3386
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Boulliwel",
+"baseline": 2.8886
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Bourouwal Tappé",
+"baseline": 3.1345
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Dalaba",
+"baseline": 3.193
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Ditinn",
+"baseline": 3.3386
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Donghol Touma",
+"baseline": 3.0742
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Dounet",
+"baseline": 2.4596
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Gongoret",
+"baseline": 2.9072
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Gongoré",
+"baseline": 3.0742
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Kaala",
+"baseline": 3.3386
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Kankalabé",
+"baseline": 3.3386
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Kebaly",
+"baseline": 3.3259
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Kegneko",
+"baseline": 3.5109
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Koba",
+"baseline": 3.0742
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Konkouré",
+"baseline": 3.1021
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Kourou",
+"baseline": null
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Ley Miro",
+"baseline": 3.0742
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Maci",
+"baseline": 3.0742
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Mafara",
+"baseline": 3.3386
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Mamou",
+"baseline": 3.8579
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Mitty",
+"baseline": 3.2137
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Mombeya",
+"baseline": 3.3386
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Niagara",
+"baseline": 2.5649
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Ninguélandé",
+"baseline": 3.0742
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Oure Kaba",
+"baseline": 4.0585
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Pita",
+"baseline": 3.0742
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Poredaka",
+"baseline": 2.6457
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Sangaréah",
+"baseline": 3.0742
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Saramoussaya",
+"baseline": 2.4691
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Sintaly",
+"baseline": 3.0742
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Soyah",
+"baseline": 3.9011
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Timbi Touny",
+"baseline": 3.0742
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Timbi-madina",
+"baseline": 3.0742
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Timbo",
+"baseline": 2.4596
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Tolo",
+"baseline": 2.7146
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Téguéréya",
+"baseline": 3.0553
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Badougoula",
+"baseline": null
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Balaki",
+"baseline": 2.8938
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Balaya",
+"baseline": 3.1304
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Dalein",
+"baseline": 3.1358
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Daralabé",
+"baseline": 3.0786
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Diari",
+"baseline": 3.0742
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Dionfo",
+"baseline": 3.3386
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Diountoun",
+"baseline": 3.1127
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Donghel Sigon",
+"baseline": 2.1189
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Dougountouny",
+"baseline": 3.1433
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Fafaya",
+"baseline": 1.8429
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Fatako",
+"baseline": 3.3621
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Fello Koundoua",
+"baseline": 3.0801
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Fougou",
+"baseline": 2.7802
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Gadha Woundhou",
+"baseline": 3.3579
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Garambe",
+"baseline": 3.0768
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Gayah",
+"baseline": 3.1433
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Hafia",
+"baseline": 3.0742
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Hidayatou",
+"baseline": 1.853
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Hérico",
+"baseline": 3.1191
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Kaalan",
+"baseline": 3.2983
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Kansagui",
+"baseline": 3.4571
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Koin",
+"baseline": 3.518
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Kolet",
+"baseline": 3.4686
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Kollangui",
+"baseline": 3.379
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Konah",
+"baseline": 2.7775
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Korbé",
+"baseline": 3.1266
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Koubia",
+"baseline": 1.8429
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Kouramangui",
+"baseline": 3.1182
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Kouratongo",
+"baseline": 2.5609
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Labé",
+"baseline": 3.1829
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Lafou",
+"baseline": 3.1433
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Linsan Saran",
+"baseline": 3.1433
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Lébékéré",
+"baseline": 1.9272
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Lélouma",
+"baseline": 3.0953
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Madina Wora",
+"baseline": 3.0526
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Mali",
+"baseline": 2.0973
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Manda Saran",
+"baseline": 3.1433
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Matakaou",
+"baseline": 1.8429
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Missira",
+"baseline": 2.7428
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Noussy",
+"baseline": 3.2636
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Parawol",
+"baseline": 3.0742
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Pilimini",
+"baseline": 2.0149
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Popodara",
+"baseline": 3.0742
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Sagalé",
+"baseline": 3.1192
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Salambande",
+"baseline": 1.8429
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Sannou",
+"baseline": 2.2192
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Tangaly",
+"baseline": 3.45
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Tarambaly",
+"baseline": null
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Thianguel Bori",
+"baseline": 3.1433
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Touba Bagadadji",
+"baseline": 2.3577
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Tougué",
+"baseline": 3.0256
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Tountouroun",
+"baseline": 2.9554
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Téliré",
+"baseline": 1.8429
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Yembering",
+"baseline": 3.0743
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Albadariah",
+"baseline": 2.5055
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Arfamoussayah",
+"baseline": 3.0117
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Ballaya",
+"baseline": null
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Bambaya",
+"baseline": null
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Banama",
+"baseline": 2.7887
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Banian",
+"baseline": 3.6022
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Banko",
+"baseline": 2.8456
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Banora",
+"baseline": 3.1385
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Bantoun",
+"baseline": null
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Bardou",
+"baseline": 3.1122
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Beindou",
+"baseline": 2.6974
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Beindou Kissidougou",
+"baseline": 2.5435
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Bissikirima",
+"baseline": 3.0563
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Dabola",
+"baseline": 3.0563
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Dantilia",
+"baseline": null
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Dialakoro",
+"baseline": 3.0763
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Diatifere",
+"baseline": 3.5007
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Dinguiraye",
+"baseline": 3.0908
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Dogomet",
+"baseline": 2.5106
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Faranah",
+"baseline": 3.9357
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Fermessadou",
+"baseline": 2.6662
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Firawa",
+"baseline": 2.5055
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Gagnakaly",
+"baseline": 3.514
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Gbangbadou",
+"baseline": 2.5055
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Heremakono",
+"baseline": 3.5593
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Kalinko",
+"baseline": 3.4162
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Kankama",
+"baseline": 3.0797
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Kindoye",
+"baseline": 2.9919
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Kissidougou",
+"baseline": 2.5055
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Kobikoro",
+"baseline": 3.9284
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Kondiadou",
+"baseline": 3.9181
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Konindou",
+"baseline": 2.7708
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Lansanayah",
+"baseline": 3.2316
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Manfran",
+"baseline": 2.5055
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Marella",
+"baseline": 4.0076
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Ndema",
+"baseline": 2.8731
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Nialia",
+"baseline": 3.2591
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Passayah",
+"baseline": 2.8293
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Sandenia",
+"baseline": 3.3581
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Sangardo",
+"baseline": 2.5206
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Songoya",
+"baseline": 3.8488
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Sélouma",
+"baseline": 3.0563
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Tindo",
+"baseline": null
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Tiro",
+"baseline": 3.6447
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Yende Millimou",
+"baseline": 3.6043
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Yombiro",
+"baseline": 3.8365
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Babila",
+"baseline": 3.6651
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Balandou",
+"baseline": 3.3903
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Balandougouba",
+"baseline": 3.0089
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Balato",
+"baseline": 4.0077
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Banankoro",
+"baseline": 3.4753
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Banfèlè",
+"baseline": 2.5467
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Bankon",
+"baseline": 2.6117
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Baro",
+"baseline": 2.5494
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Baté Nafadji",
+"baseline": 3.6045
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Boula",
+"baseline": 2.3057
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Cisséla",
+"baseline": 3.0563
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Damaro",
+"baseline": 3.0968
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Dialakoro (M)",
+"baseline": 2.7527
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Didi",
+"baseline": null
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Djimbala",
+"baseline": null
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Djélibakoro",
+"baseline": null
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Doko",
+"baseline": 2.6321
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Douako",
+"baseline": 2.5291
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Doura",
+"baseline": 3.9989
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Fadou Saba",
+"baseline": null
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Faralako",
+"baseline": 3.3425
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Fidako",
+"baseline": null
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Fodécariah Balimana",
+"baseline": null
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Franwalia",
+"baseline": 2.6664
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Gberedou Baranama",
+"baseline": 2.9208
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kankan",
+"baseline": 3.4856
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kansereya",
+"baseline": null
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kantoumanina",
+"baseline": 3.5052
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Karifamoriah",
+"baseline": 3.7135
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kiniero",
+"baseline": 2.8439
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kiniébakoura",
+"baseline": 3.7282
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kiniéran",
+"baseline": 2.6117
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kintinian",
+"baseline": 2.877
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kodiaran",
+"baseline": null
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Komodou",
+"baseline": 3.3753
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Komolakoura",
+"baseline": 3.0563
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kondianakoro",
+"baseline": 3.0628
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Konsankoro",
+"baseline": 3.3339
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Koumana",
+"baseline": 3.9563
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Koumandianbougou",
+"baseline": null
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Koumban",
+"baseline": 2.878
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Koundian",
+"baseline": 2.8987
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kouroukoro",
+"baseline": null
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kouroussa",
+"baseline": 4.0449
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kourémalé",
+"baseline": null
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kérouané",
+"baseline": 3.475
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Linko",
+"baseline": 3.0999
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Maléah",
+"baseline": 2.8081
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Mamouroudou",
+"baseline": 3.004
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Mandiana",
+"baseline": 2.9384
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Missamana",
+"baseline": 3.3377
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Moribayah",
+"baseline": 3.1715
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Morodou",
+"baseline": 3.1528
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Naboun",
+"baseline": 2.5756
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Niagassola",
+"baseline": 2.6663
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Niandankoro",
+"baseline": 3.6515
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Niantanina",
+"baseline": 3.1546
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Norassoba",
+"baseline": 3.4483
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Nounkoukan",
+"baseline": null
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Sabadou Baranama",
+"baseline": 3.1273
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Saladou",
+"baseline": 3.3269
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Sanguiana",
+"baseline": 3.2971
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Sansado",
+"baseline": 3.6776
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Sibiribaro",
+"baseline": 3.6341
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Siguiri",
+"baseline": 2.8025
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Siguirini",
+"baseline": 2.5911
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Soromaya",
+"baseline": 3.0436
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Tinti Oulen",
+"baseline": 3.4187
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Tokounou",
+"baseline": 2.5055
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Tomba Kansa",
+"baseline": null
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Balizia",
+"baseline": 4.0301
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Banié",
+"baseline": 4.0944
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Beyla",
+"baseline": 2.8098
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Bhèta",
+"baseline": 4.0761
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Bignamou",
+"baseline": 4.0292
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Binikala",
+"baseline": 4.0193
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Boffossou",
+"baseline": 4.0193
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Bolodou",
+"baseline": 4.0193
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Boola",
+"baseline": 2.9112
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Bossou",
+"baseline": 3.7289
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Bounouma",
+"baseline": 4.0325
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Bowé",
+"baseline": 4.0944
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Daro",
+"baseline": 4.0961
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Diaraguérala",
+"baseline": 1.984
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Diassodou",
+"baseline": 1.8908
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Diécké",
+"baseline": 4.0292
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Fangamadou",
+"baseline": 4.0193
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Fassankoni",
+"baseline": 4.0944
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Fonodou",
+"baseline": null
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Fouala",
+"baseline": 1.8131
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Foumbadou",
+"baseline": 1.5941
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Gama Béréma",
+"baseline": 2.6872
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Gbackédou",
+"baseline": 1.9684
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Gbessoba",
+"baseline": 2.1915
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Gouécké",
+"baseline": 4.0944
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Guendembou",
+"baseline": 4.0193
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Guéassou",
+"baseline": 1.4416
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Guéckédou",
+"baseline": 4.0193
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Guélo Nfaly",
+"baseline": null
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Karala",
+"baseline": 1.623
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Kassadou",
+"baseline": 4.0193
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Kobéla",
+"baseline": 4.0944
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Kokota",
+"baseline": 1.7456
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Kondembadou",
+"baseline": null
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Koropara",
+"baseline": 3.3659
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Kouankan",
+"baseline": 4.084
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Koulé",
+"baseline": 4.0944
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Koumandou",
+"baseline": 0.8749
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Koundou",
+"baseline": 4.0193
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Koyamah",
+"baseline": 4.0944
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Lainé",
+"baseline": 1.4416
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Lola",
+"baseline": 3.7073
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Macenta",
+"baseline": 4.108
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Moussadou",
+"baseline": 2.8624
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "NZébéla",
+"baseline": 4.0944
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Nionsomoridou",
+"baseline": 3.3365
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Nongoa",
+"baseline": 4.0193
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Nzoo",
+"baseline": 3.5198
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Nzérékoré",
+"baseline": 4.09
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Oremai",
+"baseline": 4.105
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Ouende Kenema",
+"baseline": 4.0193
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Palé",
+"baseline": 4.0944
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Panziazou",
+"baseline": 4.0193
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Péla",
+"baseline": 4.0635
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Samana",
+"baseline": 3.0966
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Samoé",
+"baseline": 4.0944
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Sengbedou",
+"baseline": 4.0964
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Sinko",
+"baseline": 2.1566
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Sokourala",
+"baseline": 2.3269
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Soulouta",
+"baseline": 3.2213
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Sérédou",
+"baseline": 4.0949
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Temessadou",
+"baseline": 4.0193
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Tiéwa",
+"baseline": null
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Tounkarata",
+"baseline": 3.3571
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Tékoulo",
+"baseline": 4.0193
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Vasseredou",
+"baseline": 3.9484
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Watanka",
+"baseline": 4.0193
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Womey",
+"baseline": 3.1551
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Yalenzou",
+"baseline": 4.0436
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Yomou",
+"baseline": 4.0944
+}
+]

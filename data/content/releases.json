@@ -1,5 +1,26 @@
 [
  {
+  "version": "2.1.0",
+  "date": "2026-12-11",
+  "type": "feature",
+  "title": {
+   "en": "Climate Risk tab",
+   "fr": "Onglet Risque climatique"
+  },
+  "items": {
+   "en": [
+    "New Climate Risk tab with the climate tables of the Local Development Tool (ldt_clim_*_guinea): an overview with a commune climate profile and a hazard profile by prefecture, observed data (temperature, fire, floods and surface water), projections (CMIP6 temperature and rainfall, Aqueduct water stress to 2080) and risk screening (Aqueduct water risks, ThinkHazard! levels).",
+    "Every indicator card has a commune map with a shared colour scale per layer, a chart, the selected commune's value and rank, guidance on how to read it, and PNG and CSV downloads.",
+    "The values are display only: they are not combined into a score and do not feed any LDT indicator. Layers not produced yet (CDRI, CHIRPS, GLAD) are listed as pending and appear automatically when their tables exist."
+   ],
+   "fr": [
+    "Nouvel onglet Risque climatique avec les tables climat de l'Outil de développement local (ldt_clim_*_guinea) : vue d'ensemble avec profil climatique de la commune et profil des aléas par préfecture, données observées (température, feux, inondations et eaux de surface), projections (température et pluie CMIP6, stress hydrique Aqueduct jusqu'en 2080) et criblage des risques (risques liés à l'eau Aqueduct, niveaux ThinkHazard!).",
+    "Chaque carte d'indicateur comprend une carte des communes avec une échelle de couleurs commune à la couche, un graphique, la valeur et le rang de la commune choisie, une aide à la lecture et des téléchargements PNG et CSV.",
+    "Les valeurs sont affichées seulement : elles ne sont pas combinées en score et n'alimentent aucun indicateur de l'ODL. Les couches pas encore produites (CDRI, CHIRPS, GLAD) sont signalées en attente et apparaissent automatiquement quand leurs tables existent."
+   ]
+  }
+ },
+ {
   "version": "2.0.0",
   "date": "2026-12-10",
   "type": "release",

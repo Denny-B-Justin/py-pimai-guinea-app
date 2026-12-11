@@ -435,6 +435,101 @@ table.data tr:hover td { background: var(--hover); }
 .release-item { display: flex; gap: 0.5rem; font-size: 0.875rem; line-height: 1.625; color: rgba(230, 234, 242, 0.9); }
 .release-bullet { margin-top: 0.5rem; height: 0.375rem; width: 0.375rem; flex-shrink: 0; border-radius: 9999px; background: var(--color-accent3); }
 
+/* ------------------------------------------------------------------------------------------- climate risk */
+.clim-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 1rem; }
+.clim-lead { max-width: 52rem; margin-bottom: 1rem; }
+.clim-head-chip { padding-top: 0.375rem; }
+.clim-head-chip .chip { font-size: 0.8125rem; padding: 0.25rem 0.75rem; }
+.clim-controls { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 0.75rem 1rem; padding: 0.75rem 1rem; }
+.clim-field { display: flex; flex-direction: column; gap: 0.25rem; min-width: 0; }
+.clim-label { font-size: 0.75rem; line-height: 1rem; font-weight: 600; color: var(--color-muted); }
+.w-region { width: 12rem; }
+.w-commune { width: 22rem; max-width: 100%; }
+.w-select { width: 12.5rem; max-width: 100%; }
+.w-indicator { width: 19rem; max-width: 100%; }
+.clim-display-only { margin-left: auto; max-width: 24rem; }
+.clim-tabs { display: flex; flex-wrap: wrap; gap: 0.25rem; margin: 1.25rem 0 0.25rem; border-bottom: 1px solid var(--border); }
+.clim-tab {
+  margin-bottom: -1px; padding: 0.625rem 1rem; border-bottom: 2px solid transparent;
+  font-size: 0.875rem; line-height: 1.25rem; font-weight: 600; color: var(--color-muted);
+}
+.clim-tab:hover { color: var(--color-text); }
+.clim-tab.is-active { color: #fff; border-bottom-color: var(--color-accent3); }
+.clim-tab-lead { margin-top: 1rem; max-width: 56rem; font-size: 0.875rem; line-height: 1.375rem; }
+.clim-section-title { margin: 1.75rem 0 0.75rem; padding-bottom: 0.375rem; border-bottom: 1px solid var(--border-soft); font-size: 1.125rem; line-height: 1.75rem; font-weight: 600; color: #fff; }
+#clim-body { margin-top: 1rem; }
+.clim-grid { display: grid; gap: 1.25rem; align-items: start; }
+@media (min-width: 1100px) { .clim-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+.clim-card { padding: 1.25rem; min-width: 0; }
+.clim-card-title { font-size: 1.25rem; line-height: 1.75rem; font-weight: 700; color: #fff; }
+.clim-card-question { margin-top: 0.25rem; color: var(--color-muted); font-size: 0.9375rem; line-height: 1.375rem; max-width: 40rem; }
+.clim-card-controls { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1rem; }
+.clim-details { margin-top: 0.875rem; }
+.clim-details > summary { list-style: none; }
+.clim-details > summary::-webkit-details-marker { display: none; }
+.clim-howto { display: inline-flex; align-items: center; gap: 0.375rem; cursor: pointer; font-size: 0.875rem; font-weight: 600; color: var(--color-accent3); }
+.clim-howto:hover { text-decoration: underline; }
+.clim-read { margin-top: 0.5rem; display: grid; gap: 0.625rem; border-radius: 0.375rem; background: rgba(255, 255, 255, 0.04); padding: 0.75rem 0.875rem; }
+.clim-read-row p { margin-top: 0.125rem; color: var(--color-text); }
+
+.clim-highlight {
+  margin-top: 1rem; border: 1px solid var(--border); border-left: 4px solid var(--color-accent3);
+  border-radius: 0.375rem; background: rgba(100, 203, 214, 0.06); padding: 0.75rem 1rem;
+}
+.clim-hl-top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem 0.75rem; }
+.clim-hl-top .dot { align-self: center; height: 0.75rem; width: 0.75rem; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.4); }
+.clim-hl-name { font-size: 1.0625rem; font-weight: 700; color: #fff; }
+.clim-hl-value { font-size: 1.75rem; line-height: 2rem; font-weight: 700; color: #fff; font-variant-numeric: tabular-nums; }
+.clim-hl-line { margin-top: 0.375rem; font-size: 0.875rem; line-height: 1.375rem; color: var(--color-text); }
+.dot-national { background: var(--color-accent1); }
+.dot-selected { background: #fff; }
+
+.clim-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.5rem; margin-top: 1rem; }
+.btn-sm { padding: 0.375rem 0.75rem; font-size: 0.8125rem; }
+.clim-map-wrap { position: relative; margin-top: 0.75rem; overflow: hidden; border: 1px solid var(--border); border-radius: 0.375rem; }
+.clim-map { height: 430px !important; width: 100%; }
+.clim-map .js-plotly-plot, .clim-map .plot-container, .clim-map .svg-container { height: 100% !important; }
+.clim-map .modebar { background: transparent !important; top: 6px !important; right: 6px !important; }
+.clim-map .modebar-group { background: var(--color-surface-2) !important; border: 1px solid var(--border); border-radius: 4px; padding: 0 !important; }
+.clim-map .modebar-btn path { fill: var(--color-muted) !important; }
+.clim-map .modebar-btn:hover path, .clim-map .modebar-btn.active path { fill: var(--color-text) !important; }
+.clim-legend { margin-top: 0.75rem; border: 1px solid var(--border-soft); border-radius: 0.375rem; background: rgba(255, 255, 255, 0.03); padding: 0.625rem 0.75rem; font-size: 0.8125rem; }
+.clim-legend-title { font-weight: 600; }
+.clim-legend-items { display: flex; flex-wrap: wrap; gap: 0.375rem 1rem; margin-top: 0.5rem; }
+.clim-legend-item { display: inline-flex; align-items: center; gap: 0.375rem; color: var(--color-text); font-size: 0.8125rem; white-space: nowrap; }
+.clim-legend-item .swatch { box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.15); }
+.clim-legend-n { color: var(--color-muted); font-weight: 600; font-variant-numeric: tabular-nums; }
+.clim-caption { margin-top: 0.5rem; font-size: 0.8125rem; line-height: 1.25rem; color: var(--color-text); }
+.clim-chart-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; margin-top: 1.25rem; padding-top: 1rem; border-top: 1px solid var(--border-soft); }
+.clim-chart-title { font-size: 0.875rem; line-height: 1.25rem; font-weight: 600; color: #fff; max-width: 34rem; }
+.clim-chart { margin-top: 0.5rem; }
+
+.clim-pending { margin-top: 1rem; border: 1px dashed var(--border); border-radius: 0.375rem; padding: 0.875rem 1rem; }
+.clim-pending.compact { margin-top: 0; padding: 0.625rem 0.75rem; }
+.clim-pending-list { margin-top: 0.625rem; display: grid; gap: 0.5rem; }
+.clim-pending-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 0.5rem; font-size: 0.875rem; }
+.clim-pending-note { flex-basis: 100%; }
+.clim-empty { margin-top: 1rem; border: 1px dashed var(--border); border-radius: 0.375rem; padding: 1.25rem; text-align: center; }
+
+.clim-profile-head { display: flex; align-items: center; gap: 0.5rem; margin-top: 1rem; font-size: 1rem; }
+.clim-profile-table { max-height: 34rem; overflow: auto; }
+.clim-profile-table td { vertical-align: middle; }
+.clim-profile-group { background: rgba(255, 255, 255, 0.04); font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.025em; color: var(--color-accent3); }
+.clim-pct { display: flex; align-items: center; gap: 0.5rem; min-width: 12rem; }
+.clim-pct .bar-track { height: 0.5rem; flex: 0 0 5rem; }
+.clim-pct .bar-fill-sm { height: 0.5rem; }
+.inline-block { display: inline-block; }
+.clim-status-group + .clim-status-group { margin-top: 1rem; }
+.clim-status-list { margin-top: 0.5rem; display: flex; flex-wrap: wrap; gap: 0.375rem; }
+.clim-status-list li { border: 1px solid var(--border); border-radius: 0.25rem; padding: 0.125rem 0.5rem; font-size: 0.8125rem; color: var(--color-text); }
+.clim-status-list li[title] { cursor: help; }
+.clim-matrix td, .clim-matrix th { padding: 0.375rem 0.5rem; }
+.clim-matrix tr.is-selected td { background: rgba(100, 203, 214, 0.12); }
+.clim-level { display: inline-flex; align-items: center; justify-content: center; height: 1.5rem; width: 1.75rem; border-radius: 0.25rem; font-size: 0.75rem; font-weight: 700; color: #1a1a1a; }
+.clim-abbrs { display: flex; flex-wrap: wrap; gap: 0.25rem 0.875rem; }
+.text-center { text-align: center; }
+
 /* ------------------------------------------------------------------------------------------- not found */
 .not-found { padding-top: 5rem; padding-bottom: 5rem; text-align: center; }
 .nf-title { font-size: 1.5rem; line-height: 2rem; font-weight: 700; color: #fff; }

@@ -78,6 +78,7 @@ def header(locale: str, query: dict) -> html.Header:
         (C.PAGE_COMMUNES, d["nav"]["communes"]),
         (C.PAGE_PREFECTURES, d["nav"]["prefectures"]),
         (C.PAGE_ASSESSMENTS, d["nav"]["assessments"]),
+        (C.PAGE_CLIMATE, d["nav"]["climate"]),
         (C.PAGE_DATA, d["nav"]["data"]),
         (C.PAGE_RELEASES, d["nav"]["releases"]),
     ]

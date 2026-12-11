@@ -185,6 +185,7 @@ def layout(locale: str, params: dict):
             dcc.Link(tpl(t["prefPage"], {"name": prefecture["name"]}), href=page_href(locale, C.PAGE_PREFECTURE, pcode=prefecture["pcode"]), className="btn btn-ghost w-full mt-4")
             if prefecture
             else None,
+            dcc.Link(t["climateProfile"], href=page_href(locale, C.PAGE_CLIMATE, code=c["code"]), className="btn btn-ghost w-full mt-2"),
         ],
         className="card pad-4",
     )

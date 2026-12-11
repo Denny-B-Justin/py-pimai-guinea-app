@@ -7,6 +7,7 @@ Pages are addressed with query parameters:
     /?page=prefectures                       prefecture table
     /?page=prefecture&pcode=GN001001         one prefecture
     /?page=assessments                       assessment corpus
+    /?page=climate&tab=observed&code=...     climate risk (LDT climate tables): overview, observed, projections, screening, methods
     /?page=data                              data and method
     /?page=release-notes                     release notes
 `lang` is en or fr; without it the browser's Accept-Language header decides (English by default).
@@ -22,7 +23,7 @@ from urllib.parse import parse_qs
 import flask
 from dash import Dash, Input, Output, clientside_callback, dcc, html
 
-from pages import assessments, commune, communes, data_method, home, not_found, prefecture, prefectures, release_notes
+from pages import assessments, climate, commune, communes, data_method, home, not_found, prefecture, prefectures, release_notes
 from utils import constants as C
 from utils.components import footer, header
 from utils.i18n import get_dictionary, has_locale, locale_from_accept_language
@@ -37,6 +38,7 @@ PAGES = {
     C.PAGE_PREFECTURES: prefectures,
     C.PAGE_PREFECTURE: prefecture,
     C.PAGE_ASSESSMENTS: assessments,
+    C.PAGE_CLIMATE: climate,
     C.PAGE_DATA: data_method,
     C.PAGE_RELEASES: release_notes,
 }

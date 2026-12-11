@@ -82,6 +82,12 @@ UC_VOLUME_ROOT = f"/Volumes/{UC_CATALOG}/{UC_SCHEMA}/{UC_VOLUME}"
 # Assessment documents: <UC_DOCUMENTS_ROOT>/<commune code>/<assessment id>/<file name>
 UC_DOCUMENTS_ROOT = f"{UC_VOLUME_ROOT}/assessment_documents"
 
+# Climate layer of the Local Development Tool (display only, never used in a score): one table per parameter,
+# ldt_clim_<key>_guinea, keyed by NAM_1 + NAM_2. The lookup table links those keys to the 2025 commune code.
+UC_CLIMATE_TABLE = f"{UC_SCHEMA_FQN}.ldt_clim_{{key}}_guinea"
+UC_CLIMATE_LOOKUP = f"{UC_SCHEMA_FQN}.ldt_boundaries_admin2_guinea_lookup"
+LOCAL_CLIMATE_DIR = LOCAL_DATA_DIR / "climate"   # bundled export: <key>.json and lookup.json
+
 # auto: Unity Catalog when the four Databricks variables are set, bundled JSON otherwise
 # uc:   Unity Catalog only (the app fails loudly if it cannot connect)
 # local: bundled JSON only
@@ -119,6 +125,8 @@ NO_POLY = "#2c2c2a"
 INDEX_BREAKS = [25, 40, 50, 65, 100]
 MAP_METRICS = ["assessments", "tools", "evidence", "events", "fndl", "bp2024", "population"]
 MAP_LEVELS = ["communes", "prefectures"]
+CLIMATE_NO_DATA = "#4a5163"       # commune drawn but without a value in the climate table
+CLIMATE_SELECTED = "#ffffff"      # outline of the selected commune (over a dark halo, visible on every palette)
 
 # --------------------------------------------------------------------------------------------------
 # Pages: /?page=<name>
@@ -129,9 +137,10 @@ PAGE_COMMUNE = "commune"          # &code=<commune code>
 PAGE_PREFECTURES = "prefectures"
 PAGE_PREFECTURE = "prefecture"    # &pcode=<prefecture P-code>
 PAGE_ASSESSMENTS = "assessments"
+PAGE_CLIMATE = "climate"          # &tab=<overview|observed|projections|screening|methods>&code=<commune code>
 PAGE_DATA = "data"
 PAGE_RELEASES = "release-notes"
-PAGES = [PAGE_HOME, PAGE_COMMUNES, PAGE_COMMUNE, PAGE_PREFECTURES, PAGE_PREFECTURE, PAGE_ASSESSMENTS, PAGE_DATA, PAGE_RELEASES]
+PAGES = [PAGE_HOME, PAGE_COMMUNES, PAGE_COMMUNE, PAGE_PREFECTURES, PAGE_PREFECTURE, PAGE_ASSESSMENTS, PAGE_CLIMATE, PAGE_DATA, PAGE_RELEASES]
 
 LOGO_FILE = "PIM-PAM-Logo.png"
 PIM_PAM_URL = "https://www.pim-pam.net/"

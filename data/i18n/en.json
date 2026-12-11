@@ -9,6 +9,7 @@
   "communes": "Communes",
   "prefectures": "Prefectures",
   "assessments": "Assessments",
+  "climate": "Climate Risk",
   "data": "Data & method",
   "releases": "Release notes"
  },
@@ -319,7 +320,8 @@
    "questionsTitle": "Second-round questions",
    "questionsLead": "Plain questions generated from the gaps in this report, to be put to the commune in French.",
    "why": "Asked because"
-  }
+  },
+  "climateProfile": "Climate risk profile →"
  },
  "prefectures": {
   "title": "Prefectures",
@@ -412,6 +414,168 @@
     "unique": "Median commune-specific text"
    },
    "note": "Reports held mostly as photographs score low because the text measures cannot read images. Use the index to target follow-up, not to rank communes."
+  }
+ },
+ "climate": {
+  "title": "Climate Risk",
+  "lead": "Climate hazards, observed trends and projections for every commune, from the climate tables of the Local Development Tool. Each value is taken directly from its source and summarised per commune.",
+  "displayOnly": "Display only: these layers are not combined into a score and do not feed any LDT indicator.",
+  "region": "Region",
+  "allRegions": "All regions",
+  "commune": "Commune",
+  "communePlaceholder": "Search a commune or click a map",
+  "layersAvailable": "{n} of {m} climate layers available",
+  "hasData": "values in {n} of {m} layers",
+  "tabs": {
+   "overview": "Overview",
+   "observed": "Observed (historical)",
+   "projections": "Projections",
+   "screening": "Risk screening",
+   "methods": "Data & methods"
+  },
+  "tabLeads": {
+   "observed": "What satellites and reanalysis recorded: yearly values for 2020-2025, compared with the 1991-2020 normal where available, and longer observation periods.",
+   "projections": "How the climate and water resources are expected to change, under low, middle and high emission scenarios. Every scenario of a layer shares one colour scale.",
+   "screening": "Current risk and hazard screening levels from WRI Aqueduct and ThinkHazard!, to flag which hazards need attention where."
+  },
+  "indicator": "Indicator",
+  "year": "Year",
+  "scenario": "Scenario",
+  "period": "Period",
+  "optionPending": "{name} (pending)",
+  "optionNoData": "{name} (no data for Guinea)",
+  "howToRead": "How to read this",
+  "savePng": "Save map PNG",
+  "saveChart": "Save chart PNG",
+  "downloadCsv": "Download CSV",
+  "attribution": "Boundaries: OCHA COD-AB",
+  "status": {
+   "available": "Available",
+   "pending": "Pending",
+   "no_data": "No data for Guinea"
+  },
+  "noDataNote": "The table exists but the source has no value for Guinea.",
+  "pendingTitle": "Data not available yet",
+  "pendingCompact": "Other layers of this card",
+  "pendingLead": "These layers are planned. They appear here automatically once the pipeline writes their tables.",
+  "national": "Guinea",
+  "noData": "No data",
+  "noValue": "No value in this source",
+  "noOutline": "This commune has no outline in the boundary layer (created after the 2016 delimitation), so map-based sources have no value for it.",
+  "noValueReason": "The source has no value for this commune.",
+  "legendUnit": "Unit: {unit}",
+  "legendCounts": "number of communes per class",
+  "whatItIs": "What it shows",
+  "periodLabel": "Period and scenarios",
+  "resolution": "Resolution",
+  "caveat": "Caveat",
+  "source": "Source",
+  "medianLabel": "national median",
+  "medianLevel": "most common level",
+  "nationalLine": "{period}: {n} communes with a value, from {min} to {max} {unit}. Choose a commune in the list or on the map to compare it.",
+  "rankLine": "{period}: rank {rank} of {n} communes (1 = highest)",
+  "regionAvg": "{region} region average {value}",
+  "nationalMedian": "national median {value}",
+  "levelLine": "{period}: level of the {prefecture} prefecture, shared by all its communes. {n} of {total} communes have this level.",
+  "chart": {
+   "titles": {
+    "trend": "Yearly values 2020-2025: national median and spread, region and commune",
+    "scenarios": "By scenario: national median (bars), 10th-90th percentile of communes (whiskers), selected commune (diamond)",
+    "classes_time": "Communes per water-stress class, baseline to 2080 - {scenario} ({scope})",
+    "classes_region": "Communes per class by region - {period}",
+    "levels": "Communes per hazard level, every ThinkHazard! hazard ({scope})",
+    "ranking": "Highest values - {period} ({scope})"
+   },
+   "band": "10th-90th percentile of communes",
+   "nationalMedian": "National median",
+   "regionAverage": "{region} average",
+   "normal": "Normal 1991-2020",
+   "communes": "communes",
+   "nCommunes": "Number of communes"
+  },
+  "overview": {
+   "tiles": {
+    "communes": "Communes with values",
+    "communesSub": "of {n} in the register",
+    "layers": "Layers available",
+    "layersSub": "of {n} climate tables",
+    "pending": "Layers pending",
+    "pendingSub": "shown once produced",
+    "noData": "No data for Guinea",
+    "noDataSub": "ThinkHazard! volcano, cyclone",
+    "latest": "Latest observed year",
+    "latestSub": "ERA5-Land, MODIS, FIRMS",
+    "noOutline": "Communes without outline",
+    "noOutlineSub": "listed, not drawn"
+   },
+   "profileTitle": "Commune climate profile",
+   "profileLead": "Every available layer for the selected commune, with its position among all communes. Units differ between layers, so compare positions, not numbers.",
+   "profileEmpty": "Choose a commune in the list above, or click it on any map, to see its value for every climate layer.",
+   "higherThan": "higher than {p}% of communes",
+   "cols": {
+    "layer": "Layer",
+    "period": "Period",
+    "value": "Value",
+    "position": "Position among communes",
+    "prefecture": "Prefecture"
+   },
+   "openCommune": "Open the commune page →",
+   "statusTitle": "Data availability",
+   "statusLead": "Status of the 37 climate tables at the last pipeline run. Pending layers appear automatically when their tables are written.",
+   "matrixTitle": "Hazard profile by prefecture (ThinkHazard!)",
+   "matrixLead": "ThinkHazard! sets one screening level per prefecture, so every commune of a prefecture shares it. The last column counts the hazards at medium or high level: a display-only summary, not a score.",
+   "mediumHigh": "Medium or high"
+  },
+  "methods": {
+   "title": "Data and method",
+   "sourceLabel": "Current data source:",
+   "displayOnly": "Display only: the climate layers are shown as published by each source and are never combined into a score or fed into an LDT indicator.",
+   "join": "Each table has one row per commune, keyed by region and commune name (NAM_1 + NAM_2). The table ldt_boundaries_admin2_guinea_lookup gives each key its 2025 commune code, which links it to the commune register and its polygon.",
+   "nulls": "Empty cells mean the source has no value (outside the data, no outline, or a 'no data' class); they are shown as 'No data', never as 0. Fire detections are the exception: 0 detections is a real 0.",
+   "scales": "Gridded data are averaged over the commune, basin scores (Aqueduct) are area-weighted, fire detections are counted, and ThinkHazard! levels come from the prefecture covering most of the commune. Every year, scenario and period of a layer shares one colour scale.",
+   "resolution": "Coarse sources (Aqueduct basins, 28 km CMIP6 grid, ThinkHazard! prefectures) give neighbouring communes the same value: read them as regional signals.",
+   "catalogTitle": "Climate layers",
+   "cols": {
+    "layer": "Layer and caveat",
+    "source": "Source",
+    "period": "Period",
+    "resolution": "Resolution",
+    "unit": "Unit",
+    "status": "Status",
+    "table": "Unity Catalog table",
+    "code2025": "Code 2025"
+   },
+   "outlinesTitle": "{n} communes without an outline",
+   "outlinesText": "These communes of the register have no polygon in the boundary layer, so they cannot be drawn and map-based sources have no value for them. They stay in the commune list and in the CSV downloads."
+  },
+  "csv": {
+   "code": "Commune code",
+   "code2025": "Code 2025",
+   "commune": "Commune",
+   "prefecture": "Prefecture",
+   "region": "Region"
+  },
+  "csvNote": "Display only. Unity Catalog table:",
+  "variants": {
+   "mean_2020_2025": "Average 2020-2025",
+   "normal_1991_2020": "Normal 1991-2020",
+   "baseline": "Baseline 1979-2019",
+   "opt": "Optimistic (SSP1-RCP2.6)",
+   "bau": "Business as usual (SSP3-RCP7.0)",
+   "pes": "Pessimistic (SSP5-RCP8.5)",
+   "opt_short": "Optimistic",
+   "bau_short": "Business as usual",
+   "pes_short": "Pessimistic",
+   "ssp126": "SSP1-2.6 (low emissions)",
+   "ssp245": "SSP2-4.5 (intermediate)",
+   "ssp585": "SSP5-8.5 (very high emissions)",
+   "ssp126_short": "SSP1-2.6",
+   "ssp245_short": "SSP2-4.5",
+   "ssp585_short": "SSP5-8.5",
+   "existing": "Present climate",
+   "ssp1_lower": "SSP1, lower bound (low emissions)",
+   "ssp5_upper": "SSP5, upper bound (high emissions)",
+   "level": "Current (screening level)"
   }
  },
  "data": {

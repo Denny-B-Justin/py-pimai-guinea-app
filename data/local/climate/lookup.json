@@ -1,0 +1,1817 @@
+[
+{
+"NAM_1": "Conakry",
+"NAM_2": "Manéah",
+"commune_code": "CKY07-01"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Allassoyah",
+"commune_code": "FRC02-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Bady",
+"commune_code": "DBK02-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Bangouyah",
+"commune_code": "KDA02-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Benty",
+"commune_code": "FRC03-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Brouwal",
+"commune_code": "TML02-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Coyah",
+"commune_code": "CYA01-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Damakania",
+"commune_code": "KDA03-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Daramagnaki",
+"commune_code": "TML03-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Dubréka",
+"commune_code": "DBK01-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Falessadé",
+"commune_code": "DBK03-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Farmoréah",
+"commune_code": "FRC04-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Forécariah",
+"commune_code": "FRC01-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Friguiagbé",
+"commune_code": "KDA04-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Gougoudjè",
+"commune_code": "TML04-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Kaback",
+"commune_code": "FRC05-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Kakossa",
+"commune_code": "FRC06-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Kaliah",
+"commune_code": "FRC07-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Kawessi",
+"commune_code": "TML05-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Khorira",
+"commune_code": "DBK04-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Kindia",
+"commune_code": "KDA01-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Koba",
+"commune_code": "TML06-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Kolente",
+"commune_code": "KDA05-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Kollet",
+"commune_code": "TML07-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Konsotami",
+"commune_code": "TML08-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Kouriah",
+"commune_code": "CYA02-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Linsan",
+"commune_code": "KDA06-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Madina Oula",
+"commune_code": "KDA07-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Maférinyah",
+"commune_code": "FRC08-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Mambia",
+"commune_code": "KDA08-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Missira",
+"commune_code": "TML09-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Molota",
+"commune_code": "KDA09-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Moribayah",
+"commune_code": "FRC09-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Moussayah",
+"commune_code": "FRC10-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Ouassou",
+"commune_code": "DBK05-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Samayah",
+"commune_code": "KDA10-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Santou",
+"commune_code": "TML10-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Sarékaly",
+"commune_code": "TML11-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Sikhourou",
+"commune_code": "FRC11-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Sinta",
+"commune_code": "TML12-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Sogolon",
+"commune_code": "TML13-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Souguéta",
+"commune_code": "KDA11-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Tanènè",
+"commune_code": "DBK06-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Tarihoye",
+"commune_code": "TML14-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Thionthian",
+"commune_code": "TML15-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Tondon",
+"commune_code": "DBK07-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Télémilé",
+"commune_code": "TML01-02"
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Wonkifong",
+"commune_code": "CYA03-02"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Baguinet",
+"commune_code": "FRI02-03"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Banguigny",
+"commune_code": "FRI03-03"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Bintimodia",
+"commune_code": "BKE02-03"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Boffa",
+"commune_code": "BFA01-03"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Boké",
+"commune_code": "BKE01-03"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Colia",
+"commune_code": "BFA04-03"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Dabis",
+"commune_code": "BKE03-03"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Douprou",
+"commune_code": "BFA02-03"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Foulamory",
+"commune_code": "GAL02-03"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Fria",
+"commune_code": "FRI01-03"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Gaoual",
+"commune_code": "GAL01-03"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Guinguan",
+"commune_code": "KDR02-03"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Kakony",
+"commune_code": "GAL03-03"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Kamaby",
+"commune_code": "KDR03-03"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Kamsar",
+"commune_code": "BKE04-03"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Kanfarandé",
+"commune_code": "BKE05-03"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Koba",
+"commune_code": "BFA03-03"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Kolaboui",
+"commune_code": "BKE06-03"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Koumbia",
+"commune_code": "GAL04-03"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Koundara",
+"commune_code": "KDR01-03"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Kounsitel",
+"commune_code": "GAL05-03"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Lisso",
+"commune_code": "BFA05-03"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Malanta",
+"commune_code": "GAL06-03"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Malapouyah",
+"commune_code": "BKE07-03"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Mankountan",
+"commune_code": "BFA06-03"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Sambailo",
+"commune_code": "KDR04-03"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Sangarédi",
+"commune_code": "BKE08-03"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Sansalé",
+"commune_code": "BKE09-03"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Sareboido",
+"commune_code": "KDR05-03"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Tamita",
+"commune_code": "BFA07-03"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Tanènè",
+"commune_code": "BKE10-03"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Termessè",
+"commune_code": "KDR06-03"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Tormelen",
+"commune_code": "FRI04-03"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Touba",
+"commune_code": "GAL07-03"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Tougnifily",
+"commune_code": "BFA08-03"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Wendou Mbour",
+"commune_code": "GAL08-03"
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Younkounkoun",
+"commune_code": "KDR07-03"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Bantignel",
+"commune_code": "PTA02-04"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Bodié",
+"commune_code": "DLB02-04"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Boulliwel",
+"commune_code": "MMU02-04"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Bourouwal Tappé",
+"commune_code": "PTA03-04"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Dalaba",
+"commune_code": "DLB01-04"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Ditinn",
+"commune_code": "DLB03-04"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Donghol Touma",
+"commune_code": "PTA04-04"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Dounet",
+"commune_code": "MMU03-04"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Gongoret",
+"commune_code": "MMU04-04"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Gongoré",
+"commune_code": "PTA05-04"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Kaala",
+"commune_code": "DLB04-04"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Kankalabé",
+"commune_code": "DLB05-04"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Kebaly",
+"commune_code": "DLB06-04"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Kegneko",
+"commune_code": "MMU05-04"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Koba",
+"commune_code": "DLB07-04"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Konkouré",
+"commune_code": "MMU06-04"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Kourou",
+"commune_code": "DLB08-04"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Ley Miro",
+"commune_code": "PTA06-04"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Maci",
+"commune_code": "PTA07-04"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Mafara",
+"commune_code": "DLB09-04"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Mamou",
+"commune_code": "MMU01-04"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Mitty",
+"commune_code": "DLB11-04"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Mombeya",
+"commune_code": "DLB10-04"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Niagara",
+"commune_code": "MMU07-04"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Ninguélandé",
+"commune_code": "PTA08-04"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Oure Kaba",
+"commune_code": "MMU08-04"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Pita",
+"commune_code": "PTA01-04"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Poredaka",
+"commune_code": "MMU09-04"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Sangaréah",
+"commune_code": "PTA09-04"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Saramoussaya",
+"commune_code": "MMU10-04"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Sintaly",
+"commune_code": "PTA10-04"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Soyah",
+"commune_code": "MMU11-04"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Timbi Touny",
+"commune_code": "PTA11-04"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Timbi-madina",
+"commune_code": "PTA12-04"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Timbo",
+"commune_code": "MMU13-04"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Tolo",
+"commune_code": "MMU14-04"
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Téguéréya",
+"commune_code": "MMU12-04"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Badougoula",
+"commune_code": "MLI02-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Balaki",
+"commune_code": "MLI03-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Balaya",
+"commune_code": "LLM02-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Dalein",
+"commune_code": "LBE02-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Daralabé",
+"commune_code": "LBE03-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Diari",
+"commune_code": "LBE04-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Dionfo",
+"commune_code": "LBE05-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Diountoun",
+"commune_code": "LLM03-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Donghel Sigon",
+"commune_code": "MLI04-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Dougountouny",
+"commune_code": "MLI05-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Fafaya",
+"commune_code": "KBA02-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Fatako",
+"commune_code": "TGE02-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Fello Koundoua",
+"commune_code": "TGE03-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Fougou",
+"commune_code": "MLI06-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Gadha Woundhou",
+"commune_code": "KBA03-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Garambe",
+"commune_code": "LBE06-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Gayah",
+"commune_code": "MLI07-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Hafia",
+"commune_code": "LBE07-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Hidayatou",
+"commune_code": "MLI08-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Hérico",
+"commune_code": "LLM04-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Kaalan",
+"commune_code": "LBE08-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Kansagui",
+"commune_code": "TGE04-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Koin",
+"commune_code": "TGE05-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Kolet",
+"commune_code": "TGE07-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Kollangui",
+"commune_code": "TGE06-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Konah",
+"commune_code": "TGE08-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Korbé",
+"commune_code": "LLM05-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Koubia",
+"commune_code": "KBA01-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Kouramangui",
+"commune_code": "LBE09-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Kouratongo",
+"commune_code": "TGE09-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Labé",
+"commune_code": "LBE01-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Lafou",
+"commune_code": "LLM06-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Linsan Saran",
+"commune_code": "LLM07-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Lébékéré",
+"commune_code": "MLI09-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Lélouma",
+"commune_code": "LLM01-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Madina Wora",
+"commune_code": "MLI11-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Mali",
+"commune_code": "MLI01-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Manda Saran",
+"commune_code": "LLM08-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Matakaou",
+"commune_code": "KBA04-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Missira",
+"commune_code": "KBA05-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Noussy",
+"commune_code": "LBE10-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Parawol",
+"commune_code": "LLM09-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Pilimini",
+"commune_code": "KBA06-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Popodara",
+"commune_code": "LBE11-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Sagalé",
+"commune_code": "LLM10-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Salambande",
+"commune_code": "MLI10-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Sannou",
+"commune_code": "LBE12-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Tangaly",
+"commune_code": "TGE10-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Tarambaly",
+"commune_code": "LBE13-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Thianguel Bori",
+"commune_code": "LLM11-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Touba Bagadadji",
+"commune_code": "MLI13-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Tougué",
+"commune_code": "TGE01-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Tountouroun",
+"commune_code": "LBE14-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Téliré",
+"commune_code": "MLI12-05"
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Yembering",
+"commune_code": "MLI14-05"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Albadariah",
+"commune_code": "KDG02-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Arfamoussayah",
+"commune_code": "DBL02-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Ballaya",
+"commune_code": "FRN02-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Bambaya",
+"commune_code": "FRN03-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Banama",
+"commune_code": "KDG03-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Banian",
+"commune_code": "FRN04-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Banko",
+"commune_code": "DBL03-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Banora",
+"commune_code": "DGR02-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Bantoun",
+"commune_code": "FRN05-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Bardou",
+"commune_code": "KDG04-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Beindou",
+"commune_code": "FRN06-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Beindou Kissidougou",
+"commune_code": "KDG05-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Bissikirima",
+"commune_code": "DBL04-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Dabola",
+"commune_code": "DBL01-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Dantilia",
+"commune_code": "FRN07-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Dialakoro",
+"commune_code": "DGR03-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Diatifere",
+"commune_code": "DGR04-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Dinguiraye",
+"commune_code": "DGR01-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Dogomet",
+"commune_code": "DBL05-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Faranah",
+"commune_code": "FRN01-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Fermessadou",
+"commune_code": "KDG06-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Firawa",
+"commune_code": "KDG07-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Gagnakaly",
+"commune_code": "DGR05-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Gbangbadou",
+"commune_code": "KDG08-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Heremakono",
+"commune_code": "FRN08-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Kalinko",
+"commune_code": "DGR06-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Kankama",
+"commune_code": "DBL06-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Kindoye",
+"commune_code": "DBL07-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Kissidougou",
+"commune_code": "KDG01-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Kobikoro",
+"commune_code": "FRN09-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Kondiadou",
+"commune_code": "KDG09-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Konindou",
+"commune_code": "DBL08-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Lansanayah",
+"commune_code": "DGR07-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Manfran",
+"commune_code": "KDG10-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Marella",
+"commune_code": "FRN10-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Ndema",
+"commune_code": "DBL09-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Nialia",
+"commune_code": "FRN11-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Passayah",
+"commune_code": "FRN12-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Sandenia",
+"commune_code": "FRN13-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Sangardo",
+"commune_code": "KDG11-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Songoya",
+"commune_code": "FRN14-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Sélouma",
+"commune_code": "DGR08-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Tindo",
+"commune_code": "FRN15-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Tiro",
+"commune_code": "FRN16-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Yende Millimou",
+"commune_code": "KDG12-06"
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Yombiro",
+"commune_code": "KDG13-06"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Babila",
+"commune_code": "KRS02-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Balandou",
+"commune_code": "KKA02-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Balandougouba",
+"commune_code": "MDN02-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Balato",
+"commune_code": "KRS03-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Banankoro",
+"commune_code": "KRN02-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Banfèlè",
+"commune_code": "KRS04-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Bankon",
+"commune_code": "SGR02-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Baro",
+"commune_code": "KRS05-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Baté Nafadji",
+"commune_code": "KKA03-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Boula",
+"commune_code": "KKA04-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Cisséla",
+"commune_code": "KRS06-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Damaro",
+"commune_code": "KRN03-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Dialakoro (M)",
+"commune_code": "MDN03-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Didi",
+"commune_code": "SGR03-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Djimbala",
+"commune_code": "KKA06-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Djélibakoro",
+"commune_code": "KKA05-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Doko",
+"commune_code": "SGR05-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Douako",
+"commune_code": "KRS07-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Doura",
+"commune_code": "KRS08-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Fadou Saba",
+"commune_code": "KRS09-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Faralako",
+"commune_code": "MDN04-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Fidako",
+"commune_code": "SGR06-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Fodécariah Balimana",
+"commune_code": "KKA07-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Franwalia",
+"commune_code": "SGR07-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Gberedou Baranama",
+"commune_code": "KKA08-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kankan",
+"commune_code": "KKA01-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kansereya",
+"commune_code": "KRS10-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kantoumanina",
+"commune_code": "MDN05-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Karifamoriah",
+"commune_code": "KKA09-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kiniero",
+"commune_code": "KRS11-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kiniébakoura",
+"commune_code": "SGR08-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kiniéran",
+"commune_code": "MDN06-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kintinian",
+"commune_code": "SGR09-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kodiaran",
+"commune_code": "MDN07-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Komodou",
+"commune_code": "KRN04-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Komolakoura",
+"commune_code": "KRS12-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kondianakoro",
+"commune_code": "MDN08-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Konsankoro",
+"commune_code": "KRN05-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Koumana",
+"commune_code": "KRS13-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Koumandianbougou",
+"commune_code": "SGR10-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Koumban",
+"commune_code": "KKA10-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Koundian",
+"commune_code": "MDN09-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kouroukoro",
+"commune_code": "KRS14-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kouroussa",
+"commune_code": "KRS01-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kourémalé",
+"commune_code": "SGR11-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kérouané",
+"commune_code": "KRN01-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Linko",
+"commune_code": "KRN06-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Maléah",
+"commune_code": "SGR12-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Mamouroudou",
+"commune_code": "KKA11-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Mandiana",
+"commune_code": "MDN01-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Missamana",
+"commune_code": "KKA12-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Moribayah",
+"commune_code": "KKA13-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Morodou",
+"commune_code": "MDN10-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Naboun",
+"commune_code": "SGR14-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Niagassola",
+"commune_code": "SGR15-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Niandankoro",
+"commune_code": "SGR16-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Niantanina",
+"commune_code": "MDN11-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Norassoba",
+"commune_code": "SGR17-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Nounkoukan",
+"commune_code": "SGR18-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Sabadou Baranama",
+"commune_code": "KKA14-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Saladou",
+"commune_code": "MDN12-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Sanguiana",
+"commune_code": "KRS15-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Sansado",
+"commune_code": "MDN13-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Sibiribaro",
+"commune_code": "KRN07-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Siguiri",
+"commune_code": "SGR01-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Siguirini",
+"commune_code": "SGR19-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Soromaya",
+"commune_code": "KRN08-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Tinti Oulen",
+"commune_code": "KKA15-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Tokounou",
+"commune_code": "KKA16-07"
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Tomba Kansa",
+"commune_code": "SGR20-07"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Balizia",
+"commune_code": "MCT02-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Banié",
+"commune_code": "YMU02-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Beyla",
+"commune_code": "BLA01-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Bhèta",
+"commune_code": "YMU03-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Bignamou",
+"commune_code": "YMU04-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Binikala",
+"commune_code": "MCT03-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Boffossou",
+"commune_code": "MCT04-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Bolodou",
+"commune_code": "GKD02-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Boola",
+"commune_code": "BLA02-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Bossou",
+"commune_code": "LLA02-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Bounouma",
+"commune_code": "ZKR02-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Bowé",
+"commune_code": "YMU05-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Daro",
+"commune_code": "MCT05-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Diaraguérala",
+"commune_code": "BLA03-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Diassodou",
+"commune_code": "BLA04-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Diécké",
+"commune_code": "YMU06-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Fangamadou",
+"commune_code": "GKD03-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Fassankoni",
+"commune_code": "MCT06-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Fonodou",
+"commune_code": "BLA05-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Fouala",
+"commune_code": "BLA06-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Foumbadou",
+"commune_code": "LLA03-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Gama Béréma",
+"commune_code": "LLA04-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Gbackédou",
+"commune_code": "BLA07-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Gbessoba",
+"commune_code": "BLA08-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Gouécké",
+"commune_code": "ZKR03-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Guendembou",
+"commune_code": "GKD05-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Guéassou",
+"commune_code": "LLA05-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Guéckédou",
+"commune_code": "GKD01-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Guélo Nfaly",
+"commune_code": "GKD04-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Karala",
+"commune_code": "BLA09-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Kassadou",
+"commune_code": "GKD06-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Kobéla",
+"commune_code": "ZKR04-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Kokota",
+"commune_code": "LLA06-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Kondembadou",
+"commune_code": "GKD07-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Koropara",
+"commune_code": "ZKR05-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Kouankan",
+"commune_code": "MCT07-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Koulé",
+"commune_code": "ZKR06-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Koumandou",
+"commune_code": "BLA10-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Koundou",
+"commune_code": "GKD08-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Koyamah",
+"commune_code": "MCT08-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Lainé",
+"commune_code": "LLA07-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Lola",
+"commune_code": "LLA01-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Macenta",
+"commune_code": "MCT01-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Moussadou",
+"commune_code": "BLA11-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "NZébéla",
+"commune_code": "MCT09-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Nionsomoridou",
+"commune_code": "BLA12-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Nongoa",
+"commune_code": "GKD09-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Nzoo",
+"commune_code": "LLA08-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Nzérékoré",
+"commune_code": "ZKR01-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Oremai",
+"commune_code": "MCT10-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Ouende Kenema",
+"commune_code": "GKD10-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Palé",
+"commune_code": "ZKR07-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Panziazou",
+"commune_code": "MCT11-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Péla",
+"commune_code": "YMU07-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Samana",
+"commune_code": "BLA13-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Samoé",
+"commune_code": "ZKR08-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Sengbedou",
+"commune_code": "MCT12-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Sinko",
+"commune_code": "BLA14-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Sokourala",
+"commune_code": "BLA15-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Soulouta",
+"commune_code": "ZKR09-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Sérédou",
+"commune_code": "MCT13-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Temessadou",
+"commune_code": "GKD12-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Tiéwa",
+"commune_code": "BLA16-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Tounkarata",
+"commune_code": "LLA09-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Tékoulo",
+"commune_code": "GKD11-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Vasseredou",
+"commune_code": "MCT14-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Watanka",
+"commune_code": "MCT15-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Womey",
+"commune_code": "ZKR10-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Yalenzou",
+"commune_code": "ZKR11-08"
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Yomou",
+"commune_code": "YMU01-08"
+}
+]

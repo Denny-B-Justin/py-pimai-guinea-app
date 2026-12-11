@@ -1,0 +1,1817 @@
+[
+{
+"NAM_1": "Conakry",
+"NAM_2": "Manéah",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Allassoyah",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Bady",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Bangouyah",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Benty",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Brouwal",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Coyah",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Damakania",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Daramagnaki",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Dubréka",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Falessadé",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Farmoréah",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Forécariah",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Friguiagbé",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Gougoudjè",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Kaback",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Kakossa",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Kaliah",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Kawessi",
+"level": null
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Khorira",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Kindia",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Koba",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Kolente",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Kollet",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Konsotami",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Kouriah",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Linsan",
+"level": null
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Madina Oula",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Maférinyah",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Mambia",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Missira",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Molota",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Moribayah",
+"level": null
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Moussayah",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Ouassou",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Samayah",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Santou",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Sarékaly",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Sikhourou",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Sinta",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Sogolon",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Souguéta",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Tanènè",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Tarihoye",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Thionthian",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Tondon",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Télémilé",
+"level": 2.0
+},
+{
+"NAM_1": "Kindia",
+"NAM_2": "Wonkifong",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Baguinet",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Banguigny",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Bintimodia",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Boffa",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Boké",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Colia",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Dabis",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Douprou",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Foulamory",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Fria",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Gaoual",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Guinguan",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Kakony",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Kamaby",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Kamsar",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Kanfarandé",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Koba",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Kolaboui",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Koumbia",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Koundara",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Kounsitel",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Lisso",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Malanta",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Malapouyah",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Mankountan",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Sambailo",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Sangarédi",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Sansalé",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Sareboido",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Tamita",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Tanènè",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Termessè",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Tormelen",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Touba",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Tougnifily",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Wendou Mbour",
+"level": 2.0
+},
+{
+"NAM_1": "Boké",
+"NAM_2": "Younkounkoun",
+"level": 2.0
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Bantignel",
+"level": 2.0
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Bodié",
+"level": 2.0
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Boulliwel",
+"level": 2.0
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Bourouwal Tappé",
+"level": 2.0
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Dalaba",
+"level": 2.0
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Ditinn",
+"level": 2.0
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Donghol Touma",
+"level": 2.0
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Dounet",
+"level": 2.0
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Gongoret",
+"level": 2.0
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Gongoré",
+"level": 2.0
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Kaala",
+"level": 2.0
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Kankalabé",
+"level": 2.0
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Kebaly",
+"level": 2.0
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Kegneko",
+"level": 2.0
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Koba",
+"level": 2.0
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Konkouré",
+"level": 2.0
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Kourou",
+"level": null
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Ley Miro",
+"level": 2.0
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Maci",
+"level": 2.0
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Mafara",
+"level": 2.0
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Mamou",
+"level": 2.0
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Mitty",
+"level": 2.0
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Mombeya",
+"level": 2.0
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Niagara",
+"level": 2.0
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Ninguélandé",
+"level": 2.0
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Oure Kaba",
+"level": 2.0
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Pita",
+"level": 2.0
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Poredaka",
+"level": 2.0
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Sangaréah",
+"level": 2.0
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Saramoussaya",
+"level": 2.0
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Sintaly",
+"level": 2.0
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Soyah",
+"level": 2.0
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Timbi Touny",
+"level": 2.0
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Timbi-madina",
+"level": 2.0
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Timbo",
+"level": 2.0
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Tolo",
+"level": 2.0
+},
+{
+"NAM_1": "Mamou",
+"NAM_2": "Téguéréya",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Badougoula",
+"level": null
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Balaki",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Balaya",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Dalein",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Daralabé",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Diari",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Dionfo",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Diountoun",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Donghel Sigon",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Dougountouny",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Fafaya",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Fatako",
+"level": 1.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Fello Koundoua",
+"level": 1.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Fougou",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Gadha Woundhou",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Garambe",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Gayah",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Hafia",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Hidayatou",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Hérico",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Kaalan",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Kansagui",
+"level": 1.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Koin",
+"level": 1.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Kolet",
+"level": 1.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Kollangui",
+"level": 1.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Konah",
+"level": 1.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Korbé",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Koubia",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Kouramangui",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Kouratongo",
+"level": 1.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Labé",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Lafou",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Linsan Saran",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Lébékéré",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Lélouma",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Madina Wora",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Mali",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Manda Saran",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Matakaou",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Missira",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Noussy",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Parawol",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Pilimini",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Popodara",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Sagalé",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Salambande",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Sannou",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Tangaly",
+"level": 1.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Tarambaly",
+"level": null
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Thianguel Bori",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Touba Bagadadji",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Tougué",
+"level": 1.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Tountouroun",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Téliré",
+"level": 2.0
+},
+{
+"NAM_1": "Labé",
+"NAM_2": "Yembering",
+"level": 2.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Albadariah",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Arfamoussayah",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Ballaya",
+"level": null
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Bambaya",
+"level": null
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Banama",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Banian",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Banko",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Banora",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Bantoun",
+"level": null
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Bardou",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Beindou",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Beindou Kissidougou",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Bissikirima",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Dabola",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Dantilia",
+"level": null
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Dialakoro",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Diatifere",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Dinguiraye",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Dogomet",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Faranah",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Fermessadou",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Firawa",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Gagnakaly",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Gbangbadou",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Heremakono",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Kalinko",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Kankama",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Kindoye",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Kissidougou",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Kobikoro",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Kondiadou",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Konindou",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Lansanayah",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Manfran",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Marella",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Ndema",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Nialia",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Passayah",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Sandenia",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Sangardo",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Songoya",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Sélouma",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Tindo",
+"level": null
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Tiro",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Yende Millimou",
+"level": 1.0
+},
+{
+"NAM_1": "Faranah",
+"NAM_2": "Yombiro",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Babila",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Balandou",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Balandougouba",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Balato",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Banankoro",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Banfèlè",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Bankon",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Baro",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Baté Nafadji",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Boula",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Cisséla",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Damaro",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Dialakoro (M)",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Didi",
+"level": null
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Djimbala",
+"level": null
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Djélibakoro",
+"level": null
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Doko",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Douako",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Doura",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Fadou Saba",
+"level": null
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Faralako",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Fidako",
+"level": null
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Fodécariah Balimana",
+"level": null
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Franwalia",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Gberedou Baranama",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kankan",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kansereya",
+"level": null
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kantoumanina",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Karifamoriah",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kiniero",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kiniébakoura",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kiniéran",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kintinian",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kodiaran",
+"level": null
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Komodou",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Komolakoura",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kondianakoro",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Konsankoro",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Koumana",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Koumandianbougou",
+"level": null
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Koumban",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Koundian",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kouroukoro",
+"level": null
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kouroussa",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kourémalé",
+"level": null
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Kérouané",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Linko",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Maléah",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Mamouroudou",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Mandiana",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Missamana",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Moribayah",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Morodou",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Naboun",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Niagassola",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Niandankoro",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Niantanina",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Norassoba",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Nounkoukan",
+"level": null
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Sabadou Baranama",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Saladou",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Sanguiana",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Sansado",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Sibiribaro",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Siguiri",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Siguirini",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Soromaya",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Tinti Oulen",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Tokounou",
+"level": 1.0
+},
+{
+"NAM_1": "Kankan",
+"NAM_2": "Tomba Kansa",
+"level": null
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Balizia",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Banié",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Beyla",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Bhèta",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Bignamou",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Binikala",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Boffossou",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Bolodou",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Boola",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Bossou",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Bounouma",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Bowé",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Daro",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Diaraguérala",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Diassodou",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Diécké",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Fangamadou",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Fassankoni",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Fonodou",
+"level": null
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Fouala",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Foumbadou",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Gama Béréma",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Gbackédou",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Gbessoba",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Gouécké",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Guendembou",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Guéassou",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Guéckédou",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Guélo Nfaly",
+"level": null
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Karala",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Kassadou",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Kobéla",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Kokota",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Kondembadou",
+"level": null
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Koropara",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Kouankan",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Koulé",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Koumandou",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Koundou",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Koyamah",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Lainé",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Lola",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Macenta",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Moussadou",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "NZébéla",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Nionsomoridou",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Nongoa",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Nzoo",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Nzérékoré",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Oremai",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Ouende Kenema",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Palé",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Panziazou",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Péla",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Samana",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Samoé",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Sengbedou",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Sinko",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Sokourala",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Soulouta",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Sérédou",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Temessadou",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Tiéwa",
+"level": null
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Tounkarata",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Tékoulo",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Vasseredou",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Watanka",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Womey",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Yalenzou",
+"level": 1.0
+},
+{
+"NAM_1": "N'Zérékoré",
+"NAM_2": "Yomou",
+"level": 1.0
+}
+]

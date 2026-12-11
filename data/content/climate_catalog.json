@@ -1,0 +1,508 @@
+{
+ "about": "Registry of the climate tables of the Local Development Tool (prd_mega.sgpbpi163.ldt_clim_<key>_guinea), built from climate_dashboard_context.json and Guinea_Climate_Data_Catalog.json of 11 December 2026. Display only: these values never feed an LDT score or indicator.",
+ "palettes": {
+  "Blues": ["#f7fbff", "#deebf7", "#c6dbef", "#9dcae1", "#6aaed6", "#4191c6", "#2070b4", "#08509b", "#08306b"],
+  "PuBu": ["#fff7fb", "#ece7f2", "#d0d1e6", "#a5bddb", "#73a9cf", "#358fc0", "#056faf", "#04598c", "#023858"],
+  "YlOrBr": ["#ffffe5", "#fff7bc", "#fee390", "#fec34f", "#fe9829", "#eb6f14", "#cb4b02", "#983404", "#662506"],
+  "Oranges": ["#fff5eb", "#fee6ce", "#fdd0a2", "#fdae6a", "#fd8c3b", "#f16813", "#d84801", "#a53603", "#7f2704"],
+  "YlGnBu": ["#ffffd9", "#edf8b1", "#c6e9b4", "#7ecdbb", "#40b5c4", "#1d90c0", "#225da8", "#243392", "#081d58"],
+  "BrBG": ["#543005", "#995d13", "#cfa256", "#f1dfb3", "#f4f5f5", "#b4e2db", "#58b0a7", "#0c7169", "#003c30"],
+  "YlOrRd": ["#ffffcc", "#ffeda0", "#fed976", "#feb24c", "#fd8c3c", "#fc4d2a", "#e2191c", "#bb0026", "#800026"],
+  "RdBu_r": ["#053061", "#2a71b2", "#6bacd1", "#c2ddec", "#f7f6f6", "#fbccb4", "#e48066", "#ba2832", "#67001f"]
+ },
+ "classes": {
+  "aqueduct": {
+   "breaks": [0, 1, 2, 3, 4, 5],
+   "colors": ["#ffff99", "#ffe600", "#ff9900", "#ff1900", "#990000"],
+   "labels": {
+    "en": ["Low (0-1)", "Low - medium (1-2)", "Medium - high (2-3)", "High (3-4)", "Extremely high (4-5)"],
+    "fr": ["Faible (0-1)", "Faible - moyen (1-2)", "Moyen - élevé (2-3)", "Élevé (3-4)", "Extrêmement élevé (4-5)"]
+   }
+  },
+  "thinkhazard": {
+   "values": [1, 2, 3, 4],
+   "colors": ["#cfe8c4", "#f7dc6f", "#f39c12", "#c0392b"],
+   "labels": {"en": ["Very low", "Low", "Medium", "High"], "fr": ["Très faible", "Faible", "Moyen", "Élevé"]}
+  }
+ },
+ "templates": {
+  "cdri": {
+   "kind": "cdri",
+   "dataset": "GIRI (Global Infrastructure Risk Model and Resilience Index)",
+   "provider": "CDRI / UNEP-GRID Geneva",
+   "source_url": "https://giri.unepgrid.ch",
+   "period": {"en": "Present climate; future SSP1 (lower bound) and SSP5 (upper bound)", "fr": "Climat actuel ; futur SSP1 (borne basse) et SSP5 (borne haute)"},
+   "pending": {"en": "Not produced yet: the GIRI server (giri.unepgrid.ch) is blocked by the Databricks cluster firewall; a whitelist has been requested.", "fr": "Pas encore produit : le serveur GIRI (giri.unepgrid.ch) est bloqué par le pare-feu du cluster Databricks ; une autorisation a été demandée."}
+  },
+  "chirps": {
+   "dataset": "CHIRPS v3 annual rainfall (satellite + station)",
+   "provider": "Climate Hazards Center, UC Santa Barbara",
+   "resolution": {"en": "0.05° (~5.5 km)", "fr": "0,05° (~5,5 km)"},
+   "source_url": "https://www.chc.ucsb.edu/data/chirps3",
+   "pending": {"en": "Not produced yet: the CHIRPS server (data.chc.ucsb.edu) is blocked by the cluster firewall; a manual download route exists.", "fr": "Pas encore produit : le serveur CHIRPS (data.chc.ucsb.edu) est bloqué par le pare-feu du cluster ; un téléchargement manuel est possible."}
+  },
+  "era5": {
+   "dataset": "ERA5-Land monthly aggregates, 2 m air temperature",
+   "provider": "ECMWF / Copernicus Climate Change Service",
+   "resolution": {"en": "0.1° (~9 km)", "fr": "0,1° (~9 km)"},
+   "source_url": "https://developers.google.com/earth-engine/datasets/catalog/ECMWF_ERA5_LAND_MONTHLY_AGGR"
+  },
+  "modis": {
+   "dataset": "MODIS MCD64A1 v6.1 burned area",
+   "provider": "NASA (MODIS, University of Maryland algorithm)",
+   "resolution": {"en": "500 m", "fr": "500 m"},
+   "source_url": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MCD64A1"
+  },
+  "firms": {
+   "kind": "years",
+   "direction": "higher_is_worse",
+   "dataset": "VIIRS S-NPP 375 m active fires, yearly country archives",
+   "provider": "NASA FIRMS",
+   "resolution": {"en": "375 m detections (points)", "fr": "Détections de 375 m (points)"},
+   "source_url": "https://firms.modaps.eosdis.nasa.gov/download/",
+   "period": {"en": "2020-2025, yearly", "fr": "2020-2025, par année"},
+   "scale": {"type": "sequential", "palette": "YlOrRd", "zero": true}
+  },
+  "jrc": {
+   "kind": "single",
+   "dataset": "Global Surface Water v1.4 (Landsat)",
+   "provider": "European Commission Joint Research Centre (JRC)",
+   "resolution": {"en": "30 m (Landsat), averaged to ~1 km", "fr": "30 m (Landsat), moyenné à ~1 km"},
+   "source_url": "https://global-surface-water.appspot.com",
+   "period": {"en": "1984-2021", "fr": "1984-2021"},
+   "unit": {"en": "% of commune area", "fr": "% de la superficie de la commune"}
+  },
+  "aqueduct": {
+   "kind": "aqueduct_baseline",
+   "direction": "higher_is_worse",
+   "decimals": 2,
+   "dataset": "Aqueduct 4.0 water risk atlas",
+   "provider": "World Resources Institute (WRI)",
+   "resolution": {"en": "River sub-basins (HydroBASINS level 6), area-weighted to the commune", "fr": "Sous-bassins (HydroBASINS niveau 6), moyenne pondérée par la surface"},
+   "source_url": "https://www.wri.org/data/aqueduct-global-maps-40-data",
+   "period": {"en": "Baseline 1979-2019", "fr": "Référence 1979-2019"},
+   "unit": {"en": "score 0 (low) - 5 (extremely high)", "fr": "score 0 (faible) - 5 (extrêmement élevé)"},
+   "scale": {"type": "classes", "classes": "aqueduct"},
+   "caveat": {"en": "Scores are WRI's own 0-5 classes, averaged over the river basins that overlap the commune. Basins are much larger than communes, so neighbouring communes often share a value.", "fr": "Les scores sont les classes 0-5 du WRI, moyennées sur les bassins qui recoupent la commune. Les bassins sont bien plus grands que les communes : des communes voisines ont souvent la même valeur."}
+  },
+  "cckp": {
+   "kind": "cckp",
+   "dataset": "CMIP6 multi-model ensemble median",
+   "provider": "World Bank Climate Change Knowledge Portal (CCKP)",
+   "resolution": {"en": "0.25° (~28 km)", "fr": "0,25° (~28 km)"},
+   "source_url": "https://climateknowledgeportal.worldbank.org",
+   "period": {"en": "2040-2059 and 2080-2099 under SSP1-2.6, SSP2-4.5 and SSP5-8.5, change from 1995-2014", "fr": "2040-2059 et 2080-2099 selon SSP1-2.6, SSP2-4.5 et SSP5-8.5, écart à 1995-2014"}
+  },
+  "thinkhazard": {
+   "kind": "single",
+   "direction": "higher_is_worse",
+   "decimals": 0,
+   "dataset": "ThinkHazard! hazard levels",
+   "provider": "GFDRR / World Bank ThinkHazard!",
+   "resolution": {"en": "Prefecture (GAUL admin-2)", "fr": "Préfecture (GAUL admin-2)"},
+   "source_url": "https://thinkhazard.org",
+   "period": {"en": "Current hazard (screening level)", "fr": "Aléa actuel (niveau de criblage)"},
+   "unit": {"en": "level 1 (very low) - 4 (high)", "fr": "niveau 1 (très faible) - 4 (élevé)"},
+   "scale": {"type": "levels", "classes": "thinkhazard"},
+   "question": {"en": "Does {name} need to be considered in this area?", "fr": "Faut-il tenir compte de l'aléa « {name} » dans cette zone ?"},
+   "read": {"en": "4 high, 3 medium, 2 low, 1 very low. High means damaging events are expected in the coming years. The level belongs to the prefecture that covers most of the commune, so every commune of a prefecture shows the same value.", "fr": "4 élevé, 3 moyen, 2 faible, 1 très faible. Élevé signifie que des événements dommageables sont attendus dans les prochaines années. Le niveau est celui de la préfecture qui couvre la plus grande part de la commune : toutes les communes d'une préfecture ont la même valeur."},
+   "caption": {"en": "ThinkHazard! level for {name} in the prefecture (4 high, 3 medium, 2 low, 1 very low).", "fr": "Niveau ThinkHazard! « {name} » de la préfecture (4 élevé, 3 moyen, 2 faible, 1 très faible)."},
+   "caveat": {"en": "Screening tool, not a detailed risk map: one level per prefecture.", "fr": "Outil de criblage, pas une carte de risque détaillée : un niveau par préfecture."}
+  }
+ },
+ "parameters": {
+  "cdri_flood_area": {
+   "template": "cdri",
+   "name": {"en": "River flood, 1-in-100-year: area flooded", "fr": "Crue fluviale centennale : surface inondée"},
+   "short": {"en": "River flood: area flooded", "fr": "Crue fluviale : surface inondée"},
+   "unit": {"en": "% of commune area", "fr": "% de la superficie de la commune"},
+   "decimals": 1, "direction": "higher_is_worse",
+   "scale": {"type": "sequential", "palette": "Blues", "zero": true},
+   "resolution": {"en": "Global model grid", "fr": "Grille du modèle mondial"},
+   "question": {"en": "How much of the commune would be under water in a severe (1-in-100-year) river flood, today and under future climate?", "fr": "Quelle part de la commune serait sous l'eau lors d'une crue fluviale centennale, aujourd'hui et dans le climat futur ?"},
+   "read": {"en": "Share of the commune's pixels with modelled water depth above 0 in a 100-year flood. Compare the present climate with SSP5 to see where the hazard grows.", "fr": "Part des pixels de la commune avec une hauteur d'eau modélisée supérieure à 0 lors d'une crue centennale. Comparer le climat actuel avec SSP5 montre où l'aléa augmente."},
+   "caption": {"en": "Share of commune area flooded in a 1-in-100-year river flood (CDRI/GIRI model).", "fr": "Part de la commune inondée par une crue fluviale centennale (modèle CDRI/GIRI)."},
+   "caveat": {"en": "Modelled river flooding only: no rainfall-driven or urban flash floods; local defences and small rivers are not represented.", "fr": "Crues fluviales modélisées seulement : ni inondations pluviales ni crues éclair urbaines ; les protections locales et petits cours d'eau ne sont pas représentés."}
+  },
+  "cdri_flood_depth": {
+   "template": "cdri",
+   "name": {"en": "River flood, 1-in-100-year: mean depth where flooded", "fr": "Crue fluviale centennale : hauteur moyenne là où il y a inondation"},
+   "short": {"en": "River flood: mean depth", "fr": "Crue fluviale : hauteur moyenne"},
+   "unit": {"en": "m", "fr": "m"},
+   "decimals": 2, "direction": "higher_is_worse",
+   "scale": {"type": "sequential", "palette": "Blues", "zero": true},
+   "resolution": {"en": "Global model grid", "fr": "Grille du modèle mondial"},
+   "question": {"en": "Where the commune floods in a 1-in-100-year flood, how deep is the water?", "fr": "Là où la commune est inondée par une crue centennale, quelle est la hauteur d'eau ?"},
+   "read": {"en": "Average depth over the flooded part of the commune only (0 where nothing floods). Read it with the flooded area: large and deep is the priority.", "fr": "Hauteur moyenne sur la seule partie inondée (0 si rien n'est inondé). À lire avec la surface inondée : étendue et profonde est prioritaire."},
+   "caption": {"en": "Mean water depth over the flooded part of the commune, 1-in-100-year river flood (CDRI/GIRI).", "fr": "Hauteur d'eau moyenne sur la partie inondée, crue fluviale centennale (CDRI/GIRI)."},
+   "caveat": {"en": "Average over the flooded part only.", "fr": "Moyenne sur la seule partie inondée."}
+  },
+  "cdri_landslide_high": {
+   "template": "cdri",
+   "name": {"en": "Rain-triggered landslide susceptibility: high or very high", "fr": "Susceptibilité aux glissements de terrain : élevée ou très élevée"},
+   "short": {"en": "Landslide: high susceptibility", "fr": "Glissement : susceptibilité élevée"},
+   "unit": {"en": "% of commune area", "fr": "% de la superficie de la commune"},
+   "decimals": 1, "direction": "higher_is_worse",
+   "scale": {"type": "sequential", "palette": "YlOrBr", "zero": true},
+   "resolution": {"en": "~90 m", "fr": "~90 m"},
+   "question": {"en": "How much of the commune is highly susceptible to rain-triggered landslides?", "fr": "Quelle part de la commune est très exposée aux glissements de terrain déclenchés par la pluie ?"},
+   "read": {"en": "Share of the commune in susceptibility class 4 (high) or 5 (very high). Useful for road and settlement planning in the Fouta Djallon and the forest highlands.", "fr": "Part de la commune en classe 4 (élevée) ou 5 (très élevée). Utile pour planifier routes et habitat dans le Fouta Djallon et les hauts plateaux forestiers."},
+   "caption": {"en": "Share of commune in high or very high landslide susceptibility (CDRI/GIRI, ~90 m).", "fr": "Part de la commune en susceptibilité élevée ou très élevée aux glissements (CDRI/GIRI, ~90 m)."},
+   "caveat": {"en": "Susceptibility (slopes, soils and rain), not observed landslides.", "fr": "Susceptibilité (pentes, sols, pluie), pas des glissements observés."}
+  },
+  "cdri_landslide_class": {
+   "template": "cdri",
+   "name": {"en": "Rain-triggered landslide susceptibility: average class", "fr": "Susceptibilité aux glissements de terrain : classe moyenne"},
+   "short": {"en": "Landslide: average class", "fr": "Glissement : classe moyenne"},
+   "unit": {"en": "class 1 (very low) - 5 (very high)", "fr": "classe 1 (très faible) - 5 (très élevée)"},
+   "decimals": 2, "direction": "higher_is_worse",
+   "scale": {"type": "fixed", "palette": "YlOrBr", "breaks": [1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5]},
+   "resolution": {"en": "~90 m", "fr": "~90 m"},
+   "question": {"en": "On average, how landslide-susceptible is the commune?", "fr": "En moyenne, quelle est la susceptibilité de la commune aux glissements de terrain ?"},
+   "read": {"en": "Area-weighted average class, 1 very low to 5 very high. Secondary to the high-susceptibility share: an average hides mixtures.", "fr": "Classe moyenne pondérée par la surface, de 1 très faible à 5 très élevée. Secondaire par rapport à la part en susceptibilité élevée : une moyenne masque les mélanges."},
+   "caption": {"en": "Average landslide susceptibility class (1-5, CDRI/GIRI).", "fr": "Classe moyenne de susceptibilité aux glissements (1-5, CDRI/GIRI)."},
+   "caveat": {"en": "3.0 can mean 'all medium' or 'half low, half very high'.", "fr": "3,0 peut signifier « tout moyen » ou « moitié faible, moitié très élevée »."}
+  },
+  "cdri_drought_sma": {
+   "template": "cdri",
+   "name": {"en": "Agricultural drought, 1-in-25-year magnitude (soil moisture)", "fr": "Sécheresse agricole d'occurrence 25 ans (humidité du sol)"},
+   "short": {"en": "Drought (soil moisture)", "fr": "Sécheresse (humidité du sol)"},
+   "unit": {"en": "standardised soil-moisture anomaly", "fr": "anomalie standardisée d'humidité du sol"},
+   "decimals": 2, "direction": "higher_is_worse",
+   "scale": {"type": "sequential", "palette": "Oranges"},
+   "resolution": {"en": "Global model grid", "fr": "Grille du modèle mondial"},
+   "question": {"en": "How severe is a 1-in-25-year soil-moisture drought, now and in the future?", "fr": "Quelle est la gravité d'une sécheresse d'humidité du sol d'occurrence 25 ans, aujourd'hui et demain ?"},
+   "read": {"en": "Unitless index: compare communes or scenarios, not amounts of water. Higher means a more severe drought once in 25 years.", "fr": "Indice sans unité : comparer des communes ou des scénarios, pas des quantités d'eau. Plus élevé = sécheresse plus sévère une fois tous les 25 ans."},
+   "caption": {"en": "1-in-25-year soil-moisture drought magnitude (SMA, unitless, CDRI/GIRI).", "fr": "Magnitude de la sécheresse d'humidité du sol d'occurrence 25 ans (SMA, sans unité, CDRI/GIRI)."},
+   "caveat": {"en": "Unitless index.", "fr": "Indice sans unité."}
+  },
+  "gfd_flooded_area": {
+   "name": {"en": "Observed flooding 2000-2018", "fr": "Inondations observées 2000-2018"},
+   "unit": {"en": "% of commune area", "fr": "% de la superficie de la commune"},
+   "decimals": 2, "kind": "single", "direction": "higher_is_worse",
+   "scale": {"type": "sequential", "palette": "Blues", "zero": true},
+   "period": {"en": "2000-2018, all mapped flood events", "fr": "2000-2018, tous les événements cartographiés"},
+   "dataset": "Global Flood Database v1 (MODIS flood events)",
+   "provider": "Cloud to Street / Tellman et al. 2021",
+   "resolution": {"en": "250 m (MODIS)", "fr": "250 m (MODIS)"},
+   "source_url": "https://developers.google.com/earth-engine/datasets/catalog/GLOBAL_FLOOD_DB_MODIS_EVENTS_V1",
+   "question": {"en": "Which communes have actually been flooded by large recorded floods?", "fr": "Quelles communes ont réellement été inondées par de grandes crues enregistrées ?"},
+   "read": {"en": "Share of the commune seen flooded at least once by a mapped large flood (permanent water excluded). It is the ground truth for the modelled flood layers. Zero does not mean flood-free.", "fr": "Part de la commune vue inondée au moins une fois par une grande crue cartographiée (eaux permanentes exclues). C'est la référence observée des couches modélisées. Zéro ne veut pas dire sans inondation."},
+   "caption": {"en": "Share of commune seen flooded in large mapped flood events, 2000-2018 (Global Flood Database, MODIS 250 m).", "fr": "Part de la commune vue inondée lors de grandes crues cartographiées, 2000-2018 (Global Flood Database, MODIS 250 m)."},
+   "caveat": {"en": "Only large floods seen through clouds: small or short floods are missed, so flooding is underestimated.", "fr": "Seules les grandes crues vues à travers les nuages : les crues petites ou brèves manquent, l'inondation est sous-estimée."}
+  },
+  "jrc_surface_water_extent": {
+   "template": "jrc",
+   "name": {"en": "Surface water ever present 1984-2021", "fr": "Eaux de surface présentes au moins une fois 1984-2021"},
+   "short": {"en": "Surface water ever present", "fr": "Eaux de surface (au moins une fois)"},
+   "decimals": 2, "direction": "neutral",
+   "scale": {"type": "fixed", "palette": "PuBu", "breaks": [0, 0.1, 0.5, 1, 2, 5, 10, 20], "extend_high": true},
+   "question": {"en": "Where is there surface water: rivers, lakes, reservoirs, estuaries, seasonal floodplains?", "fr": "Où se trouvent les eaux de surface : fleuves, lacs, réservoirs, estuaires, plaines inondables saisonnières ?"},
+   "read": {"en": "Context layer, not a risk score: share of the commune detected as water at least once. Class breaks are weighted to low values so inland differences show.", "fr": "Couche de contexte, pas un score de risque : part de la commune détectée en eau au moins une fois. Les classes privilégient les faibles valeurs pour montrer les différences à l'intérieur du pays."},
+   "caption": {"en": "Share of the commune seen under water at least once, 1984-2021 (JRC Global Surface Water, Landsat 30 m).", "fr": "Part de la commune vue sous l'eau au moins une fois, 1984-2021 (JRC Global Surface Water, Landsat 30 m)."},
+   "caveat": {"en": "Streams narrower than ~30 m or under forest are not seen (many zeros in Labé and N'Zérékoré); coastal communes include estuary and sea water.", "fr": "Les cours d'eau de moins de ~30 m ou sous forêt ne sont pas vus (beaucoup de zéros à Labé et N'Zérékoré) ; les communes côtières incluent estuaire et mer."}
+  },
+  "jrc_surface_water_gain": {
+   "template": "jrc",
+   "name": {"en": "New surface water 1984-2021", "fr": "Nouvelles eaux de surface 1984-2021"},
+   "short": {"en": "New surface water", "fr": "Nouvelles eaux de surface"},
+   "decimals": 3, "direction": "higher_is_worse",
+   "scale": {"type": "fixed", "palette": "PuBu", "breaks": [0, 0.01, 0.05, 0.1, 0.25, 0.5, 1, 2], "extend_high": true},
+   "question": {"en": "Where has new water appeared since 1984 (reservoirs, wider floodplains)?", "fr": "Où de nouvelles eaux sont-elles apparues depuis 1984 (réservoirs, plaines inondables élargies) ?"},
+   "read": {"en": "Share of the commune that became new permanent or new seasonal water. Small values are normal; reservoirs, for example on the Konkouré, stand out.", "fr": "Part de la commune devenue eau permanente ou saisonnière nouvelle. Les petites valeurs sont normales ; les réservoirs, par exemple sur le Konkouré, ressortent."},
+   "caption": {"en": "Share of the commune that became new permanent or seasonal water, 1984-2021 (JRC).", "fr": "Part de la commune devenue eau permanente ou saisonnière nouvelle, 1984-2021 (JRC)."},
+   "caveat": {"en": "Flags reservoirs and changing river dynamics; not a flood map.", "fr": "Signale réservoirs et dynamiques fluviales ; pas une carte d'inondation."}
+  },
+  "chirps_precipitation": {
+   "template": "chirps",
+   "name": {"en": "Annual rainfall", "fr": "Pluie annuelle"},
+   "unit": {"en": "mm / year", "fr": "mm / an"},
+   "decimals": 0, "kind": "years_with_normal", "direction": "neutral",
+   "scale": {"type": "sequential", "palette": "YlGnBu"},
+   "period": {"en": "2020-2025 yearly, with the 1991-2020 normal", "fr": "2020-2025 par année, avec la normale 1991-2020"},
+   "question": {"en": "How much rain fell each year, and what is normal?", "fr": "Combien de pluie est tombée chaque année, et quelle est la normale ?"},
+   "read": {"en": "Commune mean of the annual CHIRPS total. Compare a year with the 1991-2020 normal.", "fr": "Moyenne communale du cumul annuel CHIRPS. Comparer une année à la normale 1991-2020."},
+   "caption": {"en": "Annual rainfall (CHIRPS v3, ~5.5 km).", "fr": "Pluie annuelle (CHIRPS v3, ~5,5 km)."},
+   "caveat": {"en": "Annual totals: intensity and extremes are not shown.", "fr": "Cumuls annuels : ni intensité ni extrêmes."}
+  },
+  "chirps_precipitation_anomaly": {
+   "template": "chirps",
+   "name": {"en": "Annual rainfall anomaly vs the 1991-2020 normal", "fr": "Anomalie de pluie annuelle par rapport à la normale 1991-2020"},
+   "short": {"en": "Rainfall anomaly", "fr": "Anomalie de pluie"},
+   "unit": {"en": "% difference from normal", "fr": "% d'écart à la normale"},
+   "decimals": 1, "kind": "years", "direction": "neutral",
+   "scale": {"type": "diverging", "palette": "BrBG"},
+   "period": {"en": "2020-2025 yearly vs 1991-2020", "fr": "2020-2025 par année vs 1991-2020"},
+   "question": {"en": "Was a year drier or wetter than normal, and where?", "fr": "Une année a-t-elle été plus sèche ou plus humide que la normale, et où ?"},
+   "read": {"en": "Negative = drier than normal (brown), positive = wetter (green). Several negative years in a row point to emerging water stress.", "fr": "Négatif = plus sec que la normale (brun), positif = plus humide (vert). Plusieurs années négatives de suite signalent un stress hydrique naissant."},
+   "caption": {"en": "Annual rainfall vs the 1991-2020 normal, % difference (CHIRPS).", "fr": "Pluie annuelle vs normale 1991-2020, écart en % (CHIRPS)."},
+   "caveat": {"en": "Percent difference from the 30-year normal of the same commune.", "fr": "Écart en % à la normale trentenaire de la même commune."}
+  },
+  "era5_temperature": {
+   "template": "era5",
+   "name": {"en": "Mean annual air temperature (2 m)", "fr": "Température moyenne annuelle de l'air (2 m)"},
+   "short": {"en": "Mean temperature", "fr": "Température moyenne"},
+   "unit": {"en": "°C", "fr": "°C"},
+   "decimals": 1, "kind": "years_with_normal", "direction": "neutral",
+   "scale": {"type": "sequential", "palette": "YlOrRd"},
+   "period": {"en": "2020-2025 yearly, with the 1991-2020 normal", "fr": "2020-2025 par année, avec la normale 1991-2020"},
+   "question": {"en": "How hot is each commune on average, and how does 2020-2025 compare with 1991-2020?", "fr": "Quelle est la chaleur moyenne de chaque commune, et comment 2020-2025 se compare-t-il à 1991-2020 ?"},
+   "read": {"en": "Commune mean of the yearly average 2 m air temperature. The chart compares recent years with the 1991-2020 climate normal (dashed line).", "fr": "Moyenne communale de la température annuelle de l'air à 2 m. Le graphique compare les années récentes à la normale 1991-2020 (pointillés)."},
+   "caption": {"en": "Mean annual 2 m air temperature (ERA5-Land reanalysis, ~9 km).", "fr": "Température moyenne annuelle de l'air à 2 m (réanalyse ERA5-Land, ~9 km)."},
+   "caveat": {"en": "Reanalysis (model + observations), not station data; annual mean only, not heatwaves or hot days.", "fr": "Réanalyse (modèle + observations), pas des stations ; moyenne annuelle seulement, ni vagues de chaleur ni jours chauds."}
+  },
+  "era5_temperature_anomaly": {
+   "template": "era5",
+   "name": {"en": "Annual temperature anomaly vs the 1991-2020 normal", "fr": "Anomalie de température annuelle par rapport à la normale 1991-2020"},
+   "short": {"en": "Temperature anomaly", "fr": "Anomalie de température"},
+   "unit": {"en": "°C from normal", "fr": "°C d'écart à la normale"},
+   "decimals": 2, "kind": "years", "direction": "higher_is_worse",
+   "scale": {"type": "diverging", "palette": "RdBu_r"},
+   "period": {"en": "2020-2025 yearly vs 1991-2020", "fr": "2020-2025 par année vs 1991-2020"},
+   "question": {"en": "How much warmer than the 1991-2020 normal was each year?", "fr": "De combien chaque année a-t-elle été plus chaude que la normale 1991-2020 ?"},
+   "read": {"en": "Year mean minus the 1991-2020 mean of the same commune. Red is warmer, blue cooler. This is warming already observed.", "fr": "Moyenne de l'année moins la moyenne 1991-2020 de la même commune. Rouge = plus chaud, bleu = plus frais. C'est le réchauffement déjà observé."},
+   "caption": {"en": "Annual temperature minus the 1991-2020 normal, °C (ERA5-Land).", "fr": "Température annuelle moins la normale 1991-2020, °C (ERA5-Land)."},
+   "caveat": {"en": "Anomaly of the annual mean: heat extremes are not captured.", "fr": "Anomalie de la moyenne annuelle : les extrêmes de chaleur ne sont pas saisis."}
+  },
+  "modis_burned_area": {
+   "template": "modis",
+   "name": {"en": "Burned area", "fr": "Surface brûlée"},
+   "unit": {"en": "% of commune area", "fr": "% de la superficie de la commune"},
+   "decimals": 1, "kind": "years", "direction": "higher_is_worse",
+   "scale": {"type": "sequential", "palette": "YlOrRd", "zero": true},
+   "period": {"en": "2020-2025, yearly", "fr": "2020-2025, par année"},
+   "question": {"en": "What share of the commune's land burned each year?", "fr": "Quelle part des terres de la commune a brûlé chaque année ?"},
+   "read": {"en": "Share of the commune's land mapped as burned at least once in the year. Most burning in Guinea is dry-season savanna fire (November-April).", "fr": "Part des terres de la commune cartographiée comme brûlée au moins une fois dans l'année. L'essentiel des feux en Guinée sont des feux de savane de saison sèche (novembre-avril)."},
+   "caption": {"en": "Share of commune land burned at least once in the year (MODIS MCD64A1, 500 m).", "fr": "Part des terres brûlées au moins une fois dans l'année (MODIS MCD64A1, 500 m)."},
+   "caveat": {"en": "Small fires of a few hectares can be missed.", "fr": "Les petits feux de quelques hectares peuvent manquer."}
+  },
+  "modis_fire_frequency": {
+   "template": "modis",
+   "name": {"en": "Fire frequency 2001-2025", "fr": "Fréquence des feux 2001-2025"},
+   "unit": {"en": "years burned (out of 25)", "fr": "années brûlées (sur 25)"},
+   "decimals": 2, "kind": "single", "direction": "higher_is_worse",
+   "scale": {"type": "sequential", "palette": "YlOrRd", "zero": true},
+   "period": {"en": "2001-2025", "fr": "2001-2025"},
+   "question": {"en": "How often does the same land burn?", "fr": "À quelle fréquence les mêmes terres brûlent-elles ?"},
+   "read": {"en": "Average, over the commune's land, of the number of years each place burned between 2001 and 2025. Chronic burning points to long-term land degradation and to targets for fire-management programmes.", "fr": "Moyenne, sur les terres de la commune, du nombre d'années où chaque lieu a brûlé entre 2001 et 2025. Les feux chroniques signalent une dégradation durable des terres et des cibles pour la gestion des feux."},
+   "caption": {"en": "Mean number of years burned 2001-2025 (MODIS, 500 m).", "fr": "Nombre moyen d'années brûlées 2001-2025 (MODIS, 500 m)."},
+   "caveat": {"en": "Same method as FAO EarthMap 'Fire Frequency'.", "fr": "Même méthode que la « Fire Frequency » d'EarthMap (FAO)."}
+  },
+  "glad_fire_forest_loss": {
+   "name": {"en": "Forest loss due to fire", "fr": "Perte de forêt due aux feux"},
+   "unit": {"en": "ha", "fr": "ha"},
+   "decimals": 1, "kind": "years", "direction": "higher_is_worse",
+   "scale": {"type": "sequential", "palette": "YlOrRd", "zero": true},
+   "period": {"en": "2020-2025, yearly", "fr": "2020-2025, par année"},
+   "dataset": "Global forest loss due to fire",
+   "provider": "University of Maryland GLAD lab (Tyukavina et al. 2022)",
+   "resolution": {"en": "30 m (Landsat)", "fr": "30 m (Landsat)"},
+   "source_url": "https://glad.umd.edu/dataset/Fire_GFL",
+   "question": {"en": "How much forest was lost to fire each year?", "fr": "Quelle surface de forêt a été perdue à cause des feux chaque année ?"},
+   "read": {"en": "Hectares of forest loss caused by fire in the year. Absolute hectares: large communes score higher.", "fr": "Hectares de forêt perdus à cause des feux dans l'année. Valeurs absolues : les grandes communes ressortent davantage."},
+   "caption": {"en": "Forest area lost to fire (GLAD, 30 m).", "fr": "Surface de forêt perdue à cause des feux (GLAD, 30 m)."},
+   "caveat": {"en": "Forest only, not savanna; normalise by area before comparing communes.", "fr": "Forêt seulement, pas la savane ; rapporter à la surface avant de comparer."},
+   "pending": {"en": "Not produced yet: the Earth Engine export quota is exhausted; a direct GLAD download is the alternative.", "fr": "Pas encore produit : le quota d'export Earth Engine est épuisé ; un téléchargement GLAD direct est l'alternative."}
+  },
+  "firms_active_fires": {
+   "template": "firms",
+   "name": {"en": "Active fire detections", "fr": "Détections de feux actifs"},
+   "unit": {"en": "detections / year", "fr": "détections / an"},
+   "decimals": 0,
+   "question": {"en": "How much fire activity did satellites detect each year?", "fr": "Quelle activité de feux les satellites ont-ils détectée chaque année ?"},
+   "read": {"en": "Number of VIIRS vegetation-fire detections (nominal and high confidence) in the commune. Use the density to compare communes of different sizes.", "fr": "Nombre de détections VIIRS de feux de végétation (confiance nominale et élevée) dans la commune. Utiliser la densité pour comparer des communes de tailles différentes."},
+   "caption": {"en": "VIIRS active-fire detections in the year (NASA FIRMS, 375 m). Detections, not fires.", "fr": "Détections VIIRS de feux actifs dans l'année (NASA FIRMS, 375 m). Des détections, pas des feux."},
+   "caveat": {"en": "One fire is seen on several pixels and passes; not divided by area. 2025 is lower almost everywhere: check that the 2025 archive is the final file.", "fr": "Un feu est vu sur plusieurs pixels et passages ; non rapporté à la surface. 2025 est plus bas presque partout : vérifier que l'archive 2025 est définitive."}
+  },
+  "firms_fire_density": {
+   "template": "firms",
+   "name": {"en": "Active fire density", "fr": "Densité de feux actifs"},
+   "unit": {"en": "detections / 100 km² / year", "fr": "détections / 100 km² / an"},
+   "decimals": 2,
+   "question": {"en": "Where is fire activity most intense per unit area?", "fr": "Où l'activité des feux est-elle la plus intense par unité de surface ?"},
+   "read": {"en": "Fire detections divided by the commune's area, per 100 km². The fairest fire layer for ranking communes.", "fr": "Détections de feux rapportées à la superficie de la commune, pour 100 km². La couche la plus juste pour classer les communes."},
+   "caption": {"en": "VIIRS active-fire detections per 100 km² per year (NASA FIRMS).", "fr": "Détections VIIRS de feux actifs pour 100 km² par an (NASA FIRMS)."},
+   "caveat": {"en": "Divided by the whole commune area, including towns and water. 2025 is lower almost everywhere: check that the 2025 archive is the final file.", "fr": "Rapporté à toute la superficie, villes et eau comprises. 2025 est plus bas presque partout : vérifier que l'archive 2025 est définitive."}
+  },
+  "aqueduct_water_stress": {
+   "template": "aqueduct",
+   "name": {"en": "Water stress (Aqueduct score)", "fr": "Stress hydrique (score Aqueduct)"},
+   "short": {"en": "Water stress", "fr": "Stress hydrique"},
+   "kind": "aqueduct_future",
+   "period": {"en": "Baseline 1979-2019; 2030, 2050, 2080 under optimistic (SSP1-RCP2.6), business-as-usual (SSP3-RCP7.0) and pessimistic (SSP5-RCP8.5) scenarios", "fr": "Référence 1979-2019 ; 2030, 2050, 2080 selon les scénarios optimiste (SSP1-RCP2.6), tendanciel (SSP3-RCP7.0) et pessimiste (SSP5-RCP8.5)"},
+   "question": {"en": "How much of the available water is already used, and how will that change by 2030, 2050 and 2080?", "fr": "Quelle part de l'eau disponible est déjà utilisée, et comment cela évoluera-t-il d'ici 2030, 2050 et 2080 ?"},
+   "read": {"en": "Ratio of water demand to renewable supply, as WRI's 0-5 classes. The chart shows how many communes fall in each class from the baseline to 2080 under the chosen scenario.", "fr": "Rapport entre la demande en eau et la ressource renouvelable, en classes 0-5 du WRI. Le graphique montre combien de communes tombent dans chaque classe, de la référence à 2080, selon le scénario choisi."},
+   "caption": {"en": "Water stress - WRI Aqueduct 4.0 score 0 (low) - 5 (extremely high), river sub-basin average.", "fr": "Stress hydrique - score WRI Aqueduct 4.0 de 0 (faible) à 5 (extrêmement élevé), moyenne des sous-bassins."}
+  },
+  "aqueduct_drought_risk": {
+   "template": "aqueduct",
+   "name": {"en": "Drought risk (Aqueduct score)", "fr": "Risque de sécheresse (score Aqueduct)"},
+   "short": {"en": "Drought risk", "fr": "Risque de sécheresse"},
+   "unit": {"en": "score 0 (low) - 5 (high)", "fr": "score 0 (faible) - 5 (élevé)"},
+   "question": {"en": "How exposed and vulnerable is the commune to drought?", "fr": "Dans quelle mesure la commune est-elle exposée et vulnérable à la sécheresse ?"},
+   "read": {"en": "WRI drought risk combines hazard, exposure and vulnerability. Higher means more drought risk. Useful for drought preparedness and social protection targeting.", "fr": "Le risque de sécheresse du WRI combine aléa, exposition et vulnérabilité. Plus élevé = plus de risque. Utile pour la préparation et le ciblage de la protection sociale."},
+   "caption": {"en": "Drought risk - WRI Aqueduct 4.0 score 0 (low) - 5 (high), river sub-basin average.", "fr": "Risque de sécheresse - score WRI Aqueduct 4.0 de 0 (faible) à 5 (élevé), moyenne des sous-bassins."}
+  },
+  "aqueduct_riverine_flood_risk": {
+   "template": "aqueduct",
+   "name": {"en": "Riverine flood risk (Aqueduct score)", "fr": "Risque de crue fluviale (score Aqueduct)"},
+   "short": {"en": "Riverine flood risk", "fr": "Risque de crue fluviale"},
+   "question": {"en": "How many people are exposed to river floods?", "fr": "Combien de personnes sont exposées aux crues fluviales ?"},
+   "read": {"en": "WRI riverine flood risk weights the flood hazard by the population exposed, unlike a pure hazard map.", "fr": "Le risque de crue fluviale du WRI pondère l'aléa par la population exposée, contrairement à une simple carte d'aléa."},
+   "caption": {"en": "Riverine flood risk - WRI Aqueduct 4.0 score 0 (low) - 5 (extremely high), river sub-basin average.", "fr": "Risque de crue fluviale - score WRI Aqueduct 4.0 de 0 (faible) à 5 (extrêmement élevé), moyenne des sous-bassins."}
+  },
+  "aqueduct_coastal_flood_risk": {
+   "template": "aqueduct",
+   "name": {"en": "Coastal flood risk (Aqueduct score)", "fr": "Risque de submersion côtière (score Aqueduct)"},
+   "short": {"en": "Coastal flood risk", "fr": "Risque de submersion côtière"},
+   "question": {"en": "How exposed is the commune to coastal flooding?", "fr": "Dans quelle mesure la commune est-elle exposée à la submersion côtière ?"},
+   "read": {"en": "Population exposed to coastal floods. Relevant for coastal adaptation in Boké, Boffa and Dubréka; inland communes are close to 0.", "fr": "Population exposée aux submersions côtières. Pertinent pour l'adaptation côtière à Boké, Boffa et Dubréka ; les communes de l'intérieur sont proches de 0."},
+   "caption": {"en": "Coastal flood risk - WRI Aqueduct 4.0 score 0 (low) - 5 (extremely high), river sub-basin average.", "fr": "Risque de submersion côtière - score WRI Aqueduct 4.0 de 0 (faible) à 5 (extrêmement élevé), moyenne des sous-bassins."}
+  },
+  "aqueduct_interannual_variability": {
+   "template": "aqueduct",
+   "name": {"en": "Year-to-year variability of water supply (Aqueduct score)", "fr": "Variabilité interannuelle de la ressource en eau (score Aqueduct)"},
+   "short": {"en": "Year-to-year variability", "fr": "Variabilité interannuelle"},
+   "question": {"en": "How much does water supply vary from year to year?", "fr": "Dans quelle mesure la ressource en eau varie-t-elle d'une année à l'autre ?"},
+   "read": {"en": "Higher means less reliable water sources from one year to the next, and a greater need for storage.", "fr": "Plus élevé = ressources moins fiables d'une année à l'autre, et besoin accru de stockage."},
+   "caption": {"en": "Interannual variability of water supply - WRI Aqueduct 4.0 score 0 (low) - 5 (extremely high), river sub-basin average.", "fr": "Variabilité interannuelle de la ressource - score WRI Aqueduct 4.0 de 0 (faible) à 5 (extrêmement élevé), moyenne des sous-bassins."}
+  },
+  "aqueduct_seasonal_variability": {
+   "template": "aqueduct",
+   "name": {"en": "Seasonal variability of water supply (Aqueduct score)", "fr": "Variabilité saisonnière de la ressource en eau (score Aqueduct)"},
+   "short": {"en": "Seasonal variability", "fr": "Variabilité saisonnière"},
+   "question": {"en": "How much does water supply vary between seasons?", "fr": "Dans quelle mesure la ressource en eau varie-t-elle entre saisons ?"},
+   "read": {"en": "Higher means a larger gap between wet-season and dry-season supply: relevant for dry-season water planning.", "fr": "Plus élevé = écart plus grand entre saison des pluies et saison sèche : utile pour planifier l'eau en saison sèche."},
+   "caption": {"en": "Seasonal variability of water supply - WRI Aqueduct 4.0 score 0 (low) - 5 (extremely high), river sub-basin average.", "fr": "Variabilité saisonnière de la ressource - score WRI Aqueduct 4.0 de 0 (faible) à 5 (extrêmement élevé), moyenne des sous-bassins."}
+  },
+  "cckp_temperature_change": {
+   "template": "cckp",
+   "name": {"en": "Projected change in mean annual temperature", "fr": "Évolution projetée de la température moyenne annuelle"},
+   "short": {"en": "Temperature change", "fr": "Évolution de la température"},
+   "unit": {"en": "°C vs 1995-2014", "fr": "°C vs 1995-2014"},
+   "decimals": 2, "direction": "higher_is_worse",
+   "scale": {"type": "sequential", "palette": "YlOrRd"},
+   "question": {"en": "How much warmer will each commune be by 2040-2059 and 2080-2099, under low, middle and high emissions?", "fr": "De combien chaque commune se réchauffera-t-elle d'ici 2040-2059 et 2080-2099, selon des émissions faibles, moyennes ou élevées ?"},
+   "read": {"en": "Median of the CMIP6 climate models, as change from 1995-2014. All scenarios share one colour scale, so the spread between SSP1-2.6 and SSP5-8.5 shows the cost of high emissions.", "fr": "Médiane des modèles climatiques CMIP6, en écart à 1995-2014. Tous les scénarios partagent une même échelle : l'écart entre SSP1-2.6 et SSP5-8.5 montre le coût des fortes émissions."},
+   "caption": {"en": "Projected change in mean annual temperature vs 1995-2014, CMIP6 ensemble median (World Bank CCKP, ~28 km).", "fr": "Évolution projetée de la température moyenne annuelle vs 1995-2014, médiane CMIP6 (Banque mondiale CCKP, ~28 km)."},
+   "caveat": {"en": "Median of many models; individual models can be warmer or cooler. The 28 km grid means neighbouring communes share values: read it as a regional signal.", "fr": "Médiane de nombreux modèles ; certains sont plus chauds ou plus froids. La grille de 28 km donne des valeurs communes aux voisines : c'est un signal régional."}
+  },
+  "cckp_precipitation_change": {
+   "template": "cckp",
+   "name": {"en": "Projected change in annual precipitation", "fr": "Évolution projetée des précipitations annuelles"},
+   "short": {"en": "Annual rainfall change", "fr": "Évolution de la pluie annuelle"},
+   "unit": {"en": "% vs 1995-2014", "fr": "% vs 1995-2014"},
+   "decimals": 1, "direction": "neutral",
+   "scale": {"type": "diverging", "palette": "BrBG"},
+   "question": {"en": "Will it get wetter or drier?", "fr": "Le climat deviendra-t-il plus humide ou plus sec ?"},
+   "read": {"en": "Median percent change of annual rainfall from 1995-2014. Brown is drier, green wetter.", "fr": "Évolution médiane en % de la pluie annuelle par rapport à 1995-2014. Brun = plus sec, vert = plus humide."},
+   "caption": {"en": "Projected change in annual precipitation vs 1995-2014, CMIP6 ensemble median (World Bank CCKP, ~28 km).", "fr": "Évolution projetée des précipitations annuelles vs 1995-2014, médiane CMIP6 (Banque mondiale CCKP, ~28 km)."},
+   "caveat": {"en": "Models often disagree on the sign of rainfall change in West Africa: treat as indicative.", "fr": "Les modèles divergent souvent sur le signe de l'évolution des pluies en Afrique de l'Ouest : à considérer comme indicatif."}
+  },
+  "cckp_rx5day_change": {
+   "template": "cckp",
+   "name": {"en": "Projected change in the largest 5-day rainfall", "fr": "Évolution projetée du cumul maximal de pluie sur 5 jours"},
+   "short": {"en": "Largest 5-day rainfall change", "fr": "Évolution du maximum de pluie sur 5 jours"},
+   "unit": {"en": "mm vs 1995-2014", "fr": "mm vs 1995-2014"},
+   "decimals": 1, "direction": "higher_is_worse",
+   "scale": {"type": "diverging", "palette": "BrBG"},
+   "question": {"en": "Will extreme multi-day rainfall get heavier (flash-flood potential)?", "fr": "Les pluies extrêmes sur plusieurs jours deviendront-elles plus fortes (risque de crues éclair) ?"},
+   "read": {"en": "Median change of the wettest 5-day total of the year, in mm. A proxy for torrential rain and flood potential.", "fr": "Évolution médiane du cumul de pluie le plus élevé sur 5 jours dans l'année, en mm. Indicateur des pluies torrentielles et du potentiel de crue."},
+   "caption": {"en": "Projected change in the largest 5-day rainfall vs 1995-2014, CMIP6 ensemble median (World Bank CCKP, ~28 km).", "fr": "Évolution projetée du cumul maximal sur 5 jours vs 1995-2014, médiane CMIP6 (Banque mondiale CCKP, ~28 km)."},
+   "caveat": {"en": "Proxy for heavy rain, not a flood map.", "fr": "Indicateur de fortes pluies, pas une carte d'inondation."}
+  },
+  "thinkhazard_flood_river": {"template": "thinkhazard", "name": {"en": "River flood", "fr": "Inondation fluviale"}, "abbr": "FL"},
+  "thinkhazard_flood_urban": {"template": "thinkhazard", "name": {"en": "Urban flood", "fr": "Inondation urbaine"}, "abbr": "UF"},
+  "thinkhazard_flood_coastal": {"template": "thinkhazard", "name": {"en": "Coastal flood", "fr": "Inondation côtière"}, "abbr": "CF"},
+  "thinkhazard_earthquake": {"template": "thinkhazard", "name": {"en": "Earthquake", "fr": "Séisme"}, "abbr": "EQ"},
+  "thinkhazard_landslide": {"template": "thinkhazard", "name": {"en": "Landslide", "fr": "Glissement de terrain"}, "abbr": "LS"},
+  "thinkhazard_tsunami": {"template": "thinkhazard", "name": {"en": "Tsunami", "fr": "Tsunami"}, "abbr": "TS"},
+  "thinkhazard_volcano": {"template": "thinkhazard", "name": {"en": "Volcano", "fr": "Volcan"}, "abbr": "VO"},
+  "thinkhazard_cyclone": {"template": "thinkhazard", "name": {"en": "Cyclone", "fr": "Cyclone"}, "abbr": "CY"},
+  "thinkhazard_water_scarcity": {"template": "thinkhazard", "name": {"en": "Water scarcity", "fr": "Pénurie d'eau"}, "abbr": "DG"},
+  "thinkhazard_extreme_heat": {"template": "thinkhazard", "name": {"en": "Extreme heat", "fr": "Chaleur extrême"}, "abbr": "EH"},
+  "thinkhazard_wildfire": {"template": "thinkhazard", "name": {"en": "Wildfire", "fr": "Feux de forêt"}, "abbr": "WF"}
+ },
+ "tabs": [
+  {"id": "overview"},
+  {
+   "id": "observed",
+   "sections": [
+    {
+     "title": {"en": "Heat", "fr": "Chaleur"},
+     "cards": [
+      {"id": "temperature", "params": ["era5_temperature", "era5_temperature_anomaly"], "chart": "trend",
+       "title": {"en": "Temperature", "fr": "Température"},
+       "question": {"en": "How hot is each commune, and how much warmer than the 1991-2020 normal were recent years?", "fr": "Quelle est la chaleur de chaque commune, et de combien les années récentes ont-elles dépassé la normale 1991-2020 ?"}},
+      {"id": "rainfall", "params": ["chirps_precipitation", "chirps_precipitation_anomaly"], "chart": "trend",
+       "title": {"en": "Rainfall", "fr": "Pluviométrie"},
+       "question": {"en": "How much rain fell each year, and was it drier or wetter than normal?", "fr": "Combien de pluie est tombée chaque année, et était-ce plus sec ou plus humide que la normale ?"}}
+     ]
+    },
+    {
+     "title": {"en": "Fire", "fr": "Feux"},
+     "cards": [
+      {"id": "fire_activity", "params": ["firms_fire_density", "firms_active_fires", "modis_burned_area", "glad_fire_forest_loss"], "chart": "trend",
+       "title": {"en": "Fire activity", "fr": "Activité des feux"},
+       "question": {"en": "Where are fires most intense, and how has fire activity changed since 2020?", "fr": "Où les feux sont-ils les plus intenses, et comment l'activité a-t-elle évolué depuis 2020 ?"}},
+      {"id": "fire_frequency", "params": ["modis_fire_frequency"], "chart": "ranking",
+       "title": {"en": "Recurring fires", "fr": "Feux récurrents"},
+       "question": {"en": "Where does the same land burn again and again?", "fr": "Où les mêmes terres brûlent-elles encore et encore ?"}}
+     ]
+    },
+    {
+     "title": {"en": "Floods and surface water", "fr": "Inondations et eaux de surface"},
+     "cards": [
+      {"id": "floods_observed", "params": ["gfd_flooded_area", "jrc_surface_water_extent", "jrc_surface_water_gain"], "chart": "ranking",
+       "title": {"en": "Observed floods and surface water", "fr": "Inondations observées et eaux de surface"},
+       "question": {"en": "Which communes have a track record of floods, and where is water present?", "fr": "Quelles communes ont déjà connu des inondations, et où l'eau est-elle présente ?"}}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "projections",
+   "sections": [
+    {
+     "title": {"en": "Climate projections (CMIP6)", "fr": "Projections climatiques (CMIP6)"},
+     "cards": [
+      {"id": "proj_temperature", "params": ["cckp_temperature_change"], "chart": "scenarios",
+       "title": {"en": "Future warming", "fr": "Réchauffement futur"},
+       "question": {"en": "How much warmer will each commune be, under low, middle and high emissions?", "fr": "De combien chaque commune se réchauffera-t-elle, selon des émissions faibles, moyennes ou élevées ?"}},
+      {"id": "proj_rainfall", "params": ["cckp_precipitation_change", "cckp_rx5day_change"], "chart": "scenarios",
+       "title": {"en": "Future rainfall", "fr": "Pluies futures"},
+       "question": {"en": "Will it get wetter or drier, and will heavy rain get heavier?", "fr": "Le climat sera-t-il plus humide ou plus sec, et les fortes pluies plus intenses ?"}}
+     ]
+    },
+    {
+     "title": {"en": "Water and hazard projections", "fr": "Projections de l'eau et des aléas"},
+     "cards": [
+      {"id": "proj_water_stress", "params": ["aqueduct_water_stress"], "chart": "classes_time",
+       "title": {"en": "Future water stress", "fr": "Stress hydrique futur"},
+       "question": {"en": "Where is water already stressed, and where will it get worse by 2030, 2050 and 2080?", "fr": "Où l'eau est-elle déjà sous tension, et où la situation s'aggravera-t-elle d'ici 2030, 2050 et 2080 ?"}},
+      {"id": "proj_hazards", "params": ["cdri_flood_area", "cdri_flood_depth", "cdri_drought_sma", "cdri_landslide_high", "cdri_landslide_class"], "chart": "scenarios",
+       "title": {"en": "Flood, drought and landslide hazard, today and in the future", "fr": "Aléas inondation, sécheresse et glissement, aujourd'hui et demain"},
+       "question": {"en": "How do severe floods, droughts and landslide susceptibility change between the present climate and SSP1 or SSP5?", "fr": "Comment les crues sévères, les sécheresses et la susceptibilité aux glissements évoluent-elles entre le climat actuel et SSP1 ou SSP5 ?"}}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "screening",
+   "sections": [
+    {
+     "title": {"en": "Water risk (WRI Aqueduct)", "fr": "Risques liés à l'eau (WRI Aqueduct)"},
+     "cards": [
+      {"id": "water_risk", "params": ["aqueduct_drought_risk", "aqueduct_riverine_flood_risk", "aqueduct_coastal_flood_risk", "aqueduct_interannual_variability", "aqueduct_seasonal_variability"], "chart": "classes_region",
+       "title": {"en": "Water risk", "fr": "Risques liés à l'eau"},
+       "question": {"en": "Which communes face high drought, flood or water-supply risk today?", "fr": "Quelles communes font face aujourd'hui à un risque élevé de sécheresse, d'inondation ou de pénurie d'eau ?"}},
+      {"id": "hazard_levels", "params": ["thinkhazard_flood_river", "thinkhazard_flood_urban", "thinkhazard_flood_coastal", "thinkhazard_water_scarcity", "thinkhazard_extreme_heat", "thinkhazard_wildfire", "thinkhazard_landslide", "thinkhazard_earthquake", "thinkhazard_tsunami", "thinkhazard_volcano", "thinkhazard_cyclone"], "chart": "levels",
+       "title": {"en": "Hazard screening (ThinkHazard!)", "fr": "Criblage des aléas (ThinkHazard!)"},
+       "question": {"en": "Which hazards need to be considered where?", "fr": "Quels aléas faut-il prendre en compte, et où ?"}}
+     ]
+    }
+   ]
+  },
+  {"id": "methods"}
+ ]
+}

@@ -9,6 +9,7 @@
   "communes": "Communes",
   "prefectures": "Préfectures",
   "assessments": "Diagnostics",
+  "climate": "Risque climatique",
   "data": "Données et méthode",
   "releases": "Notes de version"
  },
@@ -319,7 +320,8 @@
    "questionsTitle": "Questions de second tour",
    "questionsLead": "Questions simples générées à partir des lacunes de ce rapport, à poser à la commune.",
    "why": "Posée parce que"
-  }
+  },
+  "climateProfile": "Profil de risque climatique →"
  },
  "prefectures": {
   "title": "Préfectures",
@@ -412,6 +414,168 @@
     "unique": "Texte propre à la commune (médiane)"
    },
    "note": "Les rapports composés surtout de photographies obtiennent un indice faible car les mesures textuelles ne lisent pas les images. L'indice sert à cibler le suivi, non à classer les communes."
+  }
+ },
+ "climate": {
+  "title": "Risque climatique",
+  "lead": "Aléas climatiques, tendances observées et projections pour chaque commune, issus des tables climat de l'Outil de développement local. Chaque valeur provient directement de sa source et est résumée par commune.",
+  "displayOnly": "Affichage seulement : ces couches ne sont pas combinées en score et n'alimentent aucun indicateur de l'ODL.",
+  "region": "Région",
+  "allRegions": "Toutes les régions",
+  "commune": "Commune",
+  "communePlaceholder": "Chercher une commune ou cliquer sur une carte",
+  "layersAvailable": "{n} couches climat disponibles sur {m}",
+  "hasData": "valeurs dans {n} couches sur {m}",
+  "tabs": {
+   "overview": "Vue d'ensemble",
+   "observed": "Observé (historique)",
+   "projections": "Projections",
+   "screening": "Criblage des risques",
+   "methods": "Données et méthode"
+  },
+  "tabLeads": {
+   "observed": "Ce que les satellites et la réanalyse ont enregistré : valeurs annuelles 2020-2025, comparées à la normale 1991-2020 quand elle existe, et périodes d'observation plus longues.",
+   "projections": "Comment le climat et les ressources en eau devraient évoluer selon des scénarios d'émissions faibles, moyennes et élevées. Tous les scénarios d'une couche partagent la même échelle de couleurs.",
+   "screening": "Niveaux actuels de risque et de criblage des aléas du WRI Aqueduct et de ThinkHazard!, pour repérer les aléas à prendre en compte et où."
+  },
+  "indicator": "Indicateur",
+  "year": "Année",
+  "scenario": "Scénario",
+  "period": "Période",
+  "optionPending": "{name} (en attente)",
+  "optionNoData": "{name} (pas de données pour la Guinée)",
+  "howToRead": "Comment lire",
+  "savePng": "Enregistrer la carte (PNG)",
+  "saveChart": "Enregistrer le graphique (PNG)",
+  "downloadCsv": "Télécharger le CSV",
+  "attribution": "Limites : OCHA COD-AB",
+  "status": {
+   "available": "Disponible",
+   "pending": "En attente",
+   "no_data": "Pas de données pour la Guinée"
+  },
+  "noDataNote": "La table existe mais la source n'a aucune valeur pour la Guinée.",
+  "pendingTitle": "Données pas encore disponibles",
+  "pendingCompact": "Autres couches de cette carte",
+  "pendingLead": "Ces couches sont prévues. Elles apparaîtront ici automatiquement dès que le pipeline aura écrit leurs tables.",
+  "national": "Guinée",
+  "noData": "Pas de données",
+  "noValue": "Aucune valeur dans cette source",
+  "noOutline": "Cette commune n'a pas de contour dans la couche des limites (créée après le découpage de 2016) : les sources cartographiques n'ont pas de valeur pour elle.",
+  "noValueReason": "La source n'a pas de valeur pour cette commune.",
+  "legendUnit": "Unité : {unit}",
+  "legendCounts": "nombre de communes par classe",
+  "whatItIs": "Ce que la couche montre",
+  "periodLabel": "Période et scénarios",
+  "resolution": "Résolution",
+  "caveat": "Limite",
+  "source": "Source",
+  "medianLabel": "médiane nationale",
+  "medianLevel": "niveau le plus fréquent",
+  "nationalLine": "{period} : {n} communes avec une valeur, de {min} à {max} {unit}. Choisir une commune dans la liste ou sur la carte pour la comparer.",
+  "rankLine": "{period} : rang {rank} sur {n} communes (1 = la plus élevée)",
+  "regionAvg": "moyenne de la région {region} {value}",
+  "nationalMedian": "médiane nationale {value}",
+  "levelLine": "{period} : niveau de la préfecture de {prefecture}, commun à toutes ses communes. {n} communes sur {total} ont ce niveau.",
+  "chart": {
+   "titles": {
+    "trend": "Valeurs annuelles 2020-2025 : médiane et dispersion nationales, région et commune",
+    "scenarios": "Par scénario : médiane nationale (barres), 10e-90e centile des communes (moustaches), commune choisie (losange)",
+    "classes_time": "Communes par classe de stress hydrique, de la référence à 2080 - {scenario} ({scope})",
+    "classes_region": "Communes par classe et par région - {period}",
+    "levels": "Communes par niveau d'aléa, tous les aléas ThinkHazard! ({scope})",
+    "ranking": "Valeurs les plus élevées - {period} ({scope})"
+   },
+   "band": "10e-90e centile des communes",
+   "nationalMedian": "Médiane nationale",
+   "regionAverage": "Moyenne {region}",
+   "normal": "Normale 1991-2020",
+   "communes": "communes",
+   "nCommunes": "Nombre de communes"
+  },
+  "overview": {
+   "tiles": {
+    "communes": "Communes avec valeurs",
+    "communesSub": "sur {n} du répertoire",
+    "layers": "Couches disponibles",
+    "layersSub": "sur {n} tables climat",
+    "pending": "Couches en attente",
+    "pendingSub": "affichées dès leur production",
+    "noData": "Sans données (Guinée)",
+    "noDataSub": "ThinkHazard! volcan, cyclone",
+    "latest": "Dernière année observée",
+    "latestSub": "ERA5-Land, MODIS, FIRMS",
+    "noOutline": "Communes sans contour",
+    "noOutlineSub": "listées, non dessinées"
+   },
+   "profileTitle": "Profil climatique de la commune",
+   "profileLead": "Toutes les couches disponibles pour la commune choisie, avec sa position parmi toutes les communes. Les unités diffèrent : comparer les positions, pas les nombres.",
+   "profileEmpty": "Choisir une commune dans la liste ci-dessus, ou cliquer dessus sur une carte, pour voir sa valeur pour chaque couche climat.",
+   "higherThan": "plus élevée que {p} % des communes",
+   "cols": {
+    "layer": "Couche",
+    "period": "Période",
+    "value": "Valeur",
+    "position": "Position parmi les communes",
+    "prefecture": "Préfecture"
+   },
+   "openCommune": "Ouvrir la page de la commune →",
+   "statusTitle": "Disponibilité des données",
+   "statusLead": "État des 37 tables climat au dernier passage du pipeline. Les couches en attente apparaissent automatiquement quand leurs tables sont écrites.",
+   "matrixTitle": "Profil des aléas par préfecture (ThinkHazard!)",
+   "matrixLead": "ThinkHazard! fixe un niveau de criblage par préfecture : toutes les communes d'une préfecture le partagent. La dernière colonne compte les aléas de niveau moyen ou élevé : un résumé d'affichage, pas un score.",
+   "mediumHigh": "Moyen ou élevé"
+  },
+  "methods": {
+   "title": "Données et méthode",
+   "sourceLabel": "Source de données actuelle :",
+   "displayOnly": "Affichage seulement : les couches climat sont présentées telles que publiées par chaque source ; elles ne sont jamais combinées en score ni utilisées dans un indicateur de l'ODL.",
+   "join": "Chaque table a une ligne par commune, identifiée par la région et le nom de la commune (NAM_1 + NAM_2). La table ldt_boundaries_admin2_guinea_lookup donne à chaque clé son code communal 2025, qui la relie au répertoire des communes et à son polygone.",
+   "nulls": "Une cellule vide signifie que la source n'a pas de valeur (hors données, sans contour ou classe « pas de données ») ; elle est affichée « Pas de données », jamais 0. Exception : les détections de feux, où 0 détection est un vrai 0.",
+   "scales": "Les données maillées sont moyennées sur la commune, les scores de bassin (Aqueduct) pondérés par la surface, les détections de feux comptées, et les niveaux ThinkHazard! viennent de la préfecture qui couvre la plus grande part de la commune. Toutes les années, scénarios et périodes d'une couche partagent la même échelle de couleurs.",
+   "resolution": "Les sources grossières (bassins Aqueduct, grille CMIP6 de 28 km, préfectures ThinkHazard!) donnent la même valeur à des communes voisines : ce sont des signaux régionaux.",
+   "catalogTitle": "Couches climat",
+   "cols": {
+    "layer": "Couche et limite",
+    "source": "Source",
+    "period": "Période",
+    "resolution": "Résolution",
+    "unit": "Unité",
+    "status": "État",
+    "table": "Table Unity Catalog",
+    "code2025": "Code 2025"
+   },
+   "outlinesTitle": "{n} communes sans contour",
+   "outlinesText": "Ces communes du répertoire n'ont pas de polygone dans la couche des limites : elles ne peuvent pas être dessinées et les sources cartographiques n'ont pas de valeur pour elles. Elles restent dans la liste des communes et dans les CSV."
+  },
+  "csv": {
+   "code": "Code commune",
+   "code2025": "Code 2025",
+   "commune": "Commune",
+   "prefecture": "Préfecture",
+   "region": "Région"
+  },
+  "csvNote": "Affichage seulement. Table Unity Catalog :",
+  "variants": {
+   "mean_2020_2025": "Moyenne 2020-2025",
+   "normal_1991_2020": "Normale 1991-2020",
+   "baseline": "Référence 1979-2019",
+   "opt": "Optimiste (SSP1-RCP2.6)",
+   "bau": "Tendanciel (SSP3-RCP7.0)",
+   "pes": "Pessimiste (SSP5-RCP8.5)",
+   "opt_short": "Optimiste",
+   "bau_short": "Tendanciel",
+   "pes_short": "Pessimiste",
+   "ssp126": "SSP1-2.6 (émissions faibles)",
+   "ssp245": "SSP2-4.5 (intermédiaire)",
+   "ssp585": "SSP5-8.5 (émissions très élevées)",
+   "ssp126_short": "SSP1-2.6",
+   "ssp245_short": "SSP2-4.5",
+   "ssp585_short": "SSP5-8.5",
+   "existing": "Climat actuel",
+   "ssp1_lower": "SSP1, borne basse (émissions faibles)",
+   "ssp5_upper": "SSP5, borne haute (émissions élevées)",
+   "level": "Actuel (niveau de criblage)"
   }
  },
  "data": {
