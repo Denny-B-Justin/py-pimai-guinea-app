@@ -447,7 +447,10 @@ table.data tr:hover td { background: var(--hover); }
 .w-commune { width: 22rem; max-width: 100%; }
 .w-select { width: 12.5rem; max-width: 100%; }
 .w-indicator { width: 19rem; max-width: 100%; }
-.clim-display-only { margin-left: auto; max-width: 24rem; }
+.w-jump { width: 22rem; max-width: 100%; margin-left: auto; }
+.clim-jump-group { font-size: 0.6875rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--color-accent3); }
+.clim-jump-item { padding-left: 0.5rem; }
+#clim-jump .Select-option.is-disabled { cursor: default; background: var(--color-surface) !important; }
 .clim-tabs { display: flex; flex-wrap: wrap; gap: 0.25rem; margin: 1.25rem 0 0.25rem; border-bottom: 1px solid var(--border); }
 .clim-tab {
   margin-bottom: -1px; padding: 0.625rem 1rem; border-bottom: 2px solid transparent;
@@ -461,7 +464,13 @@ table.data tr:hover td { background: var(--hover); }
 .clim-grid { display: grid; gap: 1.25rem; align-items: start; }
 @media (min-width: 1100px) { .clim-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
-.clim-card { padding: 1.25rem; min-width: 0; }
+.clim-card { padding: 1.25rem; min-width: 0; scroll-margin-top: 5rem; }
+.clim-flash { animation: clim-flash 1.8s ease-out; }
+@keyframes clim-flash {
+  0%, 30% { box-shadow: 0 0 0 2px var(--color-accent3), 0 0 24px rgba(100, 203, 214, 0.35); }
+  100% { box-shadow: 0 0 0 0 rgba(100, 203, 214, 0); }
+}
+.clim-about li { color: var(--color-text); }
 .clim-card-title { font-size: 1.25rem; line-height: 1.75rem; font-weight: 700; color: #fff; }
 .clim-card-question { margin-top: 0.25rem; color: var(--color-muted); font-size: 0.9375rem; line-height: 1.375rem; max-width: 40rem; }
 .clim-card-controls { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1rem; }
@@ -509,7 +518,6 @@ table.data tr:hover td { background: var(--hover); }
 .clim-pending.compact { margin-top: 0; padding: 0.625rem 0.75rem; }
 .clim-pending-list { margin-top: 0.625rem; display: grid; gap: 0.5rem; }
 .clim-pending-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 0.5rem; font-size: 0.875rem; }
-.clim-pending-note { flex-basis: 100%; }
 .clim-empty { margin-top: 1rem; border: 1px dashed var(--border); border-radius: 0.375rem; padding: 1.25rem; text-align: center; }
 
 .clim-profile-head { display: flex; align-items: center; gap: 0.5rem; margin-top: 1rem; font-size: 1rem; }

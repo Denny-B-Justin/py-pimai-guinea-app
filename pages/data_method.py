@@ -7,7 +7,6 @@ from dash import html
 from utils import constants as C
 from utils.components import chip, server_path
 from utils.content import data_dictionary
-from utils.data_access import data_source_label
 from utils.i18n import get_dictionary, tpl
 
 SOURCE_CLS = {"ocha": "chip-accent3", "piu": "chip-accent2", "derived": "chip-accent4", "codps": "chip-neutral"}
@@ -75,7 +74,7 @@ def layout(locale: str, params: dict):
     return html.Div(
         [
             html.H1(t["title"], className="page-title"),
-            html.P([t["intro"], " ", html.Span(data_source_label(), className="mono text-color"), "."], className="muted mt-2"),
+            html.P(t["intro"], className="muted mt-2"),
             _h(t["units"]),
             html.P(t["unitsText"], className="muted mt-2"),
             _h(t["assessments"]),

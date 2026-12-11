@@ -418,12 +418,13 @@
  },
  "climate": {
   "title": "Risque climatique",
-  "lead": "Aléas climatiques, tendances observées et projections pour chaque commune, issus des tables climat de l'Outil de développement local. Chaque valeur provient directement de sa source et est résumée par commune.",
-  "displayOnly": "Affichage seulement : ces couches ne sont pas combinées en score et n'alimentent aucun indicateur de l'ODL.",
+  "lead": "Aléas climatiques, tendances observées et projections pour chaque commune de Guinée, issus de sources climatiques internationales reconnues : observations satellitaires, modèles climatiques et outils mondiaux de criblage des risques.",
   "region": "Région",
   "allRegions": "Toutes les régions",
   "commune": "Commune",
   "communePlaceholder": "Chercher une commune ou cliquer sur une carte",
+  "jumpTo": "Aller à",
+  "jumpPlaceholder": "Chercher un thème, p. ex. vagues de chaleur",
   "layersAvailable": "{n} couches climat disponibles sur {m}",
   "hasData": "valeurs dans {n} couches sur {m}",
   "tabs": {
@@ -454,15 +455,12 @@
    "pending": "En attente",
    "no_data": "Pas de données pour la Guinée"
   },
-  "noDataNote": "La table existe mais la source n'a aucune valeur pour la Guinée.",
   "pendingTitle": "Données pas encore disponibles",
   "pendingCompact": "Autres couches de cette carte",
-  "pendingLead": "Ces couches sont prévues. Elles apparaîtront ici automatiquement dès que le pipeline aura écrit leurs tables.",
+  "pendingLead": "Ces couches sont en préparation et apparaîtront ici dès qu'elles seront disponibles.",
   "national": "Guinée",
   "noData": "Pas de données",
-  "noValue": "Aucune valeur dans cette source",
-  "noOutline": "Cette commune n'a pas de contour dans la couche des limites (créée après le découpage de 2016) : les sources cartographiques n'ont pas de valeur pour elle.",
-  "noValueReason": "La source n'a pas de valeur pour cette commune.",
+  "noValue": "Aucune valeur disponible pour cette commune",
   "legendUnit": "Unité : {unit}",
   "legendCounts": "nombre de communes par classe",
   "whatItIs": "Ce que la couche montre",
@@ -496,17 +494,13 @@
   "overview": {
    "tiles": {
     "communes": "Communes avec valeurs",
-    "communesSub": "sur {n} du répertoire",
+    "communesSub": "sur {n} communes",
     "layers": "Couches disponibles",
-    "layersSub": "sur {n} tables climat",
+    "layersSub": "sur {n} couches climat",
     "pending": "Couches en attente",
-    "pendingSub": "affichées dès leur production",
-    "noData": "Sans données (Guinée)",
-    "noDataSub": "ThinkHazard! volcan, cyclone",
+    "pendingSub": "ajoutées dès leur disponibilité",
     "latest": "Dernière année observée",
-    "latestSub": "ERA5-Land, MODIS, FIRMS",
-    "noOutline": "Communes sans contour",
-    "noOutlineSub": "listées, non dessinées"
+    "latestSub": "données satellitaires et climatiques"
    },
    "profileTitle": "Profil climatique de la commune",
    "profileLead": "Toutes les couches disponibles pour la commune choisie, avec sa position parmi toutes les communes. Les unités diffèrent : comparer les positions, pas les nombres.",
@@ -521,32 +515,31 @@
    },
    "openCommune": "Ouvrir la page de la commune →",
    "statusTitle": "Disponibilité des données",
-   "statusLead": "État des 37 tables climat au dernier passage du pipeline. Les couches en attente apparaissent automatiquement quand leurs tables sont écrites.",
+   "statusLead": "Couches climat présentées sur cette page. Les couches en attente seront ajoutées dès qu'elles seront disponibles.",
    "matrixTitle": "Profil des aléas par préfecture (ThinkHazard!)",
    "matrixLead": "ThinkHazard! fixe un niveau de criblage par préfecture : toutes les communes d'une préfecture le partagent. La dernière colonne compte les aléas de niveau moyen ou élevé : un résumé d'affichage, pas un score.",
    "mediumHigh": "Moyen ou élevé"
   },
   "methods": {
-   "title": "Données et méthode",
-   "sourceLabel": "Source de données actuelle :",
-   "displayOnly": "Affichage seulement : les couches climat sont présentées telles que publiées par chaque source ; elles ne sont jamais combinées en score ni utilisées dans un indicateur de l'ODL.",
-   "join": "Chaque table a une ligne par commune, identifiée par la région et le nom de la commune (NAM_1 + NAM_2). La table ldt_boundaries_admin2_guinea_lookup donne à chaque clé son code communal 2025, qui la relie au répertoire des communes et à son polygone.",
-   "nulls": "Une cellule vide signifie que la source n'a pas de valeur (hors données, sans contour ou classe « pas de données ») ; elle est affichée « Pas de données », jamais 0. Exception : les détections de feux, où 0 détection est un vrai 0.",
-   "scales": "Les données maillées sont moyennées sur la commune, les scores de bassin (Aqueduct) pondérés par la surface, les détections de feux comptées, et les niveaux ThinkHazard! viennent de la préfecture qui couvre la plus grande part de la commune. Toutes les années, scénarios et périodes d'une couche partagent la même échelle de couleurs.",
-   "resolution": "Les sources grossières (bassins Aqueduct, grille CMIP6 de 28 km, préfectures ThinkHazard!) donnent la même valeur à des communes voisines : ce sont des signaux régionaux.",
-   "catalogTitle": "Couches climat",
+   "title": "À propos des données",
+   "catalogTitle": "Couches climat et sources",
    "cols": {
-    "layer": "Couche et limite",
+    "layer": "Couche et remarque",
     "source": "Source",
     "period": "Période",
-    "resolution": "Résolution",
+    "resolution": "Niveau de détail",
     "unit": "Unité",
-    "status": "État",
-    "table": "Table Unity Catalog",
-    "code2025": "Code 2025"
+    "status": "État"
    },
-   "outlinesTitle": "{n} communes sans contour",
-   "outlinesText": "Ces communes du répertoire n'ont pas de polygone dans la couche des limites : elles ne peuvent pas être dessinées et les sources cartographiques n'ont pas de valeur pour elles. Elles restent dans la liste des communes et dans les CSV."
+   "catalogLead": "Chaque couche, l'organisme qui la publie, la période couverte et ce qu'il faut garder à l'esprit pour la lire.",
+   "points": [
+    "Cette page rassemble, pour chaque commune de Guinée, des informations climatiques issues de sources internationales reconnues : observations satellitaires, données climatiques, projections de modèles climatiques et outils mondiaux de criblage des risques.",
+    "Chaque valeur provient directement de sa source et est résumée pour la commune, par exemple comme la moyenne sur sa superficie ou le nombre de feux détectés sur son territoire. Les valeurs sont données à titre d'information et ne sont pas combinées en un score unique.",
+    "Les projections montrent comment le climat pourrait évoluer selon différents avenirs : émissions faibles (SSP1), intermédiaires (SSP2) et très élevées (SSP5). L'écart entre eux montre l'enjeu.",
+    "Lorsqu'une source n'a pas de valeur pour une commune, la carte et les tableaux indiquent « Pas de données ». Cela ne signifie pas zéro.",
+    "Toutes les années et tous les scénarios d'une couche utilisent les mêmes couleurs : ils sont directement comparables.",
+    "Certaines sources décrivent de grandes zones (bassins versants, grilles régionales des modèles climatiques, préfectures). Des communes voisines peuvent alors avoir la même valeur : ce sont des signaux régionaux plutôt que des mesures locales précises."
+   ]
   },
   "csv": {
    "code": "Code commune",
@@ -555,7 +548,6 @@
    "prefecture": "Préfecture",
    "region": "Région"
   },
-  "csvNote": "Affichage seulement. Table Unity Catalog :",
   "variants": {
    "mean_2020_2025": "Moyenne 2020-2025",
    "normal_1991_2020": "Normale 1991-2020",
@@ -580,7 +572,7 @@
  },
  "data": {
   "title": "Données et méthode",
-  "intro": "Cette application lit une base de données structurée construite à partir de la base documentaire du pilote PAGL2 IA-climat (octobre–novembre 2025). Source de données actuelle :",
+  "intro": "Cette application lit une base de données structurée construite à partir de la base documentaire du pilote PAGL2 IA-climat (octobre–novembre 2025).",
   "units": "Unités et codes",
   "unitsText": "Le répertoire compte 363 communes dans les 33 préfectures du projet. Chaque commune porte un code provisoire (par exemple GN-BOK-BOF-07) formé de la région administrative, de la préfecture et d'un numéro d'ordre ; il sera remplacé par l'identifiant SIGAA de la commune quand l'ANAFIC le fournira. 335 communes correspondent à un polygone de sous-préfecture de la couche OCHA COD-AB (P-codes tels que GN00100107) ; les 28 communes créées après le découpage de 2016 n'ont pas encore de polygone. Chaque commune porte aussi le code officiel MATD 2025 au format de la liste révisée le 1er novembre 2026 (par exemple BFA07-03 : préfecture, numéro d'ordre, région) ; le code de la première liste (BFA-0307) est conservé comme ancien code.",
   "assessments": "Diagnostics participatifs climatiques",

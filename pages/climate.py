@@ -64,6 +64,7 @@ def layout(locale: str, params: dict):
         [
             dcc.Store(id="clim-locale", data=locale),
             dcc.Store(id="clim-tab", data=tab),
+            dcc.Store(id="clim-jump-sink"),
             html.Div(
                 [
                     html.Div(
@@ -107,7 +108,21 @@ def layout(locale: str, params: dict):
                         ],
                         className="clim-field w-commune",
                     ),
-                    html.P(t["displayOnly"], className="muted text-xs clim-display-only"),
+                    html.Div(
+                        [
+                            html.Label(t["jumpTo"], className="clim-label"),
+                            dcc.Dropdown(
+                                id="clim-jump",
+                                options=_jump_options(locale),
+                                value=None,
+                                placeholder=t["jumpPlaceholder"],
+                                clearable=True,
+                                searchable=True,
+                                className="filter-select",
+                            ),
+                        ],
+                        className="clim-field w-jump",
+                    ),
                 ],
                 className="clim-controls card",
             ),
@@ -124,6 +139,34 @@ def layout(locale: str, params: dict):
 
 def _tab_class(active: bool) -> str:
     return "clim-tab is-active" if active else "clim-tab"
+
+
+def _jump_targets(locale: str) -> list[tuple[str, str, str]]:
+    """(tab, target id, title) of every block a user can jump to; the target is the card element clim-card-<id>."""
+    t = _t(locale)
+    o = t["overview"]
+    out = [("overview", "profile", o["profileTitle"]), ("overview", "matrix", o["matrixTitle"]), ("overview", "availability", o["statusTitle"])]
+    for tab in K.catalog()["tabs"]:
+        for section in tab.get("sections", []):
+            out += [(tab["id"], card["id"], K.text(card, "title", locale)) for card in section["cards"]]
+    out.append(("methods", "about", t["methods"]["title"]))
+    return out
+
+
+def _jump_options(locale: str) -> list[dict]:
+    """Topics grouped under their tab name (the tab rows are headers, not choices)."""
+    t = _t(locale)
+    options, current = [], None
+    for tab, target, label in _jump_targets(locale):
+        if tab != current:
+            options.append({"label": html.Span(t["tabs"][tab], className="clim-jump-group"), "value": f"_tab_{tab}", "disabled": True, "search": ""})
+            current = tab
+        options.append({"label": html.Span(label, className="clim-jump-item"), "value": target, "search": f"{label} {t['tabs'][tab]}"})
+    return options
+
+
+def _jump_tab(target: str, locale: str) -> str | None:
+    return next((tab for tab, tid, _ in _jump_targets(locale) if tid == target), None)
 
 
 def _commune_options(region: str | None) -> list[dict]:
@@ -289,8 +332,7 @@ def pending_box(keys: list[str], locale: str, compact: bool = False):
         s = K.status(key)
         if s == "available":
             continue
-        note = K.text(K.param(key), "pending", locale) if s == "pending" else t["noDataNote"]
-        rows.append(html.Li([chip(t["status"][s], "chip-neutral" if s == "no_data" else "chip-accent4"), html.Span(K.short_name(key, locale), className="text-color"), html.Span(note, className="muted text-xs clim-pending-note")], className="clim-pending-row"))
+        rows.append(html.Li([chip(t["status"][s], "chip-neutral" if s == "no_data" else "chip-accent4"), html.Span(K.short_name(key, locale), className="text-color")], className="clim-pending-row"))
     if not rows:
         return None
     head = t["pendingCompact"] if compact else t["pendingTitle"]
@@ -405,10 +447,9 @@ def highlight(key: str, col: str, code: str | None, locale: str):
     c = st["by_code"][code]
     v = K.value(key, code, col)
     if v is None:
-        reason = t["noOutline"] if not c["adm3_pcode"] else t["noValueReason"]
         return [
             html.Div([html.Span(className="dot", style={"background": C.CLIMATE_NO_DATA}), html.Span(c["name"], className="clim-hl-name"), html.Span(t["noValue"], className="muted")], className="clim-hl-top"),
-            html.P(f"{period} · {reason}", className="clim-hl-line"),
+            html.P(period, className="clim-hl-line"),
         ]
     color = K.color(key, v)
     region_vals = [x for k2, x in vals.items() if st["by_code"][k2]["admin_region"] == c["admin_region"]]
@@ -451,24 +492,28 @@ def overview(locale: str, code: str | None, region: str | None):
                     stat_tile(o["tiles"]["communes"], number(len(with_values), locale), tpl(o["tiles"]["communesSub"], {"n": len(st["by_code"])})),
                     stat_tile(o["tiles"]["layers"], str(n_avail), tpl(o["tiles"]["layersSub"], {"n": len(statuses)}), C.COLOR_ACCENT2),
                     stat_tile(o["tiles"]["pending"], str(sum(1 for s in statuses.values() if s == "pending")), o["tiles"]["pendingSub"], C.COLOR_ACCENT4),
-                    stat_tile(o["tiles"]["noData"], str(sum(1 for s in statuses.values() if s == "no_data")), o["tiles"]["noDataSub"]),
                     stat_tile(o["tiles"]["latest"], str(latest or "–"), o["tiles"]["latestSub"], C.COLOR_ACCENT3),
-                    stat_tile(o["tiles"]["noOutline"], str(sum(1 for c in st["by_code"].values() if not c["adm3_pcode"])), o["tiles"]["noOutlineSub"]),
                 ],
-                className="tiles-6",
+                className="tiles-4",
             ),
             html.Div(
                 [
                     html.Div(
                         [html.H3(o["profileTitle"], className="clim-card-title"), html.P(o["profileLead"], className="clim-card-question"), html.Div(profile(code, locale), id={"type": "clim-overview", "part": "profile"})],
+                        id="clim-card-profile",
                         className="card clim-card",
                     ),
-                    html.Div([html.H3(o["statusTitle"], className="clim-card-title"), html.P(o["statusLead"], className="clim-card-question"), status_panel(locale)], className="card clim-card"),
+                    html.Div(
+                        [html.H3(o["statusTitle"], className="clim-card-title"), html.P(o["statusLead"], className="clim-card-question"), status_panel(locale)],
+                        id="clim-card-availability",
+                        className="card clim-card",
+                    ),
                 ],
                 className="clim-grid mt-6",
             ),
             html.Div(
                 [html.H3(o["matrixTitle"], className="clim-card-title"), html.P(o["matrixLead"], className="clim-card-question"), html.Div(hazard_matrix(code, region, locale), id={"type": "clim-overview", "part": "matrix"})],
+                id="clim-card-matrix",
                 className="card clim-card mt-6",
             ),
         ]
@@ -510,7 +555,6 @@ def profile(code: str | None, locale: str):
     return html.Div(
         [
             html.Div([html.Span(className="dot dot-selected"), html.B(c["name"], className="white"), html.Span(f" · {c['prefecture']} · {c['admin_region']}", className="muted")], className="clim-profile-head"),
-            html.P(t["noOutline"], className="muted text-xs mt-1") if not c["adm3_pcode"] else None,
             html.Div(html.Table([html.Thead(html.Tr([html.Th(o["cols"]["layer"]), html.Th(o["cols"]["period"]), html.Th(o["cols"]["value"]), html.Th(o["cols"]["position"])])), html.Tbody(sections)], className="data"), className="table-x clim-profile-table mt-3"),
             dcc.Link(o["openCommune"], href=page_href(locale, C.PAGE_COMMUNE, code=code), className="link-accent text-sm mt-3 inline-block"),
         ]
@@ -528,7 +572,7 @@ def status_panel(locale: str):
             html.Div(
                 [
                     html.Div([chip(t["status"][s], cls), html.Span(f" {len(keys)}", className="muted text-sm")]),
-                    html.Ul([html.Li(K.short_name(k, locale), title=K.text(K.param(k), "pending", locale) if s == "pending" else None) for k in keys], className="clim-status-list"),
+                    html.Ul([html.Li(K.short_name(k, locale)) for k in keys], className="clim-status-list"),
                 ],
                 className="clim-status-group",
             )
@@ -581,9 +625,9 @@ def hazard_matrix(code: str | None, region: str | None, locale: str):
 def methods(locale: str):
     t = _t(locale)
     m = t["methods"]
-    st = K.state()
     rows = []
-    for key in K.all_params():
+    order = {"available": 0, "pending": 1, "no_data": 2}
+    for key in sorted(K.all_params(), key=lambda k: order[K.status(k)]):
         p = K.param(key)
         s = K.status(key)
         cls = {"available": "chip-accent2", "pending": "chip-accent4", "no_data": "chip-neutral"}[s]
@@ -595,45 +639,27 @@ def methods(locale: str):
                     html.Td(K.text(p, "period", locale), className="text-xs"),
                     html.Td(K.text(p, "resolution", locale), className="text-xs"),
                     html.Td(K.text(p, "unit", locale), className="text-xs"),
-                    html.Td([chip(t["status"][s], cls), html.Div(K.text(p, "pending", locale), className="muted text-xs mt-05") if s == "pending" else None]),
-                    html.Td(K.table_name(key).rsplit(".", 1)[1], className="mono-xs break-all"),
+                    html.Td(chip(t["status"][s], cls)),
                 ]
             )
         )
-    no_outline = sorted((c for c in st["by_code"].values() if not c["adm3_pcode"]), key=lambda c: (c["admin_region"], c["prefecture"], c["name"]))
     return html.Div(
         [
             html.Div(
                 [
-                    html.H2(m["title"], className="clim-section-title"),
-                    html.P([m["sourceLabel"], " ", html.B(K.snapshot().source, className="white")], className="text-sm mt-2"),
-                    html.Ul([html.Li(m[k]) for k in ("displayOnly", "join", "nulls", "scales", "resolution")], className="bullet-list muted text-sm mt-3"),
+                    html.H2(m["title"], className="clim-card-title"),
+                    html.Ul([html.Li(point) for point in m["points"]], className="bullet-list text-sm mt-3 clim-about"),
                 ],
+                id="clim-card-about",
                 className="card clim-card",
             ),
             html.Div(
                 [
                     html.H3(m["catalogTitle"], className="clim-card-title"),
+                    html.P(m["catalogLead"], className="clim-card-question"),
                     html.Div(
                         html.Table(
-                            [html.Thead(html.Tr([html.Th(m["cols"][k]) for k in ("layer", "source", "period", "resolution", "unit", "status", "table")])), html.Tbody(rows)],
-                            className="data",
-                        ),
-                        className="table-scroll mt-3",
-                    ),
-                ],
-                className="card clim-card mt-6",
-            ),
-            html.Div(
-                [
-                    html.H3(tpl(m["outlinesTitle"], {"n": len(no_outline)}), className="clim-card-title"),
-                    html.P(m["outlinesText"], className="clim-card-question"),
-                    html.Div(
-                        html.Table(
-                            [
-                                html.Thead(html.Tr([html.Th(t["commune"]), html.Th(t["overview"]["cols"]["prefecture"]), html.Th(t["region"]), html.Th(m["cols"]["code2025"])])),
-                                html.Tbody([html.Tr([html.Td(dcc.Link(c["name"], href=page_href(locale, C.PAGE_COMMUNE, code=c["code"]), className="row-link")), html.Td(c["prefecture"]), html.Td(c["admin_region"]), html.Td(c["code_2025"], className="mono-xs")]) for c in no_outline]),
-                            ],
+                            [html.Thead(html.Tr([html.Th(m["cols"][k]) for k in ("layer", "source", "period", "resolution", "unit", "status")])), html.Tbody(rows)],
                             className="data",
                         ),
                         className="table-scroll mt-3",
@@ -648,12 +674,55 @@ def methods(locale: str):
 # ------------------------------------------------------------------------------------------------- callbacks
 
 
-@callback(Output("clim-tab", "data"), Input({"type": "clim-tab-btn", "tab": ALL}, "n_clicks"), prevent_initial_call=True)
+@callback(
+    Output("clim-tab", "data"),
+    Output("clim-jump", "value"),
+    Input({"type": "clim-tab-btn", "tab": ALL}, "n_clicks"),
+    prevent_initial_call=True,
+)
 def choose_tab(_clicks):
     trig = ctx.triggered_id
     if not trig or not any(x["value"] for x in ctx.triggered):
-        return no_update
-    return trig["tab"]
+        return no_update, no_update
+    return trig["tab"], None
+
+
+@callback(
+    Output("clim-tab", "data", allow_duplicate=True),
+    Input("clim-jump", "value"),
+    State("clim-tab", "data"),
+    State("clim-locale", "data"),
+    prevent_initial_call=True,
+)
+def jump_to_topic(target, tab, locale):
+    """Open the tab that holds the chosen topic; the clientside callback below scrolls to it."""
+    new_tab = _jump_tab(target, locale) if target else None
+    return new_tab if new_tab and new_tab != tab else no_update
+
+
+clientside_callback(
+    """
+    function(target) {
+        if (!target) { return window.dash_clientside.no_update; }
+        var tries = 0;
+        (function scroll() {
+            var el = document.getElementById('clim-card-' + target);
+            if (el) {
+                el.scrollIntoView({behavior: 'smooth', block: 'start'});
+                el.classList.remove('clim-flash');
+                void el.offsetWidth;
+                el.classList.add('clim-flash');
+            } else if (tries++ < 60) {
+                setTimeout(scroll, 150);  // the tab is still being drawn
+            }
+        })();
+        return window.dash_clientside.no_update;
+    }
+    """,
+    Output("clim-jump-sink", "data"),
+    Input("clim-jump", "value"),
+    prevent_initial_call=True,
+)
 
 
 @callback(
@@ -774,7 +843,6 @@ def download_csv(n, key, locale):
     w.writerows(rows)
     w.writerow([])
     w.writerow([f"{_t(locale)['source']}: {p.get('provider', '')} - {p.get('dataset', '')} ({p.get('source_url', '')})"])
-    w.writerow([f"{_t(locale)['csvNote']} {K.table_name(key)}"])
     return dict(content="﻿" + buf.getvalue(), filename=f"guinea_climate_{key}.csv", type="text/csv")
 
 

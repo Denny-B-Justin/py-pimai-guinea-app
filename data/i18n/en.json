@@ -418,12 +418,13 @@
  },
  "climate": {
   "title": "Climate Risk",
-  "lead": "Climate hazards, observed trends and projections for every commune, from the climate tables of the Local Development Tool. Each value is taken directly from its source and summarised per commune.",
-  "displayOnly": "Display only: these layers are not combined into a score and do not feed any LDT indicator.",
+  "lead": "Climate hazards, observed trends and projections for every commune of Guinea, from recognised international climate sources: satellite observations, climate models and global risk screening tools.",
   "region": "Region",
   "allRegions": "All regions",
   "commune": "Commune",
   "communePlaceholder": "Search a commune or click a map",
+  "jumpTo": "Go to",
+  "jumpPlaceholder": "Find a topic, e.g. heatwave projection",
   "layersAvailable": "{n} of {m} climate layers available",
   "hasData": "values in {n} of {m} layers",
   "tabs": {
@@ -454,15 +455,12 @@
    "pending": "Pending",
    "no_data": "No data for Guinea"
   },
-  "noDataNote": "The table exists but the source has no value for Guinea.",
   "pendingTitle": "Data not available yet",
   "pendingCompact": "Other layers of this card",
-  "pendingLead": "These layers are planned. They appear here automatically once the pipeline writes their tables.",
+  "pendingLead": "These layers are being prepared and will appear here once they are available.",
   "national": "Guinea",
   "noData": "No data",
-  "noValue": "No value in this source",
-  "noOutline": "This commune has no outline in the boundary layer (created after the 2016 delimitation), so map-based sources have no value for it.",
-  "noValueReason": "The source has no value for this commune.",
+  "noValue": "No value available for this commune",
   "legendUnit": "Unit: {unit}",
   "legendCounts": "number of communes per class",
   "whatItIs": "What it shows",
@@ -496,17 +494,13 @@
   "overview": {
    "tiles": {
     "communes": "Communes with values",
-    "communesSub": "of {n} in the register",
+    "communesSub": "of {n} communes",
     "layers": "Layers available",
-    "layersSub": "of {n} climate tables",
+    "layersSub": "of {n} climate layers",
     "pending": "Layers pending",
-    "pendingSub": "shown once produced",
-    "noData": "No data for Guinea",
-    "noDataSub": "ThinkHazard! volcano, cyclone",
+    "pendingSub": "added when available",
     "latest": "Latest observed year",
-    "latestSub": "ERA5-Land, MODIS, FIRMS",
-    "noOutline": "Communes without outline",
-    "noOutlineSub": "listed, not drawn"
+    "latestSub": "satellite and climate records"
    },
    "profileTitle": "Commune climate profile",
    "profileLead": "Every available layer for the selected commune, with its position among all communes. Units differ between layers, so compare positions, not numbers.",
@@ -521,32 +515,31 @@
    },
    "openCommune": "Open the commune page →",
    "statusTitle": "Data availability",
-   "statusLead": "Status of the 37 climate tables at the last pipeline run. Pending layers appear automatically when their tables are written.",
+   "statusLead": "Climate layers shown on this page. Layers marked pending will be added as soon as they are available.",
    "matrixTitle": "Hazard profile by prefecture (ThinkHazard!)",
    "matrixLead": "ThinkHazard! sets one screening level per prefecture, so every commune of a prefecture shares it. The last column counts the hazards at medium or high level: a display-only summary, not a score.",
    "mediumHigh": "Medium or high"
   },
   "methods": {
-   "title": "Data and method",
-   "sourceLabel": "Current data source:",
-   "displayOnly": "Display only: the climate layers are shown as published by each source and are never combined into a score or fed into an LDT indicator.",
-   "join": "Each table has one row per commune, keyed by region and commune name (NAM_1 + NAM_2). The table ldt_boundaries_admin2_guinea_lookup gives each key its 2025 commune code, which links it to the commune register and its polygon.",
-   "nulls": "Empty cells mean the source has no value (outside the data, no outline, or a 'no data' class); they are shown as 'No data', never as 0. Fire detections are the exception: 0 detections is a real 0.",
-   "scales": "Gridded data are averaged over the commune, basin scores (Aqueduct) are area-weighted, fire detections are counted, and ThinkHazard! levels come from the prefecture covering most of the commune. Every year, scenario and period of a layer shares one colour scale.",
-   "resolution": "Coarse sources (Aqueduct basins, 28 km CMIP6 grid, ThinkHazard! prefectures) give neighbouring communes the same value: read them as regional signals.",
-   "catalogTitle": "Climate layers",
+   "title": "About the data",
+   "catalogTitle": "Climate layers and sources",
    "cols": {
-    "layer": "Layer and caveat",
+    "layer": "Layer and note",
     "source": "Source",
     "period": "Period",
-    "resolution": "Resolution",
+    "resolution": "Level of detail",
     "unit": "Unit",
-    "status": "Status",
-    "table": "Unity Catalog table",
-    "code2025": "Code 2025"
+    "status": "Status"
    },
-   "outlinesTitle": "{n} communes without an outline",
-   "outlinesText": "These communes of the register have no polygon in the boundary layer, so they cannot be drawn and map-based sources have no value for them. They stay in the commune list and in the CSV downloads."
+   "catalogLead": "Each layer, the organisation that publishes it, the period it covers and what to keep in mind when reading it.",
+   "points": [
+    "This page brings together climate information for each commune of Guinea from recognised international sources: satellite observations, climate records, climate model projections and global risk screening tools.",
+    "Each value comes directly from its source and is summarised for the commune, for example as the average over the commune's area or the number of fires detected inside it. Values are shown for information and are not combined into a single score.",
+    "Projections show how the climate may change under different futures: low emissions (SSP1), intermediate (SSP2) and very high emissions (SSP5). The gap between them shows what is at stake.",
+    "When a source has no value for a commune, the map and the tables show 'No data'. This does not mean zero.",
+    "All years and scenarios of one layer use the same colours, so they can be compared directly.",
+    "Some sources describe large areas (river basins, regional climate model grids, prefectures). Neighbouring communes may then share the same value: read these as regional signals rather than precise local measurements."
+   ]
   },
   "csv": {
    "code": "Commune code",
@@ -555,7 +548,6 @@
    "prefecture": "Prefecture",
    "region": "Region"
   },
-  "csvNote": "Display only. Unity Catalog table:",
   "variants": {
    "mean_2020_2025": "Average 2020-2025",
    "normal_1991_2020": "Normal 1991-2020",
@@ -580,7 +572,7 @@
  },
  "data": {
   "title": "Data & method",
-  "intro": "This application reads a structured database built from the PAGL2 IA-climat data room (October–November 2025). Current data source:",
+  "intro": "This application reads a structured database built from the PAGL2 IA-climat data room (October–November 2025).",
   "units": "Units and codes",
   "unitsText": "The gazetteer holds 363 communes in the 33 project prefectures. Each commune has a provisional code (for example GN-BOK-BOF-07) built from the admin region, the prefecture and a sequence number; it should be replaced by the SIGAA commune id when ANAFIC provides it. 335 communes map to a sub-prefecture polygon of the OCHA COD-AB layer (P-codes such as GN00100107); the 28 communes created after the 2016 delimitation have no polygon yet. Each commune also carries the official MATD code of 2025 in the format of the list revised on 1 November 2026 (for example BFA07-03: prefecture, sequence number, region); the code of the first list (BFA-0307) is kept as the previous code.",
   "assessments": "Participatory climate assessments",

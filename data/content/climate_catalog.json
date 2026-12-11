@@ -432,10 +432,10 @@
      "title": {"en": "Heat", "fr": "Chaleur"},
      "cards": [
       {"id": "temperature", "params": ["era5_temperature", "era5_temperature_anomaly"], "chart": "trend",
-       "title": {"en": "Temperature", "fr": "Température"},
+       "title": {"en": "Temperature Trends", "fr": "Tendances des températures"},
        "question": {"en": "How hot is each commune, and how much warmer than the 1991-2020 normal were recent years?", "fr": "Quelle est la chaleur de chaque commune, et de combien les années récentes ont-elles dépassé la normale 1991-2020 ?"}},
       {"id": "rainfall", "params": ["chirps_precipitation", "chirps_precipitation_anomaly"], "chart": "trend",
-       "title": {"en": "Rainfall", "fr": "Pluviométrie"},
+       "title": {"en": "Rainfall Trends", "fr": "Tendances des pluies"},
        "question": {"en": "How much rain fell each year, and was it drier or wetter than normal?", "fr": "Combien de pluie est tombée chaque année, et était-ce plus sec ou plus humide que la normale ?"}}
      ]
     },
@@ -443,10 +443,10 @@
      "title": {"en": "Fire", "fr": "Feux"},
      "cards": [
       {"id": "fire_activity", "params": ["firms_fire_density", "firms_active_fires", "modis_burned_area", "glad_fire_forest_loss"], "chart": "trend",
-       "title": {"en": "Fire activity", "fr": "Activité des feux"},
+       "title": {"en": "Wildfire Activity", "fr": "Activité des feux de brousse"},
        "question": {"en": "Where are fires most intense, and how has fire activity changed since 2020?", "fr": "Où les feux sont-ils les plus intenses, et comment l'activité a-t-elle évolué depuis 2020 ?"}},
       {"id": "fire_frequency", "params": ["modis_fire_frequency"], "chart": "ranking",
-       "title": {"en": "Recurring fires", "fr": "Feux récurrents"},
+       "title": {"en": "Recurring Wildfires", "fr": "Feux de brousse récurrents"},
        "question": {"en": "Where does the same land burn again and again?", "fr": "Où les mêmes terres brûlent-elles encore et encore ?"}}
      ]
     },
@@ -454,7 +454,7 @@
      "title": {"en": "Floods and surface water", "fr": "Inondations et eaux de surface"},
      "cards": [
       {"id": "floods_observed", "params": ["gfd_flooded_area", "jrc_surface_water_extent", "jrc_surface_water_gain"], "chart": "ranking",
-       "title": {"en": "Observed floods and surface water", "fr": "Inondations observées et eaux de surface"},
+       "title": {"en": "Flood History & Surface Water", "fr": "Historique des inondations et eaux de surface"},
        "question": {"en": "Which communes have a track record of floods, and where is water present?", "fr": "Quelles communes ont déjà connu des inondations, et où l'eau est-elle présente ?"}}
      ]
     }
@@ -467,10 +467,10 @@
      "title": {"en": "Climate projections (CMIP6)", "fr": "Projections climatiques (CMIP6)"},
      "cards": [
       {"id": "proj_temperature", "params": ["cckp_temperature_change"], "chart": "scenarios",
-       "title": {"en": "Future warming", "fr": "Réchauffement futur"},
+       "title": {"en": "Heatwave Projection", "fr": "Projection des vagues de chaleur"},
        "question": {"en": "How much warmer will each commune be, under low, middle and high emissions?", "fr": "De combien chaque commune se réchauffera-t-elle, selon des émissions faibles, moyennes ou élevées ?"}},
       {"id": "proj_rainfall", "params": ["cckp_precipitation_change", "cckp_rx5day_change"], "chart": "scenarios",
-       "title": {"en": "Future rainfall", "fr": "Pluies futures"},
+       "title": {"en": "Rainfall & Heavy Rain Projection", "fr": "Projection des pluies et des fortes pluies"},
        "question": {"en": "Will it get wetter or drier, and will heavy rain get heavier?", "fr": "Le climat sera-t-il plus humide ou plus sec, et les fortes pluies plus intenses ?"}}
      ]
     },
@@ -478,10 +478,10 @@
      "title": {"en": "Water and hazard projections", "fr": "Projections de l'eau et des aléas"},
      "cards": [
       {"id": "proj_water_stress", "params": ["aqueduct_water_stress"], "chart": "classes_time",
-       "title": {"en": "Future water stress", "fr": "Stress hydrique futur"},
+       "title": {"en": "Water Stress Projection", "fr": "Projection du stress hydrique"},
        "question": {"en": "Where is water already stressed, and where will it get worse by 2030, 2050 and 2080?", "fr": "Où l'eau est-elle déjà sous tension, et où la situation s'aggravera-t-elle d'ici 2030, 2050 et 2080 ?"}},
       {"id": "proj_hazards", "params": ["cdri_flood_area", "cdri_flood_depth", "cdri_drought_sma", "cdri_landslide_high", "cdri_landslide_class"], "chart": "scenarios",
-       "title": {"en": "Flood, drought and landslide hazard, today and in the future", "fr": "Aléas inondation, sécheresse et glissement, aujourd'hui et demain"},
+       "title": {"en": "Flood, Drought & Landslide Projection", "fr": "Projection des inondations, sécheresses et glissements"},
        "question": {"en": "How do severe floods, droughts and landslide susceptibility change between the present climate and SSP1 or SSP5?", "fr": "Comment les crues sévères, les sécheresses et la susceptibilité aux glissements évoluent-elles entre le climat actuel et SSP1 ou SSP5 ?"}}
      ]
     }
@@ -494,10 +494,10 @@
      "title": {"en": "Water risk (WRI Aqueduct)", "fr": "Risques liés à l'eau (WRI Aqueduct)"},
      "cards": [
       {"id": "water_risk", "params": ["aqueduct_drought_risk", "aqueduct_riverine_flood_risk", "aqueduct_coastal_flood_risk", "aqueduct_interannual_variability", "aqueduct_seasonal_variability"], "chart": "classes_region",
-       "title": {"en": "Water risk", "fr": "Risques liés à l'eau"},
+       "title": {"en": "Water Risk Screening", "fr": "Criblage des risques liés à l'eau"},
        "question": {"en": "Which communes face high drought, flood or water-supply risk today?", "fr": "Quelles communes font face aujourd'hui à un risque élevé de sécheresse, d'inondation ou de pénurie d'eau ?"}},
       {"id": "hazard_levels", "params": ["thinkhazard_flood_river", "thinkhazard_flood_urban", "thinkhazard_flood_coastal", "thinkhazard_water_scarcity", "thinkhazard_extreme_heat", "thinkhazard_wildfire", "thinkhazard_landslide", "thinkhazard_earthquake", "thinkhazard_tsunami", "thinkhazard_volcano", "thinkhazard_cyclone"], "chart": "levels",
-       "title": {"en": "Hazard screening (ThinkHazard!)", "fr": "Criblage des aléas (ThinkHazard!)"},
+       "title": {"en": "Multi-Hazard Screening", "fr": "Criblage multi-aléas"},
        "question": {"en": "Which hazards need to be considered where?", "fr": "Quels aléas faut-il prendre en compte, et où ?"}}
      ]
     }
